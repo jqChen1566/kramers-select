@@ -1,0 +1,6 @@
+N2 CAS(10,10): 10 Kramers pairs, select 6
+score-only selection          : [2, 3, 4, 6, 7, 8]
+frontier-resolved selection   : [2, 3, 4, 7, 8, 9]
+coverage                      : {'sigma_HOMO': (2, 2), 'sigma_LUMO': (9, 9), 'pi_HOMO': (7, 7), 'pi_LUMO': (3, 3)}
+valence six [2, 3, 4, 7, 8, 9] recovered: True
+selected orbitals             : 3sigma_g, 1pi_g, 1pi_g, 1pi_u, 1pi_u, 3sigma_u

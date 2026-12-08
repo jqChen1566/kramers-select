@@ -1,0 +1,59 @@
+diff --git a/src/luciarel/diagonal_r.F b/src/luciarel/diagonal_r.F
+--- a/src/luciarel/diagonal_r.F
++++ b/src/luciarel/diagonal_r.F
+@@ -558,6 +558,7 @@ CSK        WRITE(LUWRT,*)' IBOFF, NNBLK, ILASTBLK',IBOFF, NNBLK,ILASTBLK
+       DIMENSION UBBUE(NTOOB,NTOOB)
+ *
+ #include "mxpdim.inc"
++#include "gasstr.inc"
+ #include "glbbas.inc"
+ #include "ctcc.inc"
+ #include "integrals_off.inc"
+@@ -626,6 +627,9 @@ CSK        WRITE(LUWRT,*)' IBOFF, NNBLK, ILASTBLK',IBOFF, NNBLK,ILASTBLK
+               end if
+               do I = 1+IOFF,NI+IOFF,1
+                 do J = 1+JOFF,NJ+JOFF,1
++                  if (MXGSOC(IGS).eq.0.or.MXGSOC(JGS).eq.0) then
++                    UUUUC(I,J) = 0.0D0
++                  else
+                   call geth2dia_sigden(UUUUC(I,J),
+      &                                 WORK(KT_CC),T_BUFF,
+      &                                 I,J,
+@@ -638,4 +642,5 @@ CSK        WRITE(LUWRT,*)' IBOFF, NNBLK, ILASTBLK',IBOFF, NNBLK,ILASTBLK
+      &                                 N1DIAINT,NDIAINT,NTEST)
++                  end if
+                 end do
+               end do
+             end do
+@@ -697,6 +702,9 @@ CSK        WRITE(LUWRT,*)' IBOFF, NNBLK, ILASTBLK',IBOFF, NNBLK,ILASTBLK
+               end if
+               do I = 1+IOFF,NI+IOFF,1
+                 do J = 1+JOFF,NJ+JOFF,1
++                  if (MXGSOC(IGS).eq.0.or.MXGSOC(JGS).eq.0) then
++                    UUUUE(I,J) = 0.0D0
++                  else
+                   call geth2dia_sigden(UUUUE(I,J),
+      &                                 WORK(KT_CC),T_BUFF,
+      &                                 I,J,
+@@ -709,4 +717,5 @@ CSK        WRITE(LUWRT,*)' IBOFF, NNBLK, ILASTBLK',IBOFF, NNBLK,ILASTBLK
+      &                                 N1DIAINT,NDIAINT,NTEST)
++                  end if
+                 end do
+               end do
+             end do
+@@ -763,6 +772,9 @@ CSK        WRITE(LUWRT,*)' IBOFF, NNBLK, ILASTBLK',IBOFF, NNBLK,ILASTBLK
+                 end if
+                 do I = 1+IOFF,NI+IOFF,1
+                   do J = 1+JOFF,NJ+JOFF,1
++                    if (MXGSOC(IGS).eq.0.or.MXGSOC(JGS).eq.0) then
++                      UBBUE(I,J) = 0.0D0
++                    else
+                     call geth2dia_sigden(UBBUE(I,J),
+      &                                 WORK(KT_CC),T_BUFF,
+      &                                 I,J,
+@@ -776,4 +788,5 @@ CSK        WRITE(LUWRT,*)' IBOFF, NNBLK, ILASTBLK',IBOFF, NNBLK,ILASTBLK
+      &                                 N1DIAINT,NDIAINT,NTEST)
++                    end if
+                   end do
+                 end do
+               end do

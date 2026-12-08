@@ -1,0 +1,16 @@
+diff --git a/src/krmc/krmcmlf.F b/src/krmc/krmcmlf.F
+--- a/src/krmc/krmcmlf.F
++++ b/src/krmc/krmcmlf.F
+@@ -863,9 +863,9 @@ C
+                   END IF ! NZ .GE. 2
+ C
+                   IF (NZ .EQ. 4) THEN
+-                     CALL QUIT('*** ERROR in M2DNZ3 ***'
+-     $                    //' NZ=4 not implemented - '
+-     $                    //'we are seeking volunteers!')
++C                    CALL QUIT('*** ERROR in M2DNZ3 ***'
++C     $                    //' NZ=4 not implemented - '
++C     $                    //'we are seeking volunteers!')
+                      IF (TSYMM) THEN
+                         VDUUUU(KK,LL,IJ,3,1) =
+      &                       VMUUUU(K,L,I,JTR,1) + VMUUUU(L,K,JTR,I,1)

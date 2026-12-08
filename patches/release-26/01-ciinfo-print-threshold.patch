@@ -1,0 +1,23 @@
+diff --git a/src/luciarel/ciinfo_r.F b/src/luciarel/ciinfo_r.F
+--- a/src/luciarel/ciinfo_r.F
++++ b/src/luciarel/ciinfo_r.F
+@@ -445,8 +445,8 @@ CTEMP     ISM2(3,5) = 1
+             THRES  = 5.0D-10
+             MAXTRM = 10000
+           ELSE
+-            THRES  = 1.0D-2
+-            MAXTRM = 100
++            THRES  = 5.0D-10
++            MAXTRM = 10000
+           END IF
+ *
+ *. Number of occupation classes
+@@ -644,7 +644,7 @@ C
+         ipot_max = 12
+       END IF
+ !     restrict to > 10-6
+-      ipot_max = 5
++      ipot_max = 25
+       IDET     = 0
+ *
+       WRITE(6,'(/A,E10.4,A,E10.4/A/)')

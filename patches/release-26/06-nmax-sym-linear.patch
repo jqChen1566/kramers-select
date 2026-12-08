@@ -1,0 +1,16 @@
+diff --git a/src/main/dirac.F b/src/main/dirac.F
+--- a/src/main/dirac.F
++++ b/src/main/dirac.F
+@@ -1023,7 +1023,11 @@ C
+ C
+ C     Set "constant" CI internal variables
+ C
+-      NMAX_SYM    = 2*NBSYM ! max double group irreps
++      IF (LINEAR) THEN
++         NMAX_SYM = 128      ! C32 double group used in linear-symmetry KR-CI
++      ELSE
++         NMAX_SYM = 2*NBSYM  ! max double group irreps
++      END IF
+       NCIROOT     =    1
+       ISHMEM_TYPE =  - 1
+       CSHMEMO     = .FALSE.

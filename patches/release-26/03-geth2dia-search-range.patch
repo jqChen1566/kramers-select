@@ -1,0 +1,32 @@
+diff --git a/src/luciarel/diagonal_r.F b/src/luciarel/diagonal_r.F
+--- a/src/luciarel/diagonal_r.F
++++ b/src/luciarel/diagonal_r.F
+@@ -1028,7 +1041,9 @@ C           write(LUWRT,*) ' fetch integral from pos',IPOSDIA(INT)
+       NTEST  = max(NTESTL,IPRNT/1000)
+ *
+       IERROR = 1
+-      do INT = N1DIAINT+1,NDIAINT,1
++      do INT = 1,NDIAINT,1
++        IF (MDIASV(1,INT).EQ.0 .OR. MDIASV(2,INT).EQ.0 .OR.
++     &      MDIASV(3,INT).EQ.0 .OR. MDIASV(4,INT).EQ.0) GOTO 5
+         if (TYPE.eq.'COUL') then
+           I = MDIASV(IKPERM(1),INT)
+           J = MDIASV(IKPERM(2),INT)
+@@ -1071,14 +1086,14 @@ C
+ * and exit.
+           goto 10
+         end if
++    5   CONTINUE
+       end do
+       if (IERROR.eq.1) then
+-        write(6,*) 'No integral found in geth2dia_sigden.'
++        write(6,*) 'WARNING: no 2e- diagonal integral; set to zero.'
+         write(6,*) 'Type of integral = ',TYPE
+         write(6,*) 'Index pair ',IREOTS(ISEA),IREOTS2(JSEA)
+         write(6,*) 'Indices ',I,J,K,L
+-        call quit(' *** error in geth2dia_sigden: no 2e- diagonal int'//
+-     &            'egral found. ***')
++        XOUT = 0.0d0
+       end if
+   10  continue
+

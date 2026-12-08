@@ -1,0 +1,10 @@
+name: kramers-select
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy>=1.26
+  - h5py>=3.10
+  - pip
+  - pip:
+      - -e .

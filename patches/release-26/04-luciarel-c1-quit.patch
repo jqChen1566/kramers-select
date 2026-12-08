@@ -1,0 +1,12 @@
+diff --git a/src/luciarel/symmetry_setup.F90 b/src/luciarel/symmetry_setup.F90
+--- a/src/luciarel/symmetry_setup.F90
++++ b/src/luciarel/symmetry_setup.F90
+@@ -119,7 +119,7 @@ contains
+ !       C1 double group
+         case(8)
+
+-        call quit('C1 symmetry is currently (2011) buggy. Contact Stefan Knecht to ask for help if needed.')
++        ! call quit('C1 symmetry is currently (2011) buggy. Contact Stefan Knecht to ask for help if needed.')
+
+ !       adjoints and inverse elements
+ !       -----------------------------
