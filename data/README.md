@@ -1,7 +1,6 @@
-# kramers-select data (staging)
+# kramers-select data
 
-Derived data for the Kramers-pair active-space selection manuscript.
-The directory is a staging area; the release copy is `data/`.
+Derived and raw data for the Kramers-pair active-space selection manuscript.
 
 ## Layout
 
@@ -14,6 +13,7 @@ The directory is a staging area; the release copy is `data/`.
 | `data/m143/` | NdF 11-pair Omega=9/2 common-start criteria, selection, and single-component comparison |
 | `data/m126/` | EuF 12-pair GAS pool criteria, input, and run log |
 | `data/d2_relaxation_final.json` | D2 fixed-orbital and partial-relaxation energies, determinants, gradients, and the alternative-mapping check |
+| `data/raw/` | Raw CI/NEWORB/DIRAC files (NdF and EuF) used by the D2, D3, D6, and EuF-anchor analyses; SHA256 and sizes in `data/raw/MANIFEST_RAW.json` |
 
 ## Key names
 
@@ -38,9 +38,10 @@ The directory is a staging area; the release copy is `data/`.
 2. Rankings and E(k) table: `python -m kramers_select ...` with the criteria in
    `data/m159/m159_rankings.json`; the CASCI decks are in `data/m159/inputs/`.
 3. D2: run the fixed-orbital CASCI decks with the NdF 11-pair NEWORB checkpoint
-   (Zenodo) and compare `data/d2_relaxation_final.json`.
-4. Raw CI/NEWORB files are listed in `ZENODO_MANIFEST.json` and are not in the
-   GitHub data directory.
+   from `data/raw/` and compare `data/d2_relaxation_final.json`.
+4. Raw CI/NEWORB files are included in `data/raw/` with SHA256 in
+   `data/raw/MANIFEST_RAW.json`; `ZENODO_MANIFEST.json` is an optional
+   archival record list.
 
 ## License
 

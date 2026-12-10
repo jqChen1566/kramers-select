@@ -217,7 +217,7 @@ code, please cite:
 
 > J. Chen, X. Zhou, Z. Wu, J. Li, *Kramers-Pair-Resolved Active-Space
 > Selection from Exact Two-Particle Density Matrices* (manuscript in
-> preparation, 2026). Software version 0.1.3,
+> preparation, 2026). Software version 0.1.4,
 > https://github.com/jqChen1566/kramers-select.
 
 A DOI will be assigned at the first Zenodo release; add the DOI to
