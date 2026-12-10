@@ -5,11 +5,11 @@ KRMCSCF/LUCIAREL workflow. Baseline and test record:
 
 | item | value |
 |---|---|
-| patch-set version | 0.1.0 |
+| patch-set version | 0.1.1 |
 | DIRAC branch | `master` |
 | baseline commit | `6cc0d8f` |
 | generated | 2026-12-10 |
-| package release | kramers-select 0.1.0 |
+| package release | kramers-select 0.1.1 |
 
 The CI-print threshold change (`01`) is already present on `master`, so this
 set contains patches `02`-`06`. The `release-26` directory contains the full
