@@ -209,7 +209,33 @@ composition mapping (D6), and the figure scripts for Figures 1, 3, 4, 5, 6 and
 7. The data files are small and relative-path only; the D3 RDM archives are
 described in its README and are not redistributed.
 
-## 6. License and citation
+## 6. Scope and validation status
+
+`kramers-select` provides spinor-resolved active-space selection from exact
+active-space one- and two-particle density matrices. The selection unit is the
+Kramers pair; the criteria are pair entropy, intra-pair and inter-pair mutual
+information, spin-orbit participation, and shell coverage. The package is
+validated on LaF, NdF, EuF, N2, CeF3, TlH, and UF3, with determinant counts
+from 10^2 to 10^4.
+
+- Input routes: ORCA scalar CASSCF plus SOC-QDPT output (`PrintWF det` and SOC
+  eigenvectors), and DIRAC LUCIAREL determinant-resolved CI printouts plus
+  `KRCI_CVECS` vectors.
+- State averaging: production four-component state-averaged KRMCSCF is not
+  available in DIRAC 26.1. The five-state analysis in the manuscript uses a
+  density average of independently optimized states, not a common-basis orbital
+  optimization. A prototype patch for same-symmetry two-root averaging reaches
+  a correct average density and energy for a single macro iteration; multi-macro
+  orbital optimization requires a CI-driver extension and is not part of this
+  release.
+- Four-component DMRG: the determinant route is compared with DMRG only at the
+  workflow and scaling level; no DMRG interface is included.
+- DIRAC patches are provided against DIRAC 26.1 with the upstream C1 changes
+  and are not upstreamed; see `patches/README.md`.
+
+Details and data caveats are in [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md).
+
+## 7. License and citation
 
 Released under the MIT License; see `LICENSE`. Citation metadata are provided
 in `CITATION.cff`; `.zenodo.json` holds the deposit metadata. If you use this
@@ -218,7 +244,5 @@ code, please cite:
 > J. Chen, X. Zhou, Z. Wu, J. Li, *Kramers-Pair-Resolved Active-Space
 > Selection from Exact Two-Particle Density Matrices* (manuscript in
 > preparation, 2026). Software version 0.1.5,
-> https://github.com/jqChen1566/kramers-select.
-
-A DOI will be assigned at the first Zenodo release; add the DOI to
-`CITATION.cff` and `.zenodo.json` at that point.
+> https://github.com/jqChen1566/kramers-select,
+> https://doi.org/10.5281/zenodo.25045383.
