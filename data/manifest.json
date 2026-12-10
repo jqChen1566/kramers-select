@@ -4,8 +4,8 @@
  "files": [
   {
    "path": "data/d2_relaxation_final.json",
-   "bytes": 1221,
-   "sha256": "e6df4debcf001873c0d4af9c3c7256638cc592fe0a09869af8d1e1cc06c42871"
+   "bytes": 2224,
+   "sha256": "339e272504b61dd04784736acf02812b5ed4bc5d71f500ac19533b495b08d495"
   },
   {
    "path": "data/m126/data/euf_12pair_gas1e.inp",
@@ -194,8 +194,8 @@
   },
   {
    "path": "data/m159/euf_anchors.json",
-   "bytes": 1163,
-   "sha256": "59db45b8ca1a0f88e37e17316595e19554b2b8f89d82f11ba213d553d3e69a5e"
+   "bytes": 1451,
+   "sha256": "229dff4139f31bde0eaa99dcc85d142cbd7b99edd89784401313d6b50f42ea79"
   },
   {
    "path": "data/m159/inputs/euf12_full_casci.inp",
@@ -363,19 +363,19 @@
    "sha256": "52a625c94aca5346657f0902a54b6e8f7c62ba4e2303a3d523761d607e37c080"
   },
   {
-   "path": "DATA_LICENSE",
+   "path": "data/DATA_LICENSE",
    "bytes": 528,
    "sha256": "67640d3d7dbda688715169a04f1ae9075d2d9e3a237eebf5e0bc74efe3b2bc08"
   },
   {
-   "path": "README.md",
-   "bytes": 2400,
-   "sha256": "e5f3323777640d17570f2edb67fae9a9bd8235e03476193566ec6f3c070f2943"
+   "path": "data/README.md",
+   "bytes": 2510,
+   "sha256": "7c33ba6cb8379dc1f13a60a63916e3f3afd47b454dcc89542c087e5fd4505560"
   },
   {
-   "path": "ZENODO_MANIFEST.json",
-   "bytes": 2098,
-   "sha256": "d43f864db7ef5ec3b13ee05b4cbf4ac5aca4ed77e488c5236424cc4fcf6a4429"
+   "path": "data/ZENODO_MANIFEST.json",
+   "bytes": 2097,
+   "sha256": "9c91b30bc605f2bdccf121836a6b0692205f56389b1a5c4623fc73d25a5868d4"
   }
  ]
 }

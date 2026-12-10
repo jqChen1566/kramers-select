@@ -38,15 +38,35 @@
   ],
   "fixed_orbital_energy_Ha": -656.670482481,
   "fixed_orbital_determinants": 1,
-  "relaxed_final_gradient": 6.996,
-  "relaxed_energy_Ha": -659.065660172,
   "relaxed_converged": false,
-  "relaxed_note": "stopped at the 30-macro cap with a diverging gradient"
+  "relaxed_note": "the space does not converge; DIRAC final-block energies depend on the stop point",
+  "run30": {
+   "max_macro": 30,
+   "final_block_energy_Ha": -659.065660172119,
+   "final_block_gradient_norm": 0.253732288838,
+   "last_ci_trial_energy_Ha": -659.067971585148,
+   "last_ci_trial_orbital_gradient": 6.995643479614619,
+   "note": "CI failed to converge at macro 30; the final block matches the last accepted optimizer step (row 23), while the CI trial print is an unconverged rejected step"
+  },
+  "run50": {
+   "max_macro": 50,
+   "final_block_energy_Ha": -659.096744896932,
+   "final_block_gradient_norm": 0.189334075613,
+   "last_ci_trial_energy_Ha": -659.107014990586,
+   "last_ci_trial_orbital_gradient": 3.112485825433177,
+   "note": "CI microiteration cap 50 reached; the wave function did not converge; the final block matches the last accepted optimizer step (row 40)"
+  },
+  "relaxed_delta_E_mHa": {
+   "run30_final_block": 357.563,
+   "run30_ci_trial": 355.252,
+   "run50_final_block": 326.478,
+   "run50_ci_trial": 316.208
+  }
  },
  "fixed_orbital_delta_E_Ha": 2.629876786,
- "relaxed_delta_E_Ha": 0.357563011,
- "relaxed_delta_E_mHa": 357.6,
- "relaxed_delta_E_bound": "upper bound; the single-component space is not converged",
+ "relaxed_delta_E_Ha": null,
+ "relaxed_delta_E_mHa": null,
+ "relaxed_delta_E_note": "not established; the single-component space does not converge; stop-point gaps vary between 316.2 and 357.6 mHa and none is a converged value",
  "alternative_mapping": {
   "scf_pairs": [
    6,

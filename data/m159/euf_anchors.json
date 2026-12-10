@@ -1,8 +1,8 @@
 {
  "system": "EuF 12-pair GAS pool, fixed-orbital CASCI anchors",
- "protocol": "input CHECKPOINT.h5 orbitals, GAS selected k pairs carry 8 electrons, complement 0, MAX MACRO 1",
+ "protocol": "input CHECKPOINT.h5 orbitals; k=12 uses the M126 GAS (7 8/8 + 8 8/4); k<12 uses selected k pairs with 8 electrons and complement 0; MAX MACRO 1, MAX CI 200 where needed",
  "e_ref_k8_Ha": -10943.04602565094,
- "delta_E_k5_mHa": 1593.607502280065,
+ "e_pool_k12_Ha": -10943.151655343961,
  "anchors": [
   {
    "label": "I_k5",
@@ -15,7 +15,9 @@
    ],
    "k": 5,
    "energy_Ha": -10941.45241814866,
-   "determinants": 11
+   "determinants": 11,
+   "delta_vs_k8_mHa": 1593.607502280065,
+   "eta_ref": -15.086737987106591
   },
   {
    "label": "score_k8",
@@ -31,7 +33,9 @@
    ],
    "k": 8,
    "energy_Ha": -10943.04602565094,
-   "determinants": 1326
+   "determinants": 1326,
+   "delta_vs_k8_mHa": 0.0,
+   "eta_ref": 0.0
   },
   {
    "label": "score_k11",
@@ -49,9 +53,10 @@
     11
    ],
    "k": 11,
-   "energy_Ha": null,
+   "energy_Ha": -10943.151552969994,
    "determinants": 31036,
-   "note": "run did not produce a final energy"
+   "delta_vs_k8_mHa": -105.52731905409019,
+   "eta_ref": 0.9990308220644069
   },
   {
    "label": "score_k12",
@@ -70,8 +75,10 @@
     9
    ],
    "k": 12,
-   "energy_Ha": null,
-   "note": "full-pool run did not produce a final energy"
+   "energy_Ha": -10943.151655343961,
+   "determinants": 9932,
+   "delta_vs_k8_mHa": -105.6296930219105,
+   "eta_ref": 1.0
   }
  ]
 }
