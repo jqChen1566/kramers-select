@@ -1,14 +1,14 @@
 
   DIRAC pam script running:
 
-  user           : chen_jianqi
+  user           : <USER>
   machine        : <SERVER>
   date and time  : 2026-12-09 09:58:19.878890
   input dir      : <DATA_ROOT>/m110/p01_euf_12
   pam command    : <DATA_ROOT>/dirac-src/build/pam
   all pam args   : ['--inp=euf_12pair_gas1e.inp', '--mol=EuF.mol', '--mpirun=<DATA_ROOT>/dirac-env/bin/mpirun -np 4', '--mb=4000', '--dirac=<DATA_ROOT>/m73/patched_bin/dirac.x', '--put=CHECKPOINT.h5', '--scratch=<DATA_ROOT>/m110/p01_euf_12/scratch', '--noarch', '--nobackup']
   executable     : <DATA_ROOT>/m73/patched_bin/dirac.x
-  scratch dir    : <DATA_ROOT>/m110/p01_euf_12/scratch/chen_jianqi/DIRAC_euf_12pair_gas1e_EuF_2497783 (availspace=1606.236[GB])
+  scratch dir    : <DATA_ROOT>/m110/p01_euf_12/scratch/<USER>/DIRAC_euf_12pair_gas1e_EuF_2497783 (availspace=1606.236[GB])
   output file    : euf_12pair_gas1e_EuF.out
   DIRAC run      : parallel (launcher: <DATA_ROOT>/dirac-env/bin/mpirun)
   local disks    : False
@@ -23,15 +23,15 @@
   Setting environment variables (as specified explicitly or in .diracrc)
 
   Creating the scratch directory.
-  Copying <DATA_ROOT>/m73/patched_bin/dirac.x to <DATA_ROOT>/m110/p01_euf_12/scratch/chen_jianqi/DIRAC_euf_12pair_gas1e_EuF_2497783/dirac.x
-  Copying EuF.mol to <DATA_ROOT>/m110/p01_euf_12/scratch/chen_jianqi/DIRAC_euf_12pair_gas1e_EuF_2497783/MOLECULE.MOL
-  Copying euf_12pair_gas1e.inp to <DATA_ROOT>/m110/p01_euf_12/scratch/chen_jianqi/DIRAC_euf_12pair_gas1e_EuF_2497783/DIRAC.INP
-  Copying CHECKPOINT.h5 to <DATA_ROOT>/m110/p01_euf_12/scratch/chen_jianqi/DIRAC_euf_12pair_gas1e_EuF_2497783/CHECKPOINT.h5
+  Copying <DATA_ROOT>/m73/patched_bin/dirac.x to <DATA_ROOT>/m110/p01_euf_12/scratch/<USER>/DIRAC_euf_12pair_gas1e_EuF_2497783/dirac.x
+  Copying EuF.mol to <DATA_ROOT>/m110/p01_euf_12/scratch/<USER>/DIRAC_euf_12pair_gas1e_EuF_2497783/MOLECULE.MOL
+  Copying euf_12pair_gas1e.inp to <DATA_ROOT>/m110/p01_euf_12/scratch/<USER>/DIRAC_euf_12pair_gas1e_EuF_2497783/DIRAC.INP
+  Copying CHECKPOINT.h5 to <DATA_ROOT>/m110/p01_euf_12/scratch/<USER>/DIRAC_euf_12pair_gas1e_EuF_2497783/CHECKPOINT.h5
   Basis set libraries (default)    : <DATA_ROOT>/m110/p01_euf_12
                         <DATA_ROOT>/dirac-src/build/basis
                         <DATA_ROOT>/dirac-src/build/basis_dalton
                         <DATA_ROOT>/dirac-src/build/basis_ecp
-  DIRAC command  : <DATA_ROOT>/dirac-env/bin/mpirun -np 4  --bind-to none <DATA_ROOT>/m110/p01_euf_12/scratch/chen_jianqi/DIRAC_euf_12pair_gas1e_EuF_2497783/dirac.x (PID=2497818)
+  DIRAC command  : <DATA_ROOT>/dirac-env/bin/mpirun -np 4  --bind-to none <DATA_ROOT>/m110/p01_euf_12/scratch/<USER>/DIRAC_euf_12pair_gas1e_EuF_2497783/dirac.x (PID=2497818)
   content of the (master) scratch directory
   ------------------------------------------------------------------------------
                      name    size (MB)    last accessed
@@ -141,7 +141,7 @@
       Disk info:  used    available   capacity [GB]
                2066.192   1600.258     3666.450 
 
-  Copying <DATA_ROOT>/m110/p01_euf_12/scratch/chen_jianqi/DIRAC_euf_12pair_gas1e_EuF_2497783/CHECKPOINT.h5 to <DATA_ROOT>/m110/p01_euf_12/euf_12pair_gas1e_EuF.h5
+  Copying <DATA_ROOT>/m110/p01_euf_12/scratch/<USER>/DIRAC_euf_12pair_gas1e_EuF_2497783/CHECKPOINT.h5 to <DATA_ROOT>/m110/p01_euf_12/euf_12pair_gas1e_EuF.h5
   Native hdf5 checkpoint file was retrieved from scratch directory
   going to delete the scratch directory ... done
 

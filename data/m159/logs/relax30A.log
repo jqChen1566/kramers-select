@@ -1,14 +1,14 @@
 
   DIRAC pam script running:
 
-  user           : chen_jianqi
+  user           : <USER>
   machine        : <SERVER>
   date and time  : 2026-12-10 09:59:45.002447
   input dir      : <DATA_ROOT>/m159/test11/runA3
   pam command    : <DATA_ROOT>/dirac-src/build/pam
   all pam args   : ['--inp=relax30.inp', '--mol=NdF_so_ecp.mol', '--mpirun=<DATA_ROOT>/dirac-env/bin/mpirun -np 8', '--mb=6000', '--dirac=<DATA_ROOT>/m73/patched_bin/dirac.x', '--put=CHECKPOINT.h5', '--scratch=/dev/shm/m159_relaxA3', '--incmo', '--keep_scratch', '--get=KRCI_CVECS.*', '--noarch', '--nobackup']
   executable     : <DATA_ROOT>/m73/patched_bin/dirac.x
-  scratch dir    : /dev/shm/m159_relaxA3/chen_jianqi/DIRAC_relax30_NdF_so_ecp_4113326 (availspace=92.929[GB])
+  scratch dir    : /dev/shm/m159_relaxA3/<USER>/DIRAC_relax30_NdF_so_ecp_4113326 (availspace=92.929[GB])
   output file    : relax30_NdF_so_ecp.out
   DIRAC run      : parallel (launcher: <DATA_ROOT>/dirac-env/bin/mpirun)
   local disks    : False
@@ -23,16 +23,16 @@
   Setting environment variables (as specified explicitly or in .diracrc)
 
   Creating the scratch directory.
-  Copying <DATA_ROOT>/m73/patched_bin/dirac.x to /dev/shm/m159_relaxA3/chen_jianqi/DIRAC_relax30_NdF_so_ecp_4113326/dirac.x
-  Copying NdF_so_ecp.mol to /dev/shm/m159_relaxA3/chen_jianqi/DIRAC_relax30_NdF_so_ecp_4113326/MOLECULE.MOL
-  Copying relax30.inp to /dev/shm/m159_relaxA3/chen_jianqi/DIRAC_relax30_NdF_so_ecp_4113326/DIRAC.INP
-  Copying CHECKPOINT.h5 to /dev/shm/m159_relaxA3/chen_jianqi/DIRAC_relax30_NdF_so_ecp_4113326/CHECKPOINT.h5
-  Copying CHECKPOINT.h5 to /dev/shm/m159_relaxA3/chen_jianqi/DIRAC_relax30_NdF_so_ecp_4113326/CHECKPOINT.h5
+  Copying <DATA_ROOT>/m73/patched_bin/dirac.x to /dev/shm/m159_relaxA3/<USER>/DIRAC_relax30_NdF_so_ecp_4113326/dirac.x
+  Copying NdF_so_ecp.mol to /dev/shm/m159_relaxA3/<USER>/DIRAC_relax30_NdF_so_ecp_4113326/MOLECULE.MOL
+  Copying relax30.inp to /dev/shm/m159_relaxA3/<USER>/DIRAC_relax30_NdF_so_ecp_4113326/DIRAC.INP
+  Copying CHECKPOINT.h5 to /dev/shm/m159_relaxA3/<USER>/DIRAC_relax30_NdF_so_ecp_4113326/CHECKPOINT.h5
+  Copying CHECKPOINT.h5 to /dev/shm/m159_relaxA3/<USER>/DIRAC_relax30_NdF_so_ecp_4113326/CHECKPOINT.h5
   Basis set libraries (default)    : <DATA_ROOT>/m159/test11/runA3
                         <DATA_ROOT>/dirac-src/build/basis
                         <DATA_ROOT>/dirac-src/build/basis_dalton
                         <DATA_ROOT>/dirac-src/build/basis_ecp
-  DIRAC command  : <DATA_ROOT>/dirac-env/bin/mpirun -np 8  --bind-to none /dev/shm/m159_relaxA3/chen_jianqi/DIRAC_relax30_NdF_so_ecp_4113326/dirac.x (PID=4113354)
+  DIRAC command  : <DATA_ROOT>/dirac-env/bin/mpirun -np 8  --bind-to none /dev/shm/m159_relaxA3/<USER>/DIRAC_relax30_NdF_so_ecp_4113326/dirac.x (PID=4113354)
   content of the (master) scratch directory
   ------------------------------------------------------------------------------
                      name    size (MB)    last accessed
@@ -187,9 +187,9 @@
       Disk info:  used    available   capacity [GB]
                  85.357     38.372      123.729 
 
-  Copying /dev/shm/m159_relaxA3/chen_jianqi/DIRAC_relax30_NdF_so_ecp_4113326/KRCI_CVECS.INFO to <DATA_ROOT>/m159/test11/runA3/KRCI_CVECS.INFO
-  Copying /dev/shm/m159_relaxA3/chen_jianqi/DIRAC_relax30_NdF_so_ecp_4113326/KRCI_CVECS.73 to <DATA_ROOT>/m159/test11/runA3/KRCI_CVECS.73
-  Copying /dev/shm/m159_relaxA3/chen_jianqi/DIRAC_relax30_NdF_so_ecp_4113326/CHECKPOINT.h5 to <DATA_ROOT>/m159/test11/runA3/relax30_NdF_so_ecp.h5
+  Copying /dev/shm/m159_relaxA3/<USER>/DIRAC_relax30_NdF_so_ecp_4113326/KRCI_CVECS.INFO to <DATA_ROOT>/m159/test11/runA3/KRCI_CVECS.INFO
+  Copying /dev/shm/m159_relaxA3/<USER>/DIRAC_relax30_NdF_so_ecp_4113326/KRCI_CVECS.73 to <DATA_ROOT>/m159/test11/runA3/KRCI_CVECS.73
+  Copying /dev/shm/m159_relaxA3/<USER>/DIRAC_relax30_NdF_so_ecp_4113326/CHECKPOINT.h5 to <DATA_ROOT>/m159/test11/runA3/relax30_NdF_so_ecp.h5
   Native hdf5 checkpoint file was retrieved from scratch directory
   keeping the scratch directory
 

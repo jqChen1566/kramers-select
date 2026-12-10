@@ -1,14 +1,14 @@
 
   DIRAC pam script running:
 
-  user           : chen_jianqi
+  user           : <USER>
   machine        : <SERVER>
   date and time  : 2026-12-09 16:27:38.566350
   input dir      : <DATA_ROOT>/p33/m143/om9_11from8p
   pam command    : <DATA_ROOT>/dirac-install/share/dirac/pam
   all pam args   : ['--inp=om9_11from8p.inp', '--mol=NdF_so_ecp.mol', '--mpi=8', '--mb=4000', '--scratch=<DATA_ROOT>/p33/m143/om9_11from8p/scratch', '--noarch', '--nobackup', '--suffix=om9p', '--incmo', '--keep_scratch', '--get=KRCI_CVECS.*']
   executable     : <DATA_ROOT>/dirac-install/share/dirac/dirac.x
-  scratch dir    : <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487 (availspace=1581.394[GB])
+  scratch dir    : <DATA_ROOT>/p33/m143/om9_11from8p/scratch/<USER>/DIRAC_om9_11from8p_NdF_so_ecp_2945487 (availspace=1581.394[GB])
   output file    : om9_11from8p_NdF_so_ecp.om9p
   DIRAC run      : parallel (launcher: <DATA_ROOT>/dirac-env/bin/mpirun)
   local disks    : False
@@ -23,15 +23,15 @@
   Setting environment variables (as specified explicitly or in .diracrc)
 
   Creating the scratch directory.
-  Copying <DATA_ROOT>/dirac-install/share/dirac/dirac.x to <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/dirac.x
-  Copying NdF_so_ecp.mol to <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/MOLECULE.MOL
-  Copying om9_11from8p.inp to <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/DIRAC.INP
-  Copying CHECKPOINT.h5 to <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/CHECKPOINT.h5
+  Copying <DATA_ROOT>/dirac-install/share/dirac/dirac.x to <DATA_ROOT>/p33/m143/om9_11from8p/scratch/<USER>/DIRAC_om9_11from8p_NdF_so_ecp_2945487/dirac.x
+  Copying NdF_so_ecp.mol to <DATA_ROOT>/p33/m143/om9_11from8p/scratch/<USER>/DIRAC_om9_11from8p_NdF_so_ecp_2945487/MOLECULE.MOL
+  Copying om9_11from8p.inp to <DATA_ROOT>/p33/m143/om9_11from8p/scratch/<USER>/DIRAC_om9_11from8p_NdF_so_ecp_2945487/DIRAC.INP
+  Copying CHECKPOINT.h5 to <DATA_ROOT>/p33/m143/om9_11from8p/scratch/<USER>/DIRAC_om9_11from8p_NdF_so_ecp_2945487/CHECKPOINT.h5
   Basis set libraries (default)    : <DATA_ROOT>/p33/m143/om9_11from8p
                         <DATA_ROOT>/dirac-install/share/dirac/basis
                         <DATA_ROOT>/dirac-install/share/dirac/basis_dalton
                         <DATA_ROOT>/dirac-install/share/dirac/basis_ecp
-  DIRAC command  : <DATA_ROOT>/dirac-env/bin/mpirun -np 8  --bind-to none <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/dirac.x (PID=2945488)
+  DIRAC command  : <DATA_ROOT>/dirac-env/bin/mpirun -np 8  --bind-to none <DATA_ROOT>/p33/m143/om9_11from8p/scratch/<USER>/DIRAC_om9_11from8p_NdF_so_ecp_2945487/dirac.x (PID=2945488)
   content of the (master) scratch directory
   ------------------------------------------------------------------------------
                      name    size (MB)    last accessed
@@ -186,9 +186,9 @@
       Disk info:  used    available   capacity [GB]
                2110.654   1555.796     3666.450 
 
-  Copying <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/KRCI_CVECS.73 to <DATA_ROOT>/p33/m143/om9_11from8p/KRCI_CVECS.73
-  Copying <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/KRCI_CVECS.INFO to <DATA_ROOT>/p33/m143/om9_11from8p/KRCI_CVECS.INFO
-  Copying <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/CHECKPOINT.h5 to <DATA_ROOT>/p33/m143/om9_11from8p/om9_11from8p_NdF_so_ecp.h5
+  Copying <DATA_ROOT>/p33/m143/om9_11from8p/scratch/<USER>/DIRAC_om9_11from8p_NdF_so_ecp_2945487/KRCI_CVECS.73 to <DATA_ROOT>/p33/m143/om9_11from8p/KRCI_CVECS.73
+  Copying <DATA_ROOT>/p33/m143/om9_11from8p/scratch/<USER>/DIRAC_om9_11from8p_NdF_so_ecp_2945487/KRCI_CVECS.INFO to <DATA_ROOT>/p33/m143/om9_11from8p/KRCI_CVECS.INFO
+  Copying <DATA_ROOT>/p33/m143/om9_11from8p/scratch/<USER>/DIRAC_om9_11from8p_NdF_so_ecp_2945487/CHECKPOINT.h5 to <DATA_ROOT>/p33/m143/om9_11from8p/om9_11from8p_NdF_so_ecp.h5
   Native hdf5 checkpoint file was retrieved from scratch directory
   keeping the scratch directory
 
