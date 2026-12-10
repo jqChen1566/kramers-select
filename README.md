@@ -189,19 +189,36 @@ independent of this Python package and are not required for the ORCA route.
 
 ```bash
 python examples/n2_frontier/run_n2_frontier.py
+python examples/n2_benchmark/run_n2_benchmark.py
 python -m pytest
 ```
 
 `examples/n2_frontier/` contains the ten Kramers-pair criteria of the N2
 CAS(10,10) active space and the frontier-resolved selection that recovers the
-six valence pairs. `examples/lanthanide_criteria/` contains compact criteria
-tables for LaF, EuF and NdF.
+six valence pairs. `examples/n2_benchmark/` reproduces the N2 energy benchmark
+of Table S32: it derives the five selector orders from the same criteria and
+measures the top-$k$ sets with PySCF under the frozen-occupation protocol
+(requires `pip install pyscf`). `examples/lanthanide_criteria/` contains
+compact criteria tables for LaF, EuF and NdF.
+
+`examples/reanalysis/` reproduces the benchmark analyses and figures of the
+manuscript from the delivered energy and criterion tables: the fixed-reference
+`Delta E(k)` benchmark (D1), the doublet-averaging penalty (D2), the
+spinor-site comparison (D3), the window-closure stop rule (D5), the five-state
+composition mapping (D6), and the figure scripts for Figures 1, 3, 4, 5, 6 and
+7. The data files are small and relative-path only; the D3 RDM archives are
+described in its README and are not redistributed.
 
 ## 6. License and citation
 
-Released under the MIT License; see `LICENSE`. If you use this code, please
-cite:
+Released under the MIT License; see `LICENSE`. Citation metadata are provided
+in `CITATION.cff`; `.zenodo.json` holds the deposit metadata. If you use this
+code, please cite:
 
-> *Spinor-Resolved Active-Space Selection: Kramers-Pair Entropy and Mutual
-> Information from Exact Two-Particle Density Matrices* (manuscript in
-> preparation, 2026).
+> J. Chen, X. Zhou, Z. Wu, J. Li, *Kramers-Pair-Resolved Active-Space
+> Selection from Exact Two-Particle Density Matrices* (manuscript in
+> preparation, 2026). Software version 0.1.0,
+> https://github.com/jqChen1566/kramers-select.
+
+A DOI will be assigned at the first Zenodo release; add the DOI to
+`CITATION.cff` and `.zenodo.json` at that point.

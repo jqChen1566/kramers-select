@@ -1,0 +1,44 @@
+{
+  "title": "Kramers-Pair-Resolved Active-Space Selection from Exact Two-Particle Density Matrices",
+  "description": "<p>Spinor-resolved active-space selection for relativistic multiconfiguration calculations. Kramers pairs are the selection unit; exact active-space 1- and 2-RDMs from determinant-resolved KRMCSCF/LUCIAREL vectors define pair entropy, intra-pair mutual information, and inter-pair mutual information. The package provides the ORCA SOC-QDPT route, shell-coverage selection, frontier targets for linear molecules, and the DIRAC patch set used in the workflow.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "0.1.0",
+  "publication_date": "2026-12-10",
+  "creators": [
+    {
+      "name": "Chen, Jianqi",
+      "affiliation": "Jinan University"
+    },
+    {
+      "name": "Zhou, Xitong",
+      "affiliation": "Jinan University"
+    },
+    {
+      "name": "Wu, Zhilin",
+      "affiliation": "Foshan No. 1 High School"
+    },
+    {
+      "name": "Li, Juan",
+      "affiliation": "Jinan University"
+    }
+  ],
+  "keywords": [
+    "quantum chemistry",
+    "relativistic quantum chemistry",
+    "spin-orbit coupling",
+    "active space",
+    "Kramers pair",
+    "multireference",
+    "DIRAC",
+    "ORCA"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/jqChen1566/kramers-select",
+      "scheme": "url"
+    }
+  ]
+}

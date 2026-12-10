@@ -10,3 +10,5 @@ dist/
 venv/
 *.h5
 *.npz
+examples/reanalysis/*.pdf
+examples/reanalysis/*.png

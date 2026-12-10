@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Kramers-Pair-Resolved Active-Space Selection from Exact Two-Particle Density Matrices"
+abstract: >-
+  Spinor-resolved active-space selection for relativistic multiconfiguration
+  calculations. Kramers pairs are the selection unit; exact active-space 1- and
+  2-RDMs from determinant-resolved KRMCSCF/LUCIAREL vectors define pair entropy,
+  intra-pair mutual information, and inter-pair mutual information. The package
+  also provides the ORCA SOC-QDPT route, shell-coverage selection, frontier
+  targets for linear molecules, and the DIRAC patch set used in the workflow.
+version: "0.1.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/jqChen1566/kramers-select"
+url: "https://github.com/jqChen1566/kramers-select"
+keywords:
+  - quantum chemistry
+  - relativistic quantum chemistry
+  - spin-orbit coupling
+  - active space
+  - Kramers pair
+  - multireference
+  - DIRAC
+  - ORCA
+authors:
+  - family-names: Chen
+    given-names: Jianqi
+    affiliation: "Department of Chemistry, College of Chemistry and Materials Science, Jinan University, Guangzhou 510632, China"
+    email: chen_jianqi1566@163.com
+  - family-names: Zhou
+    given-names: Xitong
+    affiliation: "Department of Chemistry, College of Chemistry and Materials Science, Jinan University, Guangzhou 510632, China"
+  - family-names: Wu
+    given-names: Zhilin
+    affiliation: "Foshan No. 1 High School, Foshan 528000, China"
+  - family-names: Li
+    given-names: Juan
+    affiliation: "Department of Chemistry, College of Chemistry and Materials Science, Jinan University, Guangzhou 510632, China"
+    email: tchjli@jnu.edu.cn

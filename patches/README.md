@@ -11,7 +11,8 @@ only for the DIRAC route. Apply them from the DIRAC source root and rebuild
   `release-26` at HEAD `354eeb2`.
 - `master-mr450/`: the same changes for the current `master` sources at HEAD
   `6cc0d8f`. It contains patches `02`-`06`; the CI print threshold of `01` is
-  already present on `master`.
+  already present on `master`. The patch-set version, build commands, and test
+  steps are recorded in `master-mr450/README.md`.
 
 All patches were checked with `git apply --recount --check` and applied in
 order on clean checkouts of both baseline commits.
