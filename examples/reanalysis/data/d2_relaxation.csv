@@ -1,3 +1,3 @@
-selection,final_gradient,energy_Ha
-doublet_partial,5.2e-3,-659.386653
-single_partial,8.8e-2,-659.009620
+selection,final_gradient,energy_Ha,macro,converged,note
+doublet_partial,5.2e-3,-659.386653,7,false,partial run; 30-macro review converged setA and is pending update in v0.1.3
+single_partial,8.8e-2,-659.009620,9,false,partial run; 30-macro review did not converge setB; updated in v0.1.3
