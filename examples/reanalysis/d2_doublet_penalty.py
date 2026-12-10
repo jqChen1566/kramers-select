@@ -37,9 +37,9 @@ def main():
     delta_partial = relaxed["single_partial"][1] - relaxed["doublet_partial"][1]
     print(f"partial-relaxation gap: {delta_partial:.3f} Ha")
     print("gradients:", {key: value[0] for key, value in relaxed.items()})
-    print("Partial relaxation is not converged; the single-component set is")
-    print("farther from convergence, so the relaxed gap is below this value")
-    print("and is not established.")
+    print("The doublet-averaged set is converged; the single-component set is")
+    print("not, so the stopping-point gap is an upper bound on the relaxed")
+    print("penalty, not a final value.")
 
 
 if __name__ == "__main__":

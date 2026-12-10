@@ -1,0 +1,338 @@
+{
+ "epsilons": [
+  0.02,
+  0.04,
+  0.08
+ ],
+ "deltas_mHa": [
+  0.5,
+  1.0,
+  2.0
+ ],
+ "grid": [
+  {
+   "epsilon": 0.02,
+   "delta_mHa": 0.5,
+   "systems": {
+    "CeF3": {
+     "max_I_inter": 0.03454857325075948,
+     "energy_gain_mHa": null,
+     "by_I": true,
+     "by_energy": false,
+     "continue": true,
+     "size": 10,
+     "reference": 10,
+     "note": "I only; electron count changes 3->7"
+    },
+    "EuF": {
+     "max_I_inter": 1.037718552034017,
+     "energy_gain_mHa": -20.229,
+     "by_I": true,
+     "by_energy": true,
+     "continue": true,
+     "size": 12,
+     "reference": 12,
+     "note": "I or |Delta E|"
+    },
+    "NdF": {
+     "max_I_inter": 0.009515466434540543,
+     "energy_gain_mHa": -1.52,
+     "by_I": false,
+     "by_energy": true,
+     "continue": true,
+     "size": 14,
+     "reference": 11,
+     "note": "I or |Delta E|"
+    }
+   }
+  },
+  {
+   "epsilon": 0.02,
+   "delta_mHa": 1.0,
+   "systems": {
+    "CeF3": {
+     "max_I_inter": 0.03454857325075948,
+     "energy_gain_mHa": null,
+     "by_I": true,
+     "by_energy": false,
+     "continue": true,
+     "size": 10,
+     "reference": 10,
+     "note": "I only; electron count changes 3->7"
+    },
+    "EuF": {
+     "max_I_inter": 1.037718552034017,
+     "energy_gain_mHa": -20.229,
+     "by_I": true,
+     "by_energy": true,
+     "continue": true,
+     "size": 12,
+     "reference": 12,
+     "note": "I or |Delta E|"
+    },
+    "NdF": {
+     "max_I_inter": 0.009515466434540543,
+     "energy_gain_mHa": -1.52,
+     "by_I": false,
+     "by_energy": true,
+     "continue": true,
+     "size": 14,
+     "reference": 11,
+     "note": "I or |Delta E|"
+    }
+   }
+  },
+  {
+   "epsilon": 0.02,
+   "delta_mHa": 2.0,
+   "systems": {
+    "CeF3": {
+     "max_I_inter": 0.03454857325075948,
+     "energy_gain_mHa": null,
+     "by_I": true,
+     "by_energy": false,
+     "continue": true,
+     "size": 10,
+     "reference": 10,
+     "note": "I only; electron count changes 3->7"
+    },
+    "EuF": {
+     "max_I_inter": 1.037718552034017,
+     "energy_gain_mHa": -20.229,
+     "by_I": true,
+     "by_energy": true,
+     "continue": true,
+     "size": 12,
+     "reference": 12,
+     "note": "I or |Delta E|"
+    },
+    "NdF": {
+     "max_I_inter": 0.009515466434540543,
+     "energy_gain_mHa": -1.52,
+     "by_I": false,
+     "by_energy": false,
+     "continue": false,
+     "size": 11,
+     "reference": 11,
+     "note": "I or |Delta E|"
+    }
+   }
+  },
+  {
+   "epsilon": 0.04,
+   "delta_mHa": 0.5,
+   "systems": {
+    "CeF3": {
+     "max_I_inter": 0.03454857325075948,
+     "energy_gain_mHa": null,
+     "by_I": false,
+     "by_energy": false,
+     "continue": false,
+     "size": 8,
+     "reference": 10,
+     "note": "I only; electron count changes 3->7"
+    },
+    "EuF": {
+     "max_I_inter": 1.037718552034017,
+     "energy_gain_mHa": -20.229,
+     "by_I": true,
+     "by_energy": true,
+     "continue": true,
+     "size": 12,
+     "reference": 12,
+     "note": "I or |Delta E|"
+    },
+    "NdF": {
+     "max_I_inter": 0.009515466434540543,
+     "energy_gain_mHa": -1.52,
+     "by_I": false,
+     "by_energy": true,
+     "continue": true,
+     "size": 14,
+     "reference": 11,
+     "note": "I or |Delta E|"
+    }
+   }
+  },
+  {
+   "epsilon": 0.04,
+   "delta_mHa": 1.0,
+   "systems": {
+    "CeF3": {
+     "max_I_inter": 0.03454857325075948,
+     "energy_gain_mHa": null,
+     "by_I": false,
+     "by_energy": false,
+     "continue": false,
+     "size": 8,
+     "reference": 10,
+     "note": "I only; electron count changes 3->7"
+    },
+    "EuF": {
+     "max_I_inter": 1.037718552034017,
+     "energy_gain_mHa": -20.229,
+     "by_I": true,
+     "by_energy": true,
+     "continue": true,
+     "size": 12,
+     "reference": 12,
+     "note": "I or |Delta E|"
+    },
+    "NdF": {
+     "max_I_inter": 0.009515466434540543,
+     "energy_gain_mHa": -1.52,
+     "by_I": false,
+     "by_energy": true,
+     "continue": true,
+     "size": 14,
+     "reference": 11,
+     "note": "I or |Delta E|"
+    }
+   }
+  },
+  {
+   "epsilon": 0.04,
+   "delta_mHa": 2.0,
+   "systems": {
+    "CeF3": {
+     "max_I_inter": 0.03454857325075948,
+     "energy_gain_mHa": null,
+     "by_I": false,
+     "by_energy": false,
+     "continue": false,
+     "size": 8,
+     "reference": 10,
+     "note": "I only; electron count changes 3->7"
+    },
+    "EuF": {
+     "max_I_inter": 1.037718552034017,
+     "energy_gain_mHa": -20.229,
+     "by_I": true,
+     "by_energy": true,
+     "continue": true,
+     "size": 12,
+     "reference": 12,
+     "note": "I or |Delta E|"
+    },
+    "NdF": {
+     "max_I_inter": 0.009515466434540543,
+     "energy_gain_mHa": -1.52,
+     "by_I": false,
+     "by_energy": false,
+     "continue": false,
+     "size": 11,
+     "reference": 11,
+     "note": "I or |Delta E|"
+    }
+   }
+  },
+  {
+   "epsilon": 0.08,
+   "delta_mHa": 0.5,
+   "systems": {
+    "CeF3": {
+     "max_I_inter": 0.03454857325075948,
+     "energy_gain_mHa": null,
+     "by_I": false,
+     "by_energy": false,
+     "continue": false,
+     "size": 8,
+     "reference": 10,
+     "note": "I only; electron count changes 3->7"
+    },
+    "EuF": {
+     "max_I_inter": 1.037718552034017,
+     "energy_gain_mHa": -20.229,
+     "by_I": true,
+     "by_energy": true,
+     "continue": true,
+     "size": 12,
+     "reference": 12,
+     "note": "I or |Delta E|"
+    },
+    "NdF": {
+     "max_I_inter": 0.009515466434540543,
+     "energy_gain_mHa": -1.52,
+     "by_I": false,
+     "by_energy": true,
+     "continue": true,
+     "size": 14,
+     "reference": 11,
+     "note": "I or |Delta E|"
+    }
+   }
+  },
+  {
+   "epsilon": 0.08,
+   "delta_mHa": 1.0,
+   "systems": {
+    "CeF3": {
+     "max_I_inter": 0.03454857325075948,
+     "energy_gain_mHa": null,
+     "by_I": false,
+     "by_energy": false,
+     "continue": false,
+     "size": 8,
+     "reference": 10,
+     "note": "I only; electron count changes 3->7"
+    },
+    "EuF": {
+     "max_I_inter": 1.037718552034017,
+     "energy_gain_mHa": -20.229,
+     "by_I": true,
+     "by_energy": true,
+     "continue": true,
+     "size": 12,
+     "reference": 12,
+     "note": "I or |Delta E|"
+    },
+    "NdF": {
+     "max_I_inter": 0.009515466434540543,
+     "energy_gain_mHa": -1.52,
+     "by_I": false,
+     "by_energy": true,
+     "continue": true,
+     "size": 14,
+     "reference": 11,
+     "note": "I or |Delta E|"
+    }
+   }
+  },
+  {
+   "epsilon": 0.08,
+   "delta_mHa": 2.0,
+   "systems": {
+    "CeF3": {
+     "max_I_inter": 0.03454857325075948,
+     "energy_gain_mHa": null,
+     "by_I": false,
+     "by_energy": false,
+     "continue": false,
+     "size": 8,
+     "reference": 10,
+     "note": "I only; electron count changes 3->7"
+    },
+    "EuF": {
+     "max_I_inter": 1.037718552034017,
+     "energy_gain_mHa": -20.229,
+     "by_I": true,
+     "by_energy": true,
+     "continue": true,
+     "size": 12,
+     "reference": 12,
+     "note": "I or |Delta E|"
+    },
+    "NdF": {
+     "max_I_inter": 0.009515466434540543,
+     "energy_gain_mHa": -1.52,
+     "by_I": false,
+     "by_energy": false,
+     "continue": false,
+     "size": 11,
+     "reference": 11,
+     "note": "I or |Delta E|"
+    }
+   }
+  }
+ ]
+}

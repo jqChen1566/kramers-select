@@ -1,0 +1,14 @@
+{
+ "checkpoint": "D:\\project\\02-007_cjq21-2_\u65cb\u91cf\u6d3b\u6027\u7a7a\u95f4\\work\\m126\\data\\euf_12pair_gas1e_EuF.h5",
+ "n_mo": 253,
+ "n_basis": 303,
+ "overlap_packed_size": 46056,
+ "overlap_expected_size": 46056,
+ "occupied_pair_orbitals": 40,
+ "electron_pairs_in_occupied": 36.0,
+ "occupied_orthonormality_maxdev": 5.329070518200751e-15,
+ "atomic_population_sum": 40.00000000000002,
+ "significant_ao_populations": 40,
+ "note_pairing": "each h5 mobasis entry is one Kramers pair (253 pair orbitals, 303-dim basis)",
+ "assessment": "The checkpoint provides the Kramers-pair coefficients, the packed AO overlap and the occupations; the occupied space is orthonormal in that metric to the printed deviation.  A Kramers-paired IAO construction is therefore feasible from these data, but the free-atom minimal basis (IAO reference) is not stored and must be supplied from PySCF minao with an ECP-consistent basis.  Using the IAOs as the growth candidate pool additionally requires a CASCI in the IAO basis, which is not available in the current dataset; the IAO route is assessed as feasible but not exercised on a CI this round."
+}

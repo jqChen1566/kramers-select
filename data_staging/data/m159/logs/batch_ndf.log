@@ -1,0 +1,44 @@
+{"pool": "ndf14", "label": "abs_n_k3", "selected": [2, 3, 1], "k": 3, "energy": -658.234982885971, "determinants": 1}
+{"pool": "ndf14", "label": "abs_n_k4", "selected": [2, 3, 1, 6], "k": 4, "energy": -659.388394075183, "determinants": 9}
+{"pool": "ndf14", "label": "abs_n_k5", "selected": [2, 3, 1, 6, 4], "k": 5, "energy": -659.395992657218, "determinants": 27}
+{"pool": "ndf14", "label": "abs_n_k6", "selected": [2, 3, 1, 6, 4, 5], "k": 6, "energy": -659.403051999728, "determinants": 87}
+{"pool": "ndf14", "label": "abs_n_k7", "selected": [2, 3, 1, 6, 4, 5, 10], "k": 7, "energy": -659.417411923313, "determinants": 228}
+{"pool": "ndf14", "label": "abs_n_k8", "selected": [2, 3, 1, 6, 4, 5, 10, 9], "k": 8, "energy": -659.42187697822, "determinants": 465}
+{"pool": "ndf14", "label": "abs_n_k9", "selected": [2, 3, 1, 6, 4, 5, 10, 9, 8], "k": 9, "energy": -659.42353131627, "determinants": 908}
+{"pool": "ndf14", "label": "abs_n_k10", "selected": [2, 3, 1, 6, 4, 5, 10, 9, 8, 11], "k": 10, "energy": -659.431761354779, "determinants": 1651}
+{"pool": "ndf14", "label": "abs_n_k11", "selected": [2, 3, 1, 6, 4, 5, 10, 9, 8, 11, 7], "k": 11, "energy": -659.439711537713, "determinants": 2816}
+{"pool": "ndf14", "label": "abs_n_k12", "selected": [2, 3, 1, 6, 4, 5, 10, 9, 8, 11, 7, 12], "k": 12, "energy": -659.440407509005, "determinants": 4691}
+{"pool": "ndf14", "label": "abs_n_k13", "selected": [2, 3, 1, 6, 4, 5, 10, 9, 8, 11, 7, 12, 13], "k": 13, "energy": -659.440475855598, "determinants": 7275}
+{"pool": "ndf14", "label": "abs_n_k14", "selected": [2, 3, 1, 6, 4, 5, 10, 9, 8, 11, 7, 12, 13, 14], "k": 14, "energy": -659.441068799668, "determinants": 11187}
+{"pool": "ndf14", "label": "s_pp_k4", "selected": [2, 1, 3, 4], "k": 4, "energy": -658.253070166899, "determinants": 6}
+{"pool": "ndf14", "label": "s_pp_k5", "selected": [2, 1, 3, 4, 5], "k": 5, "energy": -658.289950513863, "determinants": 27}
+{"pool": "ndf14", "label": "s_pp_k7", "selected": [2, 1, 3, 4, 5, 6, 9], "k": 7, "energy": -659.407545249982, "determinants": 205}
+{"pool": "ndf14", "label": "s_pp_k8", "selected": [2, 1, 3, 4, 5, 6, 9, 8], "k": 8, "energy": -659.409521544249, "determinants": 447}
+{"pool": "ndf14", "label": "s_pp_k9", "selected": [2, 1, 3, 4, 5, 6, 9, 8, 7], "k": 9, "energy": -659.420636642512, "determinants": 882}
+{"pool": "ndf14", "label": "s_pp_k10", "selected": [2, 1, 3, 4, 5, 6, 9, 8, 7, 11], "k": 10, "energy": -659.43133384267, "determinants": 1604}
+{"pool": "ndf14", "label": "I_k3", "selected": [3, 6, 10], "k": 3, "energy": -658.810709691255, "determinants": 3}
+{"pool": "ndf14", "label": "I_k4", "selected": [3, 6, 10, 11], "k": 4, "energy": -658.89187991533, "determinants": 15}
+{"pool": "ndf14", "label": "I_k5", "selected": [3, 6, 10, 11, 1], "k": 5, "energy": -659.317382400836, "determinants": 54}
+{"pool": "ndf14", "label": "I_k6", "selected": [3, 6, 10, 11, 1, 2], "k": 6, "energy": -659.407349479472, "determinants": 119}
+{"pool": "ndf14", "label": "I_k7", "selected": [3, 6, 10, 11, 1, 2, 4], "k": 7, "energy": -659.414949632801, "determinants": 219}
+{"pool": "ndf14", "label": "I_k8", "selected": [3, 6, 10, 11, 1, 2, 4, 7], "k": 8, "energy": -659.416749141581, "determinants": 478}
+{"pool": "ndf14", "label": "I_k9", "selected": [3, 6, 10, 11, 1, 2, 4, 7, 8], "k": 9, "energy": -659.424377062985, "determinants": 938}
+{"pool": "ndf14", "label": "I_k10", "selected": [3, 6, 10, 11, 1, 2, 4, 7, 8, 5], "k": 10, "energy": -659.433501454976, "determinants": 1761}
+{"pool": "ndf14", "label": "score_k3", "selected": [3, 6, 1], "k": 3, "energy": -659.298239446781, "determinants": 2}
+{"pool": "ndf14", "label": "score_k5", "selected": [3, 6, 1, 2, 10], "k": 5, "energy": -659.402839808008, "determinants": 40}
+{"pool": "ndf14", "label": "score_k8", "selected": [3, 6, 1, 2, 10, 11, 4, 5], "k": 8, "energy": -659.421944861376, "determinants": 495}
+{"pool": "ndf14", "label": "score_k9", "selected": [3, 6, 1, 2, 10, 11, 4, 5, 8], "k": 9, "energy": -659.426740594435, "determinants": 973}
+{"pool": "ndf14", "label": "energy_k5", "selected": [6, 1, 3, 2, 5], "k": 5, "energy": -659.395459147772, "determinants": 40}
+{"pool": "ndf14", "label": "energy_k8", "selected": [6, 1, 3, 2, 5, 4, 10, 7], "k": 8, "energy": -659.418674076777, "determinants": 495}
+{"pool": "ndf14", "label": "energy_k9", "selected": [6, 1, 3, 2, 5, 4, 10, 7, 8], "k": 9, "energy": -659.425723674073, "determinants": 973}
+{"pool": "ndf14", "label": "energy_k12", "selected": [6, 1, 3, 2, 5, 4, 10, 7, 8, 11, 9, 14], "k": 12, "energy": -659.440014962784, "determinants": 4691}
+{"pool": "ndf14", "label": "energy_k13", "selected": [6, 1, 3, 2, 5, 4, 10, 7, 8, 11, 9, 14, 12], "k": 13, "energy": -659.440993195491, "determinants": 7483}
+{"pool": "ndf14", "label": "random1_k5", "selected": [10, 8, 11, 3, 7], "k": 5, "energy": -659.112861054095, "determinants": 45}
+{"pool": "ndf14", "label": "random1_k8", "selected": [10, 8, 11, 3, 7, 12, 5, 14], "k": 8, "energy": -659.183594342365, "determinants": 850}
+{"pool": "ndf14", "label": "random1_k11", "selected": [10, 8, 11, 3, 7, 12, 5, 14, 9, 13, 4], "k": 11, "energy": -659.266960728688, "determinants": 3098}
+{"pool": "ndf14", "label": "random2_k5", "selected": [1, 3, 13, 2, 9], "k": 5, "energy": -658.946692640137, "determinants": 30}
+{"pool": "ndf14", "label": "random2_k8", "selected": [1, 3, 13, 2, 9, 6, 14, 5], "k": 8, "energy": -659.399068564303, "determinants": 574}
+{"pool": "ndf14", "label": "random2_k11", "selected": [1, 3, 13, 2, 9, 6, 14, 5, 11, 4, 12], "k": 11, "energy": -659.416775554685, "determinants": 2898}
+{"pool": "ndf14", "label": "random3_k5", "selected": [5, 6, 10, 12, 2], "k": 5, "energy": -659.287249374328, "determinants": 49}
+{"pool": "ndf14", "label": "random3_k8", "selected": [5, 6, 10, 12, 2, 4, 8, 1], "k": 8, "energy": -659.348147318434, "determinants": 495}
+{"pool": "ndf14", "label": "random3_k11", "selected": [5, 6, 10, 12, 2, 4, 8, 1, 3, 14, 7], "k": 11, "energy": -659.427101691879, "determinants": 3215}

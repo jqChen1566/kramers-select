@@ -1,0 +1,48 @@
+Wed Dec  9 09:59:19 AM CST 2026
+macros=1
+ <<< MACRO ITERATION  1 >>>
+* Convergence on norm of error vector (gradient).
+scratch=24G
+                        Total energy       =     -10943.15165533
+Wed Dec  9 10:29:20 AM CST 2026
+macros=11
+ <<< MACRO ITERATION  9 >>>
+* Convergence on norm of error vector (gradient).
+scratch=6.0G
+                        Total energy       =     -10943.15165533
+Wed Dec  9 10:59:22 AM CST 2026
+macros=20
+ <<< MACRO ITERATION 18 >>>
+* Convergence on norm of error vector (gradient).
+scratch=6.4G
+                        Total energy       =     -10943.15165533
+Wed Dec  9 11:29:22 AM CST 2026
+macros=26
+ <<< MACRO ITERATION 23 >>>
+* Convergence on norm of error vector (gradient).
+scratch=24G
+                        Total energy       =     -10943.15165533
+Wed Dec  9 11:59:22 AM CST 2026
+macros=31
+ <<< MACRO ITERATION 28 >>>
+* Convergence on norm of error vector (gradient).
+scratch=6.0G
+                        Total energy       =     -10943.15165533
+Wed Dec  9 12:29:22 PM CST 2026
+macros=38
+ <<< MACRO ITERATION 35 >>>
+* Convergence on norm of error vector (gradient).
+scratch=8.0K
+     Final KR-MCSCF energy:    -10943.221257452276
+Wed Dec  9 12:59:22 PM CST 2026
+macros=38
+ <<< MACRO ITERATION 35 >>>
+* Convergence on norm of error vector (gradient).
+scratch=8.0K
+     Final KR-MCSCF energy:    -10943.221257452276
+Wed Dec  9 01:29:22 PM CST 2026
+macros=38
+ <<< MACRO ITERATION 35 >>>
+* Convergence on norm of error vector (gradient).
+scratch=8.0K
+     Final KR-MCSCF energy:    -10943.221257452276

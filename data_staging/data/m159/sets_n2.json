@@ -1,0 +1,244 @@
+[
+ {
+  "label": "abs_n_k5",
+  "pairs": [
+   3,
+   4,
+   7,
+   8,
+   6
+  ],
+  "aliases": [
+   "abs_n_k5",
+   "s_p_k5",
+   "I_k5",
+   "score_k5"
+  ]
+ },
+ {
+  "label": "abs_n_k6",
+  "pairs": [
+   3,
+   4,
+   7,
+   8,
+   6,
+   9
+  ],
+  "aliases": [
+   "abs_n_k6",
+   "s_p_k6"
+  ]
+ },
+ {
+  "label": "abs_n_k7",
+  "pairs": [
+   3,
+   4,
+   7,
+   8,
+   6,
+   9,
+   2
+  ],
+  "aliases": [
+   "abs_n_k7",
+   "s_p_k7",
+   "s_pp_k7",
+   "I_k7",
+   "score_k7"
+  ]
+ },
+ {
+  "label": "abs_n_k8",
+  "pairs": [
+   3,
+   4,
+   7,
+   8,
+   6,
+   9,
+   2,
+   5
+  ],
+  "aliases": [
+   "abs_n_k8",
+   "s_p_k8",
+   "s_pp_k8",
+   "I_k8",
+   "score_k8"
+  ]
+ },
+ {
+  "label": "abs_n_k9",
+  "pairs": [
+   3,
+   4,
+   7,
+   8,
+   6,
+   9,
+   2,
+   5,
+   1
+  ],
+  "aliases": [
+   "abs_n_k9",
+   "s_p_k9",
+   "s_pp_k9",
+   "I_k9",
+   "score_k9"
+  ]
+ },
+ {
+  "label": "abs_n_k10",
+  "pairs": [
+   3,
+   4,
+   7,
+   8,
+   6,
+   9,
+   2,
+   5,
+   1,
+   10
+  ],
+  "aliases": [
+   "abs_n_k10",
+   "s_p_k10",
+   "s_pp_k10",
+   "I_k10",
+   "score_k10"
+  ]
+ },
+ {
+  "label": "s_pp_k5",
+  "pairs": [
+   3,
+   4,
+   7,
+   8,
+   9
+  ],
+  "aliases": [
+   "s_pp_k5"
+  ]
+ },
+ {
+  "label": "s_pp_k6",
+  "pairs": [
+   3,
+   4,
+   7,
+   8,
+   9,
+   2
+  ],
+  "aliases": [
+   "s_pp_k6"
+  ]
+ },
+ {
+  "label": "I_k6",
+  "pairs": [
+   3,
+   4,
+   8,
+   7,
+   6,
+   2
+  ],
+  "aliases": [
+   "I_k6",
+   "score_k6"
+  ]
+ },
+ {
+  "label": "random1_k5",
+  "pairs": [
+   3,
+   8,
+   7,
+   5,
+   10
+  ],
+  "aliases": [
+   "random1_k5"
+  ]
+ },
+ {
+  "label": "random1_k8",
+  "pairs": [
+   3,
+   8,
+   7,
+   5,
+   10,
+   9,
+   4,
+   2
+  ],
+  "aliases": [
+   "random1_k8"
+  ]
+ },
+ {
+  "label": "random2_k5",
+  "pairs": [
+   1,
+   6,
+   9,
+   4,
+   5
+  ],
+  "aliases": [
+   "random2_k5"
+  ]
+ },
+ {
+  "label": "random2_k8",
+  "pairs": [
+   1,
+   6,
+   9,
+   4,
+   5,
+   2,
+   8,
+   7
+  ],
+  "aliases": [
+   "random2_k8"
+  ]
+ },
+ {
+  "label": "random3_k5",
+  "pairs": [
+   4,
+   1,
+   3,
+   10,
+   2
+  ],
+  "aliases": [
+   "random3_k5"
+  ]
+ },
+ {
+  "label": "random3_k8",
+  "pairs": [
+   4,
+   1,
+   3,
+   10,
+   2,
+   9,
+   6,
+   7
+  ],
+  "aliases": [
+   "random3_k8"
+  ]
+ }
+]

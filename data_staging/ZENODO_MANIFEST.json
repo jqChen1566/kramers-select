@@ -1,0 +1,53 @@
+{
+ "note": "Files listed here are distributed through the Zenodo record, not GitHub.",
+ "files": [
+  {
+   "path": "work/m143/m143_om9_11from8p_rdm.npz",
+   "bytes": 5636868,
+   "sha256": "7a20921ed147d66bd176a2e55c8e1aacb7638f3018a7ba358df547b7a135be7b",
+   "reason": "raw CI/NEWORB or DIRAC output; not for the GitHub data directory"
+  },
+  {
+   "path": "work/m143/m143_om9_11from8p_minus_rdm.npz",
+   "bytes": 5636868,
+   "sha256": "692239f8ac591471ab9e5e7d8c7efac4678c645e7e3f684361535cd5d73a1f66",
+   "reason": "raw CI/NEWORB or DIRAC output; not for the GitHub data directory"
+  },
+  {
+   "path": "work/m143/om9_11from8p_NdF_so_ecp.h5",
+   "bytes": 506114,
+   "sha256": "ee5606119cb2de011b7c550e680109b17d9dff679fe8fcabee3abb905a91500d",
+   "reason": "raw CI/NEWORB or DIRAC output; not for the GitHub data directory"
+  },
+  {
+   "path": "work/m143/om9_11from8p_NdF_so_ecp.om9p",
+   "bytes": 1369217,
+   "sha256": "66140ef6d8f8f1cfe1e011e42355290ee2f2b9be04cbcb68ab75bcb024f6cd5b",
+   "reason": "raw CI/NEWORB or DIRAC output; not for the GitHub data directory"
+  },
+  {
+   "path": "work/m143/om9_11from8p_minus_lf_NdF_so_ecp.om9mL",
+   "bytes": 1518109,
+   "sha256": "b9f08e574743a2de27ae1475140cfd297e2be984e8e4543bf3bb03ea62cab307",
+   "reason": "raw CI/NEWORB or DIRAC output; not for the GitHub data directory"
+  },
+  {
+   "path": "work/m143/KRCI_CVECS.73",
+   "bytes": 38876,
+   "sha256": "7c9834608576879f909014c27f918686a9b3a4c6c1a0410599f017b14a14bf48",
+   "reason": "raw CI/NEWORB or DIRAC output; not for the GitHub data directory"
+  },
+  {
+   "path": "work/m126/data/euf_12pair_gas1e_EuF.h5",
+   "bytes": 23848452,
+   "sha256": "5d4b5de56e85a11bd7ab584d6968f4ec43cdf0c331fa907833794d8595e81617",
+   "reason": "raw CI/NEWORB or DIRAC output; not for the GitHub data directory"
+  },
+  {
+   "path": "work/m126/data/euf_12pair_gas1e_EuF.out",
+   "bytes": 5313182,
+   "sha256": "2561011bcacaab72e14e65355f5340e4ca25560259f56bc94f2a5711f92a7d1c",
+   "reason": "raw CI/NEWORB or DIRAC output; not for the GitHub data directory"
+  }
+ ]
+}

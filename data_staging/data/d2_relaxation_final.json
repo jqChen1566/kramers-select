@@ -1,0 +1,62 @@
+{
+ "system": "NdF 11-pair, Omega=9/2, fixed-orbital CASCI and partial relaxation",
+ "doublet_averaged_space": {
+  "natural_pairs": [
+   1,
+   2,
+   3,
+   4,
+   8
+  ],
+  "scf_pairs": [
+   6,
+   3,
+   1,
+   2,
+   7
+  ],
+  "fixed_orbital_energy_Ha": -659.300359267,
+  "fixed_orbital_determinants": 9,
+  "relaxed_final_gradient": 3.2e-06,
+  "relaxed_energy_Ha": -659.423223183,
+  "relaxed_converged": true
+ },
+ "single_component_space": {
+  "natural_pairs": [
+   1,
+   5,
+   6,
+   7,
+   8
+  ],
+  "scf_pairs": [
+   6,
+   10,
+   11,
+   5,
+   7
+  ],
+  "fixed_orbital_energy_Ha": -656.670482481,
+  "fixed_orbital_determinants": 1,
+  "relaxed_final_gradient": 6.996,
+  "relaxed_energy_Ha": -659.065660172,
+  "relaxed_converged": false,
+  "relaxed_note": "stopped at the 30-macro cap with a diverging gradient"
+ },
+ "fixed_orbital_delta_E_Ha": 2.629876786,
+ "relaxed_delta_E_Ha": 0.357563011,
+ "relaxed_delta_E_mHa": 357.6,
+ "relaxed_delta_E_bound": "upper bound; the single-component space is not converged",
+ "alternative_mapping": {
+  "scf_pairs": [
+   6,
+   5,
+   1,
+   2,
+   7
+  ],
+  "energy_Ha": -659.27821153,
+  "determinants": 9,
+  "delta_vs_main_mHa": 22.1
+ }
+}

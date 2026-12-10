@@ -1,0 +1,203 @@
+
+  DIRAC pam script running:
+
+  user           : chen_jianqi
+  machine        : <SERVER>
+  date and time  : 2026-12-09 16:27:38.566350
+  input dir      : <DATA_ROOT>/p33/m143/om9_11from8p
+  pam command    : <DATA_ROOT>/dirac-install/share/dirac/pam
+  all pam args   : ['--inp=om9_11from8p.inp', '--mol=NdF_so_ecp.mol', '--mpi=8', '--mb=4000', '--scratch=<DATA_ROOT>/p33/m143/om9_11from8p/scratch', '--noarch', '--nobackup', '--suffix=om9p', '--incmo', '--keep_scratch', '--get=KRCI_CVECS.*']
+  executable     : <DATA_ROOT>/dirac-install/share/dirac/dirac.x
+  scratch dir    : <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487 (availspace=1581.394[GB])
+  output file    : om9_11from8p_NdF_so_ecp.om9p
+  DIRAC run      : parallel (launcher: <DATA_ROOT>/dirac-env/bin/mpirun)
+  local disks    : False
+  rsh/rcp        : ssh / scp
+  machine file   : None
+
+  Setting MKL and OPENMP environment to default values (if not set already)
+   MKL_NUM_THREADS = 1
+   MKL_DYNAMIC = "FALSE"
+   OMP_NUM_THREADS = 1
+   OMP_DYNAMIC="FALSE"
+  Setting environment variables (as specified explicitly or in .diracrc)
+
+  Creating the scratch directory.
+  Copying <DATA_ROOT>/dirac-install/share/dirac/dirac.x to <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/dirac.x
+  Copying NdF_so_ecp.mol to <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/MOLECULE.MOL
+  Copying om9_11from8p.inp to <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/DIRAC.INP
+  Copying CHECKPOINT.h5 to <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/CHECKPOINT.h5
+  Basis set libraries (default)    : <DATA_ROOT>/p33/m143/om9_11from8p
+                        <DATA_ROOT>/dirac-install/share/dirac/basis
+                        <DATA_ROOT>/dirac-install/share/dirac/basis_dalton
+                        <DATA_ROOT>/dirac-install/share/dirac/basis_ecp
+  DIRAC command  : <DATA_ROOT>/dirac-env/bin/mpirun -np 8  --bind-to none <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/dirac.x (PID=2945488)
+  content of the (master) scratch directory
+  ------------------------------------------------------------------------------
+                     name    size (MB)    last accessed
+  ------------------------------------------------------------------------------
+           LUCIAREL.OUT.5      0.002   12/09/2026 04:27:41 PM
+              energies.CI      0.000   12/09/2026 04:27:42 PM
+             LUSC41_REL.0      0.038   12/09/2026 04:27:41 PM
+                  LOWDMAT      0.148   12/09/2026 04:27:41 PM
+             LUSC37_REL.0      0.004   12/09/2026 04:27:41 PM
+             LUSC38_REL.5      0.000   12/09/2026 04:27:41 PM
+                   PAMBCI      0.217   12/09/2026 04:27:48 PM
+                  dirac.x     97.931   12/09/2026 04:27:38 PM
+             LUSC38_REL.4      0.000   12/09/2026 04:27:41 PM
+              CIDIA_REL.0      0.038   12/09/2026 04:27:41 PM
+             LUSC41_REL.1      0.000   12/09/2026 04:27:41 PM
+              LUSC2_REL.3      0.000   12/09/2026 04:27:41 PM
+             LUSC35_REL.7      0.000   12/09/2026 04:27:41 PM
+            KRCI_CVECS.73      0.038   12/09/2026 04:27:41 PM
+             LUSC39_REL.4      0.000   12/09/2026 04:27:41 PM
+             LUSC41_REL.6      0.000   12/09/2026 04:27:41 PM
+                INDICES.3      0.154   12/09/2026 04:27:42 PM
+              LUSC1_REL.6      0.000   12/09/2026 04:27:41 PM
+             HCFILE_REL.2      0.000   12/09/2026 04:27:41 PM
+             LUSC34_REL.7      0.000   12/09/2026 04:27:41 PM
+        interface_mo_coef      0.593   12/09/2026 04:27:41 PM
+              LUSC3_REL.3      0.000   12/09/2026 04:27:41 PM
+           LUCIAREL.OUT.2      0.002   12/09/2026 04:27:41 PM
+             LUSC35_REL.3      0.000   12/09/2026 04:27:41 PM
+            CHECKPOINT.h5      0.494   12/09/2026 04:27:38 PM
+             LUSC34_REL.5      0.000   12/09/2026 04:27:41 PM
+             LUSC35_REL.2      0.000   12/09/2026 04:27:41 PM
+             LUSC38_REL.2      0.000   12/09/2026 04:27:41 PM
+             LUSC38_REL.6      0.000   12/09/2026 04:27:41 PM
+                dirac.xml      0.001   12/09/2026 04:27:40 PM
+              LUSC3_REL.7      0.000   12/09/2026 04:27:41 PM
+             LUSC36_REL.0      0.000   12/09/2026 04:27:41 PM
+           LUCIAREL.OUT.4      0.002   12/09/2026 04:27:41 PM
+             LUSC41_REL.5      0.000   12/09/2026 04:27:41 PM
+             MOLECULE.MOL      0.000   12/09/2026 04:23:10 PM
+             HCFILE_REL.7      0.000   12/09/2026 04:27:41 PM
+             HCFILE_REL.6      0.000   12/09/2026 04:27:41 PM
+               4IND1XXXX0    687.629   12/09/2026 04:40:52 PM
+              LUSC3_REL.1      0.000   12/09/2026 04:27:41 PM
+                INDICES.4      0.154   12/09/2026 04:27:42 PM
+             LUSC34_REL.6      0.000   12/09/2026 04:27:41 PM
+             LUSC34_REL.0      0.000   12/09/2026 04:27:41 PM
+                INDICES.0      0.154   12/09/2026 04:27:42 PM
+                  MNF.INP      0.002   12/09/2026 04:27:40 PM
+              LUSC1_REL.1      0.000   12/09/2026 04:27:41 PM
+              CIDIA_REL.3      0.001   12/09/2026 04:27:41 PM
+              LUSC1_REL.5      0.000   12/09/2026 04:27:41 PM
+              CIDIA_REL.5      0.001   12/09/2026 04:27:41 PM
+             LUSC36_REL.1      0.000   12/09/2026 04:27:41 PM
+             LUSC41_REL.4      0.000   12/09/2026 04:27:41 PM
+                   PAMRSP      0.000   12/09/2026 04:27:48 PM
+             LUSC36_REL.3      0.000   12/09/2026 04:27:41 PM
+             LUSC39_REL.6      0.000   12/09/2026 04:27:41 PM
+             LUSC35_REL.5      0.000   12/09/2026 04:27:41 PM
+              LUSC1_REL.4      0.000   12/09/2026 04:27:41 PM
+             LUSC41_REL.7      0.000   12/09/2026 04:27:41 PM
+              LUSC2_REL.2      0.000   12/09/2026 04:27:41 PM
+              LUSC2_REL.4      0.000   12/09/2026 04:27:41 PM
+                KRMC_FOCK      0.657   12/09/2026 04:27:41 PM
+                INDICES.7      0.154   12/09/2026 04:27:42 PM
+              LUSC3_REL.5      0.000   12/09/2026 04:27:41 PM
+             LUSC36_REL.6      0.000   12/09/2026 04:27:41 PM
+                INDICES.6      0.154   12/09/2026 04:27:42 PM
+             LUSC41_REL.3      0.000   12/09/2026 04:27:41 PM
+             HCFILE_REL.3      0.000   12/09/2026 04:27:41 PM
+             LUSC37_REL.3      0.000   12/09/2026 04:27:41 PM
+                INDICES.5      0.154   12/09/2026 04:27:42 PM
+                   PAMBOE      0.249   12/09/2026 04:27:48 PM
+        schema_labels.txt      0.017   12/09/2026 04:27:38 PM
+           LUCIAREL.OUT.7      0.002   12/09/2026 04:27:41 PM
+             LUSC36_REL.5      0.000   12/09/2026 04:27:41 PM
+              LUSC3_REL.0      0.000   12/09/2026 04:27:41 PM
+             LUSC34_REL.2      0.000   12/09/2026 04:27:41 PM
+             OPERATORS.h5      1.084   12/09/2026 04:27:40 PM
+                  KRMCSCF      0.514   12/09/2026 04:27:41 PM
+             LUSC34_REL.1      0.000   12/09/2026 04:27:41 PM
+             LUSC38_REL.1      0.000   12/09/2026 04:27:41 PM
+             LUSC37_REL.7      0.000   12/09/2026 04:27:41 PM
+              CIDIA_REL.4      0.002   12/09/2026 04:27:41 PM
+              CIDIA_REL.6      0.002   12/09/2026 04:27:41 PM
+          KRCI_CVECS.INFO      0.000   12/09/2026 04:27:41 PM
+           LUCIAREL.OUT.3      0.002   12/09/2026 04:27:41 PM
+             LUSC35_REL.6      0.000   12/09/2026 04:27:41 PM
+             LUSC39_REL.2      0.000   12/09/2026 04:27:41 PM
+             LUSC37_REL.6      0.000   12/09/2026 04:27:41 PM
+             LUSC37_REL.2      0.000   12/09/2026 04:27:41 PM
+                DIRAC.INP      0.000   12/09/2026 04:23:11 PM
+              LUSC2_REL.7      0.000   12/09/2026 04:27:41 PM
+                INDICES.2      0.154   12/09/2026 04:27:42 PM
+              LUSC3_REL.6      0.000   12/09/2026 04:27:41 PM
+             interface_ao      0.007   12/09/2026 04:27:41 PM
+                 DIAPAR.1      0.011   12/09/2026 04:27:42 PM
+             LUSC38_REL.0      0.000   12/09/2026 04:27:41 PM
+              LUSC2_REL.6      0.000   12/09/2026 04:27:41 PM
+               RECP_INT_Z      0.176   12/09/2026 04:27:41 PM
+                 AOPROPER      0.000   12/09/2026 04:27:41 PM
+               RECP_INT_C      0.029   12/09/2026 04:27:41 PM
+             LUSC36_REL.4      0.000   12/09/2026 04:27:41 PM
+             LUSC39_REL.3      0.000   12/09/2026 04:27:41 PM
+             LUSC34_REL.3      0.000   12/09/2026 04:27:41 PM
+             LUSC39_REL.0      0.000   12/09/2026 04:27:41 PM
+              LUSC2_REL.1      0.000   12/09/2026 04:27:41 PM
+               RECP_INT_X      0.176   12/09/2026 04:27:41 PM
+              LUSC3_REL.2      0.000   12/09/2026 04:27:41 PM
+             LUSC39_REL.5      0.000   12/09/2026 04:27:41 PM
+             LUSC38_REL.7      0.000   12/09/2026 04:27:41 PM
+                  AOMOMAT      0.296   12/09/2026 04:27:41 PM
+              LUSC3_REL.4      0.000   12/09/2026 04:27:41 PM
+             HCFILE_REL.4      0.000   12/09/2026 04:27:41 PM
+              LUSC2_REL.5      0.000   12/09/2026 04:27:41 PM
+             LUSC39_REL.7      0.000   12/09/2026 04:27:41 PM
+             LUSC35_REL.4      0.000   12/09/2026 04:27:41 PM
+              LUSC1_REL.0      0.000   12/09/2026 04:27:41 PM
+             LUSC41_REL.2      0.000   12/09/2026 04:27:41 PM
+                 4INDINFO      0.147   12/09/2026 04:27:41 PM
+             HCFILE_REL.0      0.038   12/09/2026 04:27:41 PM
+             MOLECULE.XYZ      0.000   12/09/2026 04:27:41 PM
+             LUSC35_REL.1      0.000   12/09/2026 04:27:41 PM
+              CIDIA_REL.2      0.001   12/09/2026 04:27:41 PM
+             LUSC35_REL.0      0.000   12/09/2026 04:27:41 PM
+              LUSC2_REL.0      0.000   12/09/2026 04:27:41 PM
+             LUSC37_REL.5      0.000   12/09/2026 04:27:41 PM
+              CIDIA_REL.7      0.003   12/09/2026 04:27:41 PM
+           LUCIAREL.OUT.1      0.002   12/09/2026 04:27:41 PM
+             LUSC37_REL.1      0.000   12/09/2026 04:27:41 PM
+              LUSC1_REL.7      0.000   12/09/2026 04:27:41 PM
+              LUSC1_REL.2      0.000   12/09/2026 04:27:41 PM
+             LUSC36_REL.2      0.000   12/09/2026 04:27:41 PM
+             LUSC38_REL.3      0.000   12/09/2026 04:27:41 PM
+                   DFFCK1      0.176   12/09/2026 04:27:41 PM
+                INDICES.1      0.154   12/09/2026 04:27:42 PM
+                   MCDENS      0.001   12/09/2026 04:41:52 PM
+              CIDIA_REL.1      0.001   12/09/2026 04:27:41 PM
+             HCFILE_REL.5      0.000   12/09/2026 04:27:41 PM
+             LUSC34_REL.4      0.000   12/09/2026 04:27:41 PM
+             LUSC37_REL.4      0.000   12/09/2026 04:27:41 PM
+          INFO.TTSS_BLOCK      0.066   12/09/2026 04:27:42 PM
+             LUSC39_REL.1      0.000   12/09/2026 04:27:41 PM
+             LUSC36_REL.7      0.000   12/09/2026 04:27:41 PM
+           LUCIAREL.OUT.6      0.002   12/09/2026 04:27:41 PM
+              refvec.luci      0.060   12/09/2026 04:41:52 PM
+              LUSC1_REL.3      0.000   12/09/2026 04:27:41 PM
+             interface_mo      0.005   12/09/2026 04:27:41 PM
+             HCFILE_REL.1      0.000   12/09/2026 04:27:41 PM
+               RECP_INT_Y      0.176   12/09/2026 04:27:41 PM
+  ------------------------------------------------------------------------------
+      Total size of all files :     792.274  MB 
+      Disk info:  used    available   capacity [GB]
+               2110.654   1555.796     3666.450 
+
+  Copying <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/KRCI_CVECS.73 to <DATA_ROOT>/p33/m143/om9_11from8p/KRCI_CVECS.73
+  Copying <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/KRCI_CVECS.INFO to <DATA_ROOT>/p33/m143/om9_11from8p/KRCI_CVECS.INFO
+  Copying <DATA_ROOT>/p33/m143/om9_11from8p/scratch/chen_jianqi/DIRAC_om9_11from8p_NdF_so_ecp_2945487/CHECKPOINT.h5 to <DATA_ROOT>/p33/m143/om9_11from8p/om9_11from8p_NdF_so_ecp.h5
+  Native hdf5 checkpoint file was retrieved from scratch directory
+  keeping the scratch directory
+
+  exit date      : 2026-12-09 16:41:53.984542
+  elapsed time   : 00h14m15s
+  exit           : normal
+
+  output lines containing warnings:
+      WARNING! INIOCC assumes 1 electron in 1 open shell!
+ * Warning: Symmetries higher than D2h in RECP integral is not fully tested.
+
+EXIT=0

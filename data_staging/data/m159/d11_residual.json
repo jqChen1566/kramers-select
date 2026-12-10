@@ -1,0 +1,23 @@
+{
+ "system": "EuF",
+ "runs": [
+  {
+   "label": "default",
+   "determinants": 1244,
+   "thresholds": "default",
+   "gradient": 4.74e-06,
+   "rdm1_kramers_residual": 3.463e-04,
+   "rdm2_kramers_residual": 3.453e-04
+  },
+  {
+   "label": "tight",
+   "determinants": 1244,
+   "thresholds": "THRPCI 1e-8, THRESH 1e-7",
+   "gradient": 6.68e-08,
+   "rdm1_kramers_residual": 1.550e-04,
+   "rdm2_kramers_residual": 1.548e-04
+  }
+ ],
+ "conclusion": "residual decreases by 2.2x while the gradient tightens by about 70x and the CI threshold by about 50x; classified as threshold/path-dependent finite residual, a shallow symmetry-broken stationary point is not excluded",
+ "boundary": "only one SCF family was used; the independent second start has not been run"
+}

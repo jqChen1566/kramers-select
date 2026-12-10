@@ -1,0 +1,732 @@
+[
+ {
+  "label": "abs_n_k3",
+  "pairs": [
+   2,
+   3,
+   1
+  ],
+  "aliases": [
+   "abs_n_k3",
+   "s_p_k3",
+   "s_pp_k3"
+  ]
+ },
+ {
+  "label": "abs_n_k4",
+  "pairs": [
+   2,
+   3,
+   1,
+   6
+  ],
+  "aliases": [
+   "abs_n_k4",
+   "s_p_k4",
+   "score_k4",
+   "energy_k4"
+  ]
+ },
+ {
+  "label": "abs_n_k5",
+  "pairs": [
+   2,
+   3,
+   1,
+   6,
+   4
+  ],
+  "aliases": [
+   "abs_n_k5",
+   "s_p_k5"
+  ]
+ },
+ {
+  "label": "abs_n_k6",
+  "pairs": [
+   2,
+   3,
+   1,
+   6,
+   4,
+   5
+  ],
+  "aliases": [
+   "abs_n_k6",
+   "s_p_k6",
+   "s_pp_k6",
+   "energy_k6"
+  ]
+ },
+ {
+  "label": "abs_n_k7",
+  "pairs": [
+   2,
+   3,
+   1,
+   6,
+   4,
+   5,
+   10
+  ],
+  "aliases": [
+   "abs_n_k7",
+   "s_p_k7",
+   "energy_k7"
+  ]
+ },
+ {
+  "label": "abs_n_k8",
+  "pairs": [
+   2,
+   3,
+   1,
+   6,
+   4,
+   5,
+   10,
+   9
+  ],
+  "aliases": [
+   "abs_n_k8",
+   "s_p_k8"
+  ]
+ },
+ {
+  "label": "abs_n_k9",
+  "pairs": [
+   2,
+   3,
+   1,
+   6,
+   4,
+   5,
+   10,
+   9,
+   8
+  ],
+  "aliases": [
+   "abs_n_k9",
+   "s_p_k9"
+  ]
+ },
+ {
+  "label": "abs_n_k10",
+  "pairs": [
+   2,
+   3,
+   1,
+   6,
+   4,
+   5,
+   10,
+   9,
+   8,
+   11
+  ],
+  "aliases": [
+   "abs_n_k10",
+   "s_p_k10",
+   "score_k10"
+  ]
+ },
+ {
+  "label": "abs_n_k11",
+  "pairs": [
+   2,
+   3,
+   1,
+   6,
+   4,
+   5,
+   10,
+   9,
+   8,
+   11,
+   7
+  ],
+  "aliases": [
+   "abs_n_k11",
+   "s_p_k11",
+   "s_pp_k11",
+   "I_k11",
+   "score_k11",
+   "energy_k11"
+  ]
+ },
+ {
+  "label": "abs_n_k12",
+  "pairs": [
+   2,
+   3,
+   1,
+   6,
+   4,
+   5,
+   10,
+   9,
+   8,
+   11,
+   7,
+   12
+  ],
+  "aliases": [
+   "abs_n_k12",
+   "s_p_k12",
+   "s_pp_k12",
+   "I_k12",
+   "score_k12"
+  ]
+ },
+ {
+  "label": "abs_n_k13",
+  "pairs": [
+   2,
+   3,
+   1,
+   6,
+   4,
+   5,
+   10,
+   9,
+   8,
+   11,
+   7,
+   12,
+   13
+  ],
+  "aliases": [
+   "abs_n_k13",
+   "s_p_k13",
+   "s_pp_k13",
+   "I_k13",
+   "score_k13"
+  ]
+ },
+ {
+  "label": "abs_n_k14",
+  "pairs": [
+   2,
+   3,
+   1,
+   6,
+   4,
+   5,
+   10,
+   9,
+   8,
+   11,
+   7,
+   12,
+   13,
+   14
+  ],
+  "aliases": [
+   "abs_n_k14",
+   "s_p_k14",
+   "s_pp_k14",
+   "I_k14",
+   "score_k14",
+   "energy_k14"
+  ]
+ },
+ {
+  "label": "s_pp_k4",
+  "pairs": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "aliases": [
+   "s_pp_k4"
+  ]
+ },
+ {
+  "label": "s_pp_k5",
+  "pairs": [
+   2,
+   1,
+   3,
+   4,
+   5
+  ],
+  "aliases": [
+   "s_pp_k5"
+  ]
+ },
+ {
+  "label": "s_pp_k7",
+  "pairs": [
+   2,
+   1,
+   3,
+   4,
+   5,
+   6,
+   9
+  ],
+  "aliases": [
+   "s_pp_k7"
+  ]
+ },
+ {
+  "label": "s_pp_k8",
+  "pairs": [
+   2,
+   1,
+   3,
+   4,
+   5,
+   6,
+   9,
+   8
+  ],
+  "aliases": [
+   "s_pp_k8"
+  ]
+ },
+ {
+  "label": "s_pp_k9",
+  "pairs": [
+   2,
+   1,
+   3,
+   4,
+   5,
+   6,
+   9,
+   8,
+   7
+  ],
+  "aliases": [
+   "s_pp_k9"
+  ]
+ },
+ {
+  "label": "s_pp_k10",
+  "pairs": [
+   2,
+   1,
+   3,
+   4,
+   5,
+   6,
+   9,
+   8,
+   7,
+   11
+  ],
+  "aliases": [
+   "s_pp_k10"
+  ]
+ },
+ {
+  "label": "I_k3",
+  "pairs": [
+   3,
+   6,
+   10
+  ],
+  "aliases": [
+   "I_k3"
+  ]
+ },
+ {
+  "label": "I_k4",
+  "pairs": [
+   3,
+   6,
+   10,
+   11
+  ],
+  "aliases": [
+   "I_k4"
+  ]
+ },
+ {
+  "label": "I_k5",
+  "pairs": [
+   3,
+   6,
+   10,
+   11,
+   1
+  ],
+  "aliases": [
+   "I_k5"
+  ]
+ },
+ {
+  "label": "I_k6",
+  "pairs": [
+   3,
+   6,
+   10,
+   11,
+   1,
+   2
+  ],
+  "aliases": [
+   "I_k6",
+   "score_k6"
+  ]
+ },
+ {
+  "label": "I_k7",
+  "pairs": [
+   3,
+   6,
+   10,
+   11,
+   1,
+   2,
+   4
+  ],
+  "aliases": [
+   "I_k7",
+   "score_k7"
+  ]
+ },
+ {
+  "label": "I_k8",
+  "pairs": [
+   3,
+   6,
+   10,
+   11,
+   1,
+   2,
+   4,
+   7
+  ],
+  "aliases": [
+   "I_k8"
+  ]
+ },
+ {
+  "label": "I_k9",
+  "pairs": [
+   3,
+   6,
+   10,
+   11,
+   1,
+   2,
+   4,
+   7,
+   8
+  ],
+  "aliases": [
+   "I_k9"
+  ]
+ },
+ {
+  "label": "I_k10",
+  "pairs": [
+   3,
+   6,
+   10,
+   11,
+   1,
+   2,
+   4,
+   7,
+   8,
+   5
+  ],
+  "aliases": [
+   "I_k10",
+   "energy_k10"
+  ]
+ },
+ {
+  "label": "score_k3",
+  "pairs": [
+   3,
+   6,
+   1
+  ],
+  "aliases": [
+   "score_k3",
+   "energy_k3"
+  ]
+ },
+ {
+  "label": "score_k5",
+  "pairs": [
+   3,
+   6,
+   1,
+   2,
+   10
+  ],
+  "aliases": [
+   "score_k5"
+  ]
+ },
+ {
+  "label": "score_k8",
+  "pairs": [
+   3,
+   6,
+   1,
+   2,
+   10,
+   11,
+   4,
+   5
+  ],
+  "aliases": [
+   "score_k8"
+  ]
+ },
+ {
+  "label": "score_k9",
+  "pairs": [
+   3,
+   6,
+   1,
+   2,
+   10,
+   11,
+   4,
+   5,
+   8
+  ],
+  "aliases": [
+   "score_k9"
+  ]
+ },
+ {
+  "label": "energy_k5",
+  "pairs": [
+   6,
+   1,
+   3,
+   2,
+   5
+  ],
+  "aliases": [
+   "energy_k5"
+  ]
+ },
+ {
+  "label": "energy_k8",
+  "pairs": [
+   6,
+   1,
+   3,
+   2,
+   5,
+   4,
+   10,
+   7
+  ],
+  "aliases": [
+   "energy_k8"
+  ]
+ },
+ {
+  "label": "energy_k9",
+  "pairs": [
+   6,
+   1,
+   3,
+   2,
+   5,
+   4,
+   10,
+   7,
+   8
+  ],
+  "aliases": [
+   "energy_k9"
+  ]
+ },
+ {
+  "label": "energy_k12",
+  "pairs": [
+   6,
+   1,
+   3,
+   2,
+   5,
+   4,
+   10,
+   7,
+   8,
+   11,
+   9,
+   14
+  ],
+  "aliases": [
+   "energy_k12"
+  ]
+ },
+ {
+  "label": "energy_k13",
+  "pairs": [
+   6,
+   1,
+   3,
+   2,
+   5,
+   4,
+   10,
+   7,
+   8,
+   11,
+   9,
+   14,
+   12
+  ],
+  "aliases": [
+   "energy_k13"
+  ]
+ },
+ {
+  "label": "random1_k5",
+  "pairs": [
+   10,
+   8,
+   11,
+   3,
+   7
+  ],
+  "aliases": [
+   "random1_k5"
+  ]
+ },
+ {
+  "label": "random1_k8",
+  "pairs": [
+   10,
+   8,
+   11,
+   3,
+   7,
+   12,
+   5,
+   14
+  ],
+  "aliases": [
+   "random1_k8"
+  ]
+ },
+ {
+  "label": "random1_k11",
+  "pairs": [
+   10,
+   8,
+   11,
+   3,
+   7,
+   12,
+   5,
+   14,
+   9,
+   13,
+   4
+  ],
+  "aliases": [
+   "random1_k11"
+  ]
+ },
+ {
+  "label": "random2_k5",
+  "pairs": [
+   1,
+   3,
+   13,
+   2,
+   9
+  ],
+  "aliases": [
+   "random2_k5"
+  ]
+ },
+ {
+  "label": "random2_k8",
+  "pairs": [
+   1,
+   3,
+   13,
+   2,
+   9,
+   6,
+   14,
+   5
+  ],
+  "aliases": [
+   "random2_k8"
+  ]
+ },
+ {
+  "label": "random2_k11",
+  "pairs": [
+   1,
+   3,
+   13,
+   2,
+   9,
+   6,
+   14,
+   5,
+   11,
+   4,
+   12
+  ],
+  "aliases": [
+   "random2_k11"
+  ]
+ },
+ {
+  "label": "random3_k5",
+  "pairs": [
+   5,
+   6,
+   10,
+   12,
+   2
+  ],
+  "aliases": [
+   "random3_k5"
+  ]
+ },
+ {
+  "label": "random3_k8",
+  "pairs": [
+   5,
+   6,
+   10,
+   12,
+   2,
+   4,
+   8,
+   1
+  ],
+  "aliases": [
+   "random3_k8"
+  ]
+ },
+ {
+  "label": "random3_k11",
+  "pairs": [
+   5,
+   6,
+   10,
+   12,
+   2,
+   4,
+   8,
+   1,
+   3,
+   14,
+   7
+  ],
+  "aliases": [
+   "random3_k11"
+  ]
+ }
+]

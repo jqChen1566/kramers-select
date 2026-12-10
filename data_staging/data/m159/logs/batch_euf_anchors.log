@@ -1,0 +1,3 @@
+{"pool": "euf12", "label": "score_k8", "selected": [8, 7, 6, 2, 10, 3, 1, 4], "k": 8, "energy": null, "determinants": 1326}
+{"pool": "euf12", "label": "score_k11", "selected": [8, 7, 6, 2, 10, 3, 1, 4, 5, 12, 11], "k": 11, "energy": -10943.151532578855, "determinants": 31036}
+{"pool": "euf12", "label": "score_k12", "selected": [8, 7, 6, 2, 10, 3, 1, 4, 5, 12, 11, 9], "k": 12, "energy": null, "determinants": 72753}

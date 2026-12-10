@@ -76,10 +76,10 @@ non-common-basis character of the arithmetic average (singular values below
 ## D2 note
 
 The fixed-orbital comparison uses one Slater determinant for the
-single-component set. The CSV keeps the earlier unconverged partial-relaxation
-values (setA at macro 7, setB at macro 9; 0.377 Ha gap) and flags them as
-pending. A separate MAX MACRO 30 review converged setA but not setB; the final
-relax30 energies and gradients will be updated in v0.1.3. The relaxed gap is an
-upper bound, not a final value, and the relaxed value is not established. The
-independent DIRAC recheck of the two CASCI energies requires the patched DIRAC
-binary and the converged checkpoint and is not bundled.
+single-component set. In the 30-macro review the doublet-averaged set (setA)
+converged at `-659.423223182585 Ha` (gradient `3.2e-6`), while the
+single-component set (setB) did not converge at `-659.067971585148 Ha`
+(gradient `6.996`). The stopping-point gap of 0.355 Ha is therefore an upper
+bound on the relaxed penalty, not a final value. The independent DIRAC recheck
+of the two CASCI energies requires the patched DIRAC binary and the converged
+checkpoint and is not bundled.

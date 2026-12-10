@@ -1,0 +1,77 @@
+{
+ "system": "EuF 12-pair GAS pool, fixed-orbital CASCI anchors",
+ "protocol": "input CHECKPOINT.h5 orbitals, GAS selected k pairs carry 8 electrons, complement 0, MAX MACRO 1",
+ "e_ref_k8_Ha": -10943.04602565094,
+ "delta_E_k5_mHa": 1593.607502280065,
+ "anchors": [
+  {
+   "label": "I_k5",
+   "selected": [
+    8,
+    7,
+    6,
+    2,
+    10
+   ],
+   "k": 5,
+   "energy_Ha": -10941.45241814866,
+   "determinants": 11
+  },
+  {
+   "label": "score_k8",
+   "selected": [
+    8,
+    7,
+    6,
+    2,
+    10,
+    3,
+    1,
+    4
+   ],
+   "k": 8,
+   "energy_Ha": -10943.04602565094,
+   "determinants": 1326
+  },
+  {
+   "label": "score_k11",
+   "selected": [
+    8,
+    7,
+    6,
+    2,
+    10,
+    3,
+    1,
+    4,
+    5,
+    12,
+    11
+   ],
+   "k": 11,
+   "energy_Ha": null,
+   "determinants": 31036,
+   "note": "run did not produce a final energy"
+  },
+  {
+   "label": "score_k12",
+   "selected": [
+    8,
+    7,
+    6,
+    2,
+    10,
+    3,
+    1,
+    4,
+    5,
+    12,
+    11,
+    9
+   ],
+   "k": 12,
+   "energy_Ha": null,
+   "note": "full-pool run did not produce a final energy"
+  }
+ ]
+}
