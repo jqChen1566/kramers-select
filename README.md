@@ -241,7 +241,7 @@ Released under the MIT License; see `LICENSE`. Citation metadata are provided
 in `CITATION.cff`; `.zenodo.json` holds the deposit metadata. If you use this
 code, please cite:
 
-> J. Chen, X. Zhou, Z. Wu, J. Li, *Kramers-Pair-Resolved Active-Space
+> J. Chen, G. Song, X. Zhou, J. Li, *Kramers-Pair-Resolved Active-Space
 > Selection from Exact Two-Particle Density Matrices* (manuscript in
 > preparation, 2026). Software version 0.1.5,
 > https://github.com/jqChen1566/kramers-select,
