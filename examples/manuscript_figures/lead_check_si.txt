@@ -1,0 +1,2 @@
+PASS  Fig2_LaF_criteria.pdf                       17.78x  7.00 cm  min  9.00 ->  8.10 pt  dpi None
+PASS  Fig6_drop_energy.pdf                        17.78x  7.20 cm  min  9.00 ->  8.10 pt  dpi None

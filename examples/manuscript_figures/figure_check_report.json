@@ -1,0 +1,851 @@
+[
+  {
+    "page_cm": [
+      8.25,
+      4.45
+    ],
+    "requested_print_width_cm": 8.25,
+    "print_scale": 1.0,
+    "text_spans": 11,
+    "min_font_size_source_pt": 8.4,
+    "min_font_size_print_pt": 8.4,
+    "fonts": [
+      "Arial-BoldMT",
+      "Arial-ItalicMT",
+      "ArialMT"
+    ],
+    "font_embeddings": [
+      {
+        "font": "AAAAAA+Arial-ItalicMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 28364
+      },
+      {
+        "font": "BAAAAA+ArialMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 14452
+      },
+      {
+        "font": "CAAAAA+Arial-BoldMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 39376
+      }
+    ],
+    "raster": [],
+    "text_overlaps": [],
+    "max_text_overlap_fraction": 0.119,
+    "text_outside_page": [],
+    "min_text_edge_margin_pt": 3.07,
+    "expected_panel_labels": [],
+    "panel_labels_found": [],
+    "panel_labels_ok": true,
+    "required_tokens_missing": [],
+    "tokens_ok": true,
+    "raster_dpi_at_print_ok": true,
+    "pass": true,
+    "file": "TOC_cjq21_2.pdf",
+    "paper": "main TOC"
+  },
+  {
+    "page_cm": [
+      17.78,
+      6.8
+    ],
+    "requested_print_width_cm": 16.51,
+    "print_scale": 0.9286,
+    "text_spans": 18,
+    "min_font_size_source_pt": 9.5,
+    "min_font_size_print_pt": 8.82,
+    "fonts": [
+      "ArialMT"
+    ],
+    "font_embeddings": [
+      {
+        "font": "ELUGPM+ArialMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 45360
+      }
+    ],
+    "raster": [],
+    "text_overlaps": [],
+    "max_text_overlap_fraction": 0.0,
+    "text_outside_page": [],
+    "min_text_edge_margin_pt": 13.64,
+    "expected_panel_labels": [],
+    "panel_labels_found": [],
+    "panel_labels_ok": true,
+    "required_tokens_missing": [],
+    "tokens_ok": true,
+    "raster_dpi_at_print_ok": true,
+    "pass": true,
+    "file": "Fig1_workflow.pdf",
+    "paper": "main"
+  },
+  {
+    "page_cm": [
+      17.78,
+      13.4
+    ],
+    "requested_print_width_cm": 16.51,
+    "print_scale": 0.9286,
+    "text_spans": 98,
+    "min_font_size_source_pt": 9.0,
+    "min_font_size_print_pt": 8.36,
+    "fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "font_embeddings": [
+      {
+        "font": "ELUGPM+ArialMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 47912
+      },
+      {
+        "font": "ELUGPM+Arial-BoldMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 16188
+      }
+    ],
+    "raster": [],
+    "text_overlaps": [],
+    "max_text_overlap_fraction": 0.0,
+    "text_outside_page": [],
+    "min_text_edge_margin_pt": 6.07,
+    "expected_panel_labels": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ],
+    "panel_labels_found": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ],
+    "panel_labels_ok": true,
+    "required_tokens_missing": [],
+    "tokens_ok": true,
+    "raster_dpi_at_print_ok": true,
+    "pass": true,
+    "file": "Fig3_EuF_NdF_merged.pdf",
+    "paper": "main"
+  },
+  {
+    "page_cm": [
+      17.78,
+      7.2
+    ],
+    "requested_print_width_cm": 16.51,
+    "print_scale": 0.9286,
+    "text_spans": 40,
+    "min_font_size_source_pt": 9.0,
+    "min_font_size_print_pt": 8.36,
+    "fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "font_embeddings": [
+      {
+        "font": "ELUGPM+ArialMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 44280
+      },
+      {
+        "font": "ELUGPM+Arial-BoldMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 15616
+      }
+    ],
+    "raster": [],
+    "text_overlaps": [],
+    "max_text_overlap_fraction": 0.0,
+    "text_outside_page": [],
+    "min_text_edge_margin_pt": 8.76,
+    "expected_panel_labels": [
+      "(a)",
+      "(b)"
+    ],
+    "panel_labels_found": [
+      "(a)",
+      "(b)"
+    ],
+    "panel_labels_ok": true,
+    "required_tokens_missing": [],
+    "tokens_ok": true,
+    "raster_dpi_at_print_ok": true,
+    "pass": true,
+    "file": "Fig_topk_energy.pdf",
+    "paper": "main"
+  },
+  {
+    "page_cm": [
+      17.78,
+      18.05
+    ],
+    "requested_print_width_cm": 16.51,
+    "print_scale": 0.9286,
+    "text_spans": 154,
+    "min_font_size_source_pt": 9.0,
+    "min_font_size_print_pt": 8.36,
+    "fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "font_embeddings": [
+      {
+        "font": "ELUGPM+ArialMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 37800
+      },
+      {
+        "font": "ELUGPM+Arial-BoldMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 15940
+      }
+    ],
+    "raster": [
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          187,
+          187
+        ],
+        "placed_cm_in_figure": [
+          1.187,
+          1.187
+        ],
+        "placed_cm_in_manuscript": [
+          1.103,
+          1.103
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          1229,
+          1229
+        ],
+        "placed_cm_in_figure": [
+          7.804,
+          7.804
+        ],
+        "placed_cm_in_manuscript": [
+          7.247,
+          7.247
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      },
+      {
+        "pixels": [
+          48,
+          982
+        ],
+        "placed_cm_in_figure": [
+          0.305,
+          6.236
+        ],
+        "placed_cm_in_manuscript": [
+          0.283,
+          5.79
+        ],
+        "dpi_in_figure": [
+          400.0,
+          400.0
+        ],
+        "dpi_at_printed_size": [
+          430.8,
+          430.8
+        ]
+      }
+    ],
+    "text_overlaps": [],
+    "max_text_overlap_fraction": 0.028,
+    "text_outside_page": [],
+    "min_text_edge_margin_pt": 2.27,
+    "expected_panel_labels": [
+      "(a)",
+      "(b)",
+      "(c)"
+    ],
+    "panel_labels_found": [
+      "(a)",
+      "(b)",
+      "(c)"
+    ],
+    "panel_labels_ok": true,
+    "required_tokens_missing": [],
+    "tokens_ok": true,
+    "raster_dpi_at_print_ok": true,
+    "pass": true,
+    "file": "Fig5_interpair_N2_merged.pdf",
+    "paper": "main"
+  },
+  {
+    "page_cm": [
+      17.78,
+      7.0
+    ],
+    "requested_print_width_cm": 16.51,
+    "print_scale": 0.9286,
+    "text_spans": 30,
+    "min_font_size_source_pt": 9.0,
+    "min_font_size_print_pt": 8.36,
+    "fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "font_embeddings": [
+      {
+        "font": "ELUGPM+ArialMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 38512
+      },
+      {
+        "font": "ELUGPM+Arial-BoldMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 15616
+      }
+    ],
+    "raster": [],
+    "text_overlaps": [],
+    "max_text_overlap_fraction": 0.0,
+    "text_outside_page": [],
+    "min_text_edge_margin_pt": 3.62,
+    "expected_panel_labels": [
+      "(a)",
+      "(b)"
+    ],
+    "panel_labels_found": [
+      "(a)",
+      "(b)"
+    ],
+    "panel_labels_ok": true,
+    "required_tokens_missing": [],
+    "tokens_ok": true,
+    "raster_dpi_at_print_ok": true,
+    "pass": true,
+    "file": "Fig_CeF3_closure.pdf",
+    "paper": "main"
+  },
+  {
+    "page_cm": [
+      17.78,
+      7.0
+    ],
+    "requested_print_width_cm": 16.0,
+    "print_scale": 0.8999,
+    "text_spans": 38,
+    "min_font_size_source_pt": 9.0,
+    "min_font_size_print_pt": 8.1,
+    "fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "font_embeddings": [
+      {
+        "font": "ELUGPM+ArialMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 44868
+      },
+      {
+        "font": "ELUGPM+Arial-BoldMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 15616
+      }
+    ],
+    "raster": [],
+    "text_overlaps": [],
+    "max_text_overlap_fraction": 0.0,
+    "text_outside_page": [],
+    "min_text_edge_margin_pt": 6.38,
+    "expected_panel_labels": [
+      "(a)",
+      "(b)"
+    ],
+    "panel_labels_found": [
+      "(a)",
+      "(b)"
+    ],
+    "panel_labels_ok": true,
+    "required_tokens_missing": [],
+    "tokens_ok": true,
+    "raster_dpi_at_print_ok": true,
+    "pass": true,
+    "file": "Fig2_LaF_criteria.pdf",
+    "paper": "SI"
+  },
+  {
+    "page_cm": [
+      17.78,
+      7.2
+    ],
+    "requested_print_width_cm": 16.0,
+    "print_scale": 0.8999,
+    "text_spans": 47,
+    "min_font_size_source_pt": 9.0,
+    "min_font_size_print_pt": 8.1,
+    "fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "font_embeddings": [
+      {
+        "font": "ELUGPM+ArialMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 36712
+      },
+      {
+        "font": "ELUGPM+Arial-BoldMT",
+        "pdf_subtype": "Type0",
+        "ext": "ttf",
+        "embedded_bytes": 15616
+      }
+    ],
+    "raster": [],
+    "text_overlaps": [],
+    "max_text_overlap_fraction": 0.0,
+    "text_outside_page": [],
+    "min_text_edge_margin_pt": 5.19,
+    "expected_panel_labels": [
+      "(a)",
+      "(b)"
+    ],
+    "panel_labels_found": [
+      "(a)",
+      "(b)"
+    ],
+    "panel_labels_ok": true,
+    "required_tokens_missing": [],
+    "tokens_ok": true,
+    "raster_dpi_at_print_ok": true,
+    "pass": true,
+    "file": "Fig6_drop_energy.pdf",
+    "paper": "SI"
+  }
+]

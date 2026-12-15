@@ -209,6 +209,11 @@ composition mapping (D6), and the figure scripts for Figures 1, 3, 4, 5, 6 and
 7. The data files are small and relative-path only; the D3 RDM archives are
 described in its README and are not redistributed.
 
+`examples/manuscript_figures/` contains the figure-generation scripts, data
+snapshots, and self-check records for the final manuscript figures (including
+the orbital-isosurface thumbnails of Fig. 5); each script runs without
+arguments from its own directory.
+
 ## 6. Scope and validation status
 
 `kramers-select` provides spinor-resolved active-space selection from exact
@@ -241,7 +246,7 @@ Released under the MIT License; see `LICENSE`. Citation metadata are provided
 in `CITATION.cff`; `.zenodo.json` holds the deposit metadata. If you use this
 code, please cite:
 
-> J. Chen, G. Song, X. Zhou, J. Li, *Kramers-Pair-Resolved Active-Space
+> J. Chen, G. Song, J. Li, *Kramers-Pair-Resolved Active-Space
 > Selection from Exact Two-Particle Density Matrices* (manuscript in
 > preparation, 2026). Software version 0.1.5,
 > https://github.com/jqChen1566/kramers-select,

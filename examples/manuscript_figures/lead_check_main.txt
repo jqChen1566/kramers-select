@@ -1,0 +1,6 @@
+PASS  TOC_cjq21_2.pdf                              8.25x  4.45 cm  min  8.40 ->  8.40 pt  dpi None
+PASS  Fig1_workflow.pdf                           17.78x  6.80 cm  min  9.50 ->  8.82 pt  dpi None
+PASS  Fig5_interpair_N2_merged.pdf                17.78x 18.05 cm  min  9.00 ->  8.36 pt  dpi 400
+PASS  Fig3_EuF_NdF_merged.pdf                     17.78x 13.40 cm  min  9.00 ->  8.36 pt  dpi None
+PASS  Fig_topk_energy.pdf                         17.78x  7.20 cm  min  9.00 ->  8.36 pt  dpi None
+PASS  Fig_CeF3_closure.pdf                        17.78x  7.00 cm  min  9.00 ->  8.36 pt  dpi None

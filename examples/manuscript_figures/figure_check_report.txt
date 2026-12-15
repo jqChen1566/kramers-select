@@ -1,0 +1,10 @@
+cjq21-2 figure self-check (PyMuPDF)
+Main print width = 16.51 cm; SI print width = 16.0 cm; TOC inserted at 8.25 cm.
+PASS  TOC_cjq21_2.pdf                 8.25x 4.45 cm  min 8.40 -> 8.40 pt  fonts=Arial-BoldMT,Arial-ItalicMT,ArialMT  overlaps=0  outside=0  panels_ok=True  tokens_ok=True  raster=none
+PASS  Fig1_workflow.pdf              17.78x 6.80 cm  min 9.50 -> 8.82 pt  fonts=ArialMT  overlaps=0  outside=0  panels_ok=True  tokens_ok=True  raster=none
+PASS  Fig3_EuF_NdF_merged.pdf        17.78x13.40 cm  min 9.00 -> 8.36 pt  fonts=Arial-BoldMT,ArialMT  overlaps=0  outside=0  panels_ok=True  tokens_ok=True  raster=none
+PASS  Fig_topk_energy.pdf            17.78x 7.20 cm  min 9.00 -> 8.36 pt  fonts=Arial-BoldMT,ArialMT  overlaps=0  outside=0  panels_ok=True  tokens_ok=True  raster=none
+PASS  Fig5_interpair_N2_merged.pdf   17.78x18.05 cm  min 9.00 -> 8.36 pt  fonts=Arial-BoldMT,ArialMT  overlaps=0  outside=0  panels_ok=True  tokens_ok=True  raster=n=21, e.g. 187x187 px; min 400 dpi in figure, 431 dpi at print
+PASS  Fig_CeF3_closure.pdf           17.78x 7.00 cm  min 9.00 -> 8.36 pt  fonts=Arial-BoldMT,ArialMT  overlaps=0  outside=0  panels_ok=True  tokens_ok=True  raster=none
+PASS  Fig2_LaF_criteria.pdf          17.78x 7.00 cm  min 9.00 -> 8.10 pt  fonts=Arial-BoldMT,ArialMT  overlaps=0  outside=0  panels_ok=True  tokens_ok=True  raster=none
+PASS  Fig6_drop_energy.pdf           17.78x 7.20 cm  min 9.00 -> 8.10 pt  fonts=Arial-BoldMT,ArialMT  overlaps=0  outside=0  panels_ok=True  tokens_ok=True  raster=none

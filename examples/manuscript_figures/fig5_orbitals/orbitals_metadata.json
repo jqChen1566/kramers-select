@@ -1,0 +1,531 @@
+{
+  "isovalue_au": 0.05,
+  "bohr_per_angstrom": 1.8897259886,
+  "coarse_grid_step_bohr": 0.5,
+  "fine_grid_max_points_per_axis": 96,
+  "fine_grid_margin_bohr": 2.0,
+  "view": {
+    "azimuth_deg": 32.0,
+    "elevation_deg": 15.0
+  },
+  "colors": {
+    "positive": "#0072B2",
+    "negative": "#E69F00"
+  },
+  "camera": "orthographic; z-axis vertical on screen",
+  "orbitals": [
+    {
+      "file": "EuF_33.png",
+      "system": "EuF",
+      "label": "33",
+      "shell_label": "Eu:f",
+      "checkpoint": "work\\m190_iao\\data\\euf_12pair_gas1e_EuF.h5",
+      "orbital_column_1based": 33,
+      "checkpoint_scf_energy_hartree": -10942.728549193884,
+      "max_abs_psi": 1.4915029643006072,
+      "norm_integral_coarse_box": 1.0932,
+      "norm_integral_fine_box": 0.9987,
+      "mulliken_family": {
+        "Eu:f": 0.994,
+        "F:p": 0.0029,
+        "Eu:d": 0.0026,
+        "Eu:p": 0.0002
+      },
+      "dominant_shell_expected": "Eu:f",
+      "dominant_shell_weight": 0.994,
+      "fine_grid": [
+        51,
+        51,
+        58
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "EuF_34.png",
+      "system": "EuF",
+      "label": "34",
+      "shell_label": "Eu:f",
+      "checkpoint": "work\\m190_iao\\data\\euf_12pair_gas1e_EuF.h5",
+      "orbital_column_1based": 34,
+      "checkpoint_scf_energy_hartree": -10942.728549193884,
+      "max_abs_psi": 1.5224850166126278,
+      "norm_integral_coarse_box": 0.8499,
+      "norm_integral_fine_box": 0.9991,
+      "mulliken_family": {
+        "Eu:f": 0.999,
+        "F:p": 0.0006,
+        "Eu:d": 0.0003,
+        "Eu:p": 0.0
+      },
+      "dominant_shell_expected": "Eu:f",
+      "dominant_shell_weight": 0.999,
+      "fine_grid": [
+        51,
+        51,
+        51
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "EuF_35.png",
+      "system": "EuF",
+      "label": "35",
+      "shell_label": "Eu:f",
+      "checkpoint": "work\\m190_iao\\data\\euf_12pair_gas1e_EuF.h5",
+      "orbital_column_1based": 35,
+      "checkpoint_scf_energy_hartree": -10942.728549193884,
+      "max_abs_psi": 1.5096662885552883,
+      "norm_integral_coarse_box": 0.932,
+      "norm_integral_fine_box": 0.9996,
+      "mulliken_family": {
+        "Eu:f": 1.0,
+        "Eu:d": 0.0,
+        "F:d": 0.0,
+        "Eu:g": 0.0
+      },
+      "dominant_shell_expected": "Eu:f",
+      "dominant_shell_weight": 1.0,
+      "fine_grid": [
+        58,
+        58,
+        47
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "EuF_36.png",
+      "system": "EuF",
+      "label": "36",
+      "shell_label": "Eu:f",
+      "checkpoint": "work\\m190_iao\\data\\euf_12pair_gas1e_EuF.h5",
+      "orbital_column_1based": 36,
+      "checkpoint_scf_energy_hartree": -10942.728549193884,
+      "max_abs_psi": 1.5290052515396293,
+      "norm_integral_coarse_box": 1.0457,
+      "norm_integral_fine_box": 0.9987,
+      "mulliken_family": {
+        "Eu:f": 0.9946,
+        "Eu:d": 0.0027,
+        "F:p": 0.0023,
+        "Eu:p": 0.0001
+      },
+      "dominant_shell_expected": "Eu:f",
+      "dominant_shell_weight": 0.9946,
+      "fine_grid": [
+        51,
+        51,
+        58
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "EuF_37.png",
+      "system": "EuF",
+      "label": "37",
+      "shell_label": "Eu:f",
+      "checkpoint": "work\\m190_iao\\data\\euf_12pair_gas1e_EuF.h5",
+      "orbital_column_1based": 37,
+      "checkpoint_scf_energy_hartree": -10942.728549193884,
+      "max_abs_psi": 1.423142965490672,
+      "norm_integral_coarse_box": 0.9234,
+      "norm_integral_fine_box": 1.0001,
+      "mulliken_family": {
+        "Eu:f": 1.0,
+        "Eu:d": 0.0,
+        "F:d": 0.0,
+        "Eu:g": 0.0
+      },
+      "dominant_shell_expected": "Eu:f",
+      "dominant_shell_weight": 1.0,
+      "fine_grid": [
+        58,
+        58,
+        51
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "EuF_38.png",
+      "system": "EuF",
+      "label": "38",
+      "shell_label": "Eu:f",
+      "checkpoint": "work\\m190_iao\\data\\euf_12pair_gas1e_EuF.h5",
+      "orbital_column_1based": 38,
+      "checkpoint_scf_energy_hartree": -10942.728549193884,
+      "max_abs_psi": 1.3638692912813317,
+      "norm_integral_coarse_box": 1.0168,
+      "norm_integral_fine_box": 0.9999,
+      "mulliken_family": {
+        "Eu:f": 1.0,
+        "Eu:g": 0.0,
+        "Eu:p": 0.0,
+        "Eu:d": 0.0
+      },
+      "dominant_shell_expected": "Eu:f",
+      "dominant_shell_weight": 1.0,
+      "fine_grid": [
+        58,
+        58,
+        43
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "EuF_39.png",
+      "system": "EuF",
+      "label": "39",
+      "shell_label": "Eu:d",
+      "checkpoint": "work\\m190_iao\\data\\euf_12pair_gas1e_EuF.h5",
+      "orbital_column_1based": 39,
+      "checkpoint_scf_energy_hartree": -10942.728549193884,
+      "max_abs_psi": 0.8125079354004127,
+      "norm_integral_coarse_box": 1.0016,
+      "norm_integral_fine_box": 0.9911,
+      "mulliken_family": {
+        "Eu:d": 0.9979,
+        "Eu:p": 0.0012,
+        "Eu:f": 0.0005,
+        "F:p": 0.0003
+      },
+      "dominant_shell_expected": "Eu:d",
+      "dominant_shell_weight": 0.9979,
+      "fine_grid": [
+        79,
+        79,
+        58
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "EuF_40.png",
+      "system": "EuF",
+      "label": "40",
+      "shell_label": "Eu:s",
+      "checkpoint": "work\\m190_iao\\data\\euf_12pair_gas1e_EuF.h5",
+      "orbital_column_1based": 40,
+      "checkpoint_scf_energy_hartree": -10942.728549193884,
+      "max_abs_psi": 0.24143657874942032,
+      "norm_integral_coarse_box": 0.9983,
+      "norm_integral_fine_box": 0.8109,
+      "mulliken_family": {
+        "Eu:s": 0.8465,
+        "Eu:p": 0.1364,
+        "Eu:d": 0.0177,
+        "Eu:f": 0.0001
+      },
+      "dominant_shell_expected": "Eu:s",
+      "dominant_shell_weight": 0.8465,
+      "fine_grid": [
+        68,
+        68,
+        83
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "NdF_1.png",
+      "system": "NdF",
+      "label": "1",
+      "shell_label": "Nd:f",
+      "checkpoint": "work\\m164\\data\\ndf_8p_om9b.h5",
+      "orbital_column_1based": 19,
+      "checkpoint_scf_energy_hartree": -659.0029705231339,
+      "max_abs_psi": 1.317097347730992,
+      "norm_integral_coarse_box": 0.8817,
+      "norm_integral_fine_box": 0.9994,
+      "mulliken_family": {
+        "Nd:f": 0.9961,
+        "Nd:d": 0.0033,
+        "F:p": 0.0005,
+        "Nd:p": 0.0001
+      },
+      "dominant_shell_expected": "Nd:f",
+      "dominant_shell_weight": 0.9961,
+      "fine_grid": [
+        58,
+        58,
+        58
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "NdF_2.png",
+      "system": "NdF",
+      "label": "2",
+      "shell_label": "Nd:f",
+      "checkpoint": "work\\m164\\data\\ndf_8p_om9b.h5",
+      "orbital_column_1based": 20,
+      "checkpoint_scf_energy_hartree": -659.0029705231339,
+      "max_abs_psi": 1.2474754460791824,
+      "norm_integral_coarse_box": 0.9788,
+      "norm_integral_fine_box": 0.9998,
+      "mulliken_family": {
+        "Nd:f": 0.9996,
+        "Nd:d": 0.0004,
+        "Nd:g": 0.0,
+        "F:d": 0.0
+      },
+      "dominant_shell_expected": "Nd:f",
+      "dominant_shell_weight": 0.9996,
+      "fine_grid": [
+        58,
+        58,
+        51
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "NdF_3.png",
+      "system": "NdF",
+      "label": "3",
+      "shell_label": "Nd:f",
+      "checkpoint": "work\\m164\\data\\ndf_8p_om9b.h5",
+      "orbital_column_1based": 21,
+      "checkpoint_scf_energy_hartree": -659.0029705231339,
+      "max_abs_psi": 1.390339917177787,
+      "norm_integral_coarse_box": 1.0271,
+      "norm_integral_fine_box": 0.9979,
+      "mulliken_family": {
+        "Nd:f": 0.9819,
+        "Nd:d": 0.0148,
+        "F:p": 0.0024,
+        "Nd:s": 0.0004
+      },
+      "dominant_shell_expected": "Nd:f",
+      "dominant_shell_weight": 0.9819,
+      "fine_grid": [
+        54,
+        54,
+        61
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "NdF_4.png",
+      "system": "NdF",
+      "label": "4",
+      "shell_label": "Nd:f",
+      "checkpoint": "work\\m164\\data\\ndf_8p_om9b.h5",
+      "orbital_column_1based": 22,
+      "checkpoint_scf_energy_hartree": -659.0029705231339,
+      "max_abs_psi": 1.149508539230255,
+      "norm_integral_coarse_box": 1.0303,
+      "norm_integral_fine_box": 0.9997,
+      "mulliken_family": {
+        "Nd:f": 1.0,
+        "Nd:g": 0.0,
+        "Nd:p": 0.0,
+        "F:p": 0.0
+      },
+      "dominant_shell_expected": "Nd:f",
+      "dominant_shell_weight": 1.0,
+      "fine_grid": [
+        58,
+        58,
+        43
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "NdF_5.png",
+      "system": "NdF",
+      "label": "5",
+      "shell_label": "Nd:f",
+      "checkpoint": "work\\m164\\data\\ndf_8p_om9b.h5",
+      "orbital_column_1based": 23,
+      "checkpoint_scf_energy_hartree": -659.0029705231339,
+      "max_abs_psi": 1.344825550581611,
+      "norm_integral_coarse_box": 1.0643,
+      "norm_integral_fine_box": 0.9981,
+      "mulliken_family": {
+        "Nd:f": 0.9703,
+        "Nd:d": 0.0266,
+        "F:p": 0.0022,
+        "Nd:s": 0.0005
+      },
+      "dominant_shell_expected": "Nd:f",
+      "dominant_shell_weight": 0.9703,
+      "fine_grid": [
+        54,
+        54,
+        61
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "NdF_6.png",
+      "system": "NdF",
+      "label": "6",
+      "shell_label": "Nd:s",
+      "checkpoint": "work\\m164\\data\\ndf_8p_om9b.h5",
+      "orbital_column_1based": 24,
+      "checkpoint_scf_energy_hartree": -659.0029705231339,
+      "max_abs_psi": 0.28829287981691176,
+      "norm_integral_coarse_box": 1.0006,
+      "norm_integral_fine_box": 0.8546,
+      "mulliken_family": {
+        "Nd:s": 0.8334,
+        "Nd:d": 0.1213,
+        "Nd:p": 0.0385,
+        "F:p": 0.004
+      },
+      "dominant_shell_expected": "Nd:s",
+      "dominant_shell_weight": 0.8334,
+      "fine_grid": [
+        79,
+        79,
+        51
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "NdF_7.png",
+      "system": "NdF",
+      "label": "7",
+      "shell_label": "Nd:p",
+      "checkpoint": "work\\m164\\data\\ndf_8p_om9b.h5",
+      "orbital_column_1based": 35,
+      "checkpoint_scf_energy_hartree": -659.0029705231339,
+      "max_abs_psi": 0.6566746250002863,
+      "norm_integral_coarse_box": 1.004,
+      "norm_integral_fine_box": 0.8734,
+      "mulliken_family": {
+        "Nd:p": 0.4927,
+        "Nd:f": 0.3974,
+        "Nd:d": 0.1209,
+        "F:d": 0.0
+      },
+      "dominant_shell_expected": "Nd:p",
+      "dominant_shell_weight": 0.4927,
+      "fine_grid": [
+        79,
+        83,
+        61
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "NdF_8.png",
+      "system": "NdF",
+      "label": "8",
+      "shell_label": "Nd:p",
+      "checkpoint": "work\\m164\\data\\ndf_8p_om9b.h5",
+      "orbital_column_1based": 36,
+      "checkpoint_scf_energy_hartree": -659.0029705231339,
+      "max_abs_psi": 0.8755206517851216,
+      "norm_integral_coarse_box": 0.9526,
+      "norm_integral_fine_box": 0.933,
+      "mulliken_family": {
+        "Nd:p": 0.4972,
+        "Nd:f": 0.457,
+        "Nd:d": 0.0434,
+        "F:p": 0.0021
+      },
+      "dominant_shell_expected": "Nd:p",
+      "dominant_shell_weight": 0.4972,
+      "fine_grid": [
+        79,
+        76,
+        83
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "NdF_9.png",
+      "system": "NdF",
+      "label": "9",
+      "shell_label": "Nd:f",
+      "checkpoint": "work\\m164\\data\\ndf_8p_om9b.h5",
+      "orbital_column_1based": 37,
+      "checkpoint_scf_energy_hartree": -659.0029705231339,
+      "max_abs_psi": 1.049291830893599,
+      "norm_integral_coarse_box": 0.9377,
+      "norm_integral_fine_box": 0.9997,
+      "mulliken_family": {
+        "Nd:f": 0.9998,
+        "Nd:d": 0.0002,
+        "F:d": 0.0,
+        "Nd:g": 0.0
+      },
+      "dominant_shell_expected": "Nd:f",
+      "dominant_shell_weight": 0.9998,
+      "fine_grid": [
+        65,
+        65,
+        58
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "NdF_10.png",
+      "system": "NdF",
+      "label": "10",
+      "shell_label": "Nd:d",
+      "checkpoint": "work\\m164\\data\\ndf_8p_om9b.h5",
+      "orbital_column_1based": 25,
+      "checkpoint_scf_energy_hartree": -659.0029705231339,
+      "max_abs_psi": 0.368105482430641,
+      "norm_integral_coarse_box": 0.9819,
+      "norm_integral_fine_box": 0.9683,
+      "mulliken_family": {
+        "Nd:d": 0.8299,
+        "Nd:p": 0.1496,
+        "Nd:f": 0.0082,
+        "F:p": 0.0078
+      },
+      "dominant_shell_expected": "Nd:d",
+      "dominant_shell_weight": 0.8299,
+      "fine_grid": [
+        76,
+        76,
+        86
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    },
+    {
+      "file": "NdF_11.png",
+      "system": "NdF",
+      "label": "11",
+      "shell_label": "Nd:d",
+      "checkpoint": "work\\m164\\data\\ndf_8p_om9b.h5",
+      "orbital_column_1based": 26,
+      "checkpoint_scf_energy_hartree": -659.0029705231339,
+      "max_abs_psi": 0.6565758463595269,
+      "norm_integral_coarse_box": 0.9756,
+      "norm_integral_fine_box": 0.9592,
+      "mulliken_family": {
+        "Nd:d": 0.7482,
+        "Nd:p": 0.1448,
+        "Nd:f": 0.0982,
+        "F:p": 0.008
+      },
+      "dominant_shell_expected": "Nd:d",
+      "dominant_shell_weight": 0.7482,
+      "fine_grid": [
+        72,
+        76,
+        83
+      ],
+      "fine_step_bohr": 0.14,
+      "isovalue": 0.05
+    }
+  ]
+}
