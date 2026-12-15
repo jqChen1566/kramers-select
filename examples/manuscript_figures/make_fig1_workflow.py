@@ -41,7 +41,7 @@ def main():
         "Relativistic SCF\nspinors (4c/X2C)",
         "Kramers pairing\n(selection unit)",
         "KRMCSCF\n+ LUCIAREL (Ω = 0)",
-        "Determinant-resolved\nCI vector (TODSC)",
+        "Determinant-resolved\nCI vector",
     ]
     row2 = [
         "Combined score\nand active-space choice",
