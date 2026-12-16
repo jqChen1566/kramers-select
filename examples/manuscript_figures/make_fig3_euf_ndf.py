@@ -67,7 +67,7 @@ def euf_panels(axes, data):
         plt.Rectangle((0, 0), 1, 1, color=fs.GRAY),
         plt.Rectangle((0, 0), 1, 1, color=fs.C_I),
     ]
-    ax.legend(handles, ["near mean-field", "strong mutual information"],
+    ax.legend(handles, ["product-like", "open-shell (Kramers-mixed)"],
               loc="upper left", borderaxespad=0.4, handlelength=1.2,
               handletextpad=0.45, labelspacing=0.35)
     fs.box_axes(ax)

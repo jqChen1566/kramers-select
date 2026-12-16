@@ -46,7 +46,7 @@ def main():
     row2 = [
         "Combined score\nand active-space choice",
         "j weights and SOC\nparticipation S_i",
-        "Pair criteria:\ns_pair, I, ΔI",
+        "Pair criteria:\ns_pair, I",
         "CI-exact 1-RDM/2-RDM\n(active space)",
     ]
 

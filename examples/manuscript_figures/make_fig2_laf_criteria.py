@@ -59,7 +59,7 @@ def main():
     ax.set_xticks(index)
     ax.set_xticklabels(pairs)
     ax.set_xlabel("Kramers pair")
-    ax.set_ylabel("Mutual information I = ΔI (nats)")
+    ax.set_ylabel("Mutual information I (nats)")
     ax.set_ylim(0.0, 0.32)
     ax.set_yticks([0.0, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30])
     ax.set_yticklabels(["0.00", "0.05", "0.10", "0.15", "0.20", "0.25", "0.30"])
