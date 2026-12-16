@@ -1,0 +1,44 @@
+[
+ {
+  "label": "start4b_rot_s2",
+  "source": "<DATA_ROOT>/m159_review_d2/pool.h5",
+  "rotate_seed": 20261217,
+  "rotation_scale": 1.2,
+  "damp": 0.0,
+  "wall_s": 804.0,
+  "final_energy_Ha": -659.059728390786,
+  "last_iteration": 40,
+  "last_total_gradient": 1.609258580009711,
+  "final_gradient_norm": 1.432398468214,
+  "warning_not_converged": true,
+  "max_macro_warning": false
+ },
+ {
+  "label": "start5c_rot_s3s",
+  "source": "<DATA_ROOT>/m159_review_d2/pool.h5",
+  "rotate_seed": 20261219,
+  "rotation_scale": 0.35,
+  "damp": 0.0,
+  "wall_s": 827.0,
+  "final_energy_Ha": -659.065990601645,
+  "last_iteration": 40,
+  "last_total_gradient": 0.34354429671888,
+  "final_gradient_norm": 0.375084905785,
+  "warning_not_converged": true,
+  "max_macro_warning": false
+ },
+ {
+  "label": "start2b_scf",
+  "source": "<DATA_ROOT>/p33/m143/om9_11from8p/CHECKPOINT.h5",
+  "rotate_seed": null,
+  "rotation_scale": 0.0,
+  "damp": 0.0,
+  "wall_s": 1406.7,
+  "final_energy_Ha": -658.927356197482,
+  "last_iteration": 40,
+  "last_total_gradient": 1.075710020952675,
+  "final_gradient_norm": 1.126922663387,
+  "warning_not_converged": true,
+  "max_macro_warning": false
+ }
+]

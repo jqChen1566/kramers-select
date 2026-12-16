@@ -1,0 +1,864 @@
+{
+ "system": "LaF (R = 2.02 A, 66 electrons)",
+ "hamiltonian": "scalar DKH + QDPT/SOMF, SARC-DKH-TZVP(La)/def2-TZVP(F)",
+ "reference": {
+  "label": "CAS(8,10) reference",
+  "input": "inputs/LaF_cas810_ref.inp",
+  "output": "outputs/ref/LaF_cas810_ref.out",
+  "note": "Full ten-Kramers-pair reference window of the ORCA CAS(8,10) QDPT candidate set",
+  "terminated_normally": true,
+  "run_time": "0 days 0 hours 5 minutes 17 seconds 467 msec",
+  "active_electrons": 8,
+  "active_orbitals": 10,
+  "active_range": [
+   29,
+   38
+  ],
+  "ci_dims": [
+   {
+    "mult": 3,
+    "configurations": 6555,
+    "csfs": 20790
+   },
+   {
+    "mult": 1,
+    "configurations": 6765,
+    "csfs": 13860
+   }
+  ],
+  "cas_lowest_root_mult": 1,
+  "cas_lowest_root_ha": -8585.241936272,
+  "qdpt_lowest_ha": -8585.24195385,
+  "final_energy_ha": -8585.24195384808,
+  "qdpt_soc_stabilization_cm": -3.85761,
+  "n_qdpt_states": 13,
+  "qdpt_levels_cm": [
+   0.0,
+   2778.1,
+   2784.15,
+   3084.72,
+   3251.2,
+   3556.89,
+   3558.01,
+   7808.21,
+   7811.86,
+   7813.14,
+   15134.66,
+   15134.73,
+   15136.78
+  ],
+  "qdpt_levels_ev": [
+   0.0,
+   0.3444,
+   0.3452,
+   0.3825,
+   0.4031,
+   0.441,
+   0.4411,
+   0.9681,
+   0.9685,
+   0.9687,
+   1.8765,
+   1.8765,
+   1.8767
+  ],
+  "sa_transitions": [
+   {
+    "state": 1,
+    "root": 0,
+    "mult": 3,
+    "de_ha": 0.014039,
+    "de_ev": 0.382,
+    "de_cm": 3081.3
+   },
+   {
+    "state": 2,
+    "root": 1,
+    "mult": 3,
+    "de_ha": 0.014822,
+    "de_ev": 0.403,
+    "de_cm": 3253.2
+   },
+   {
+    "state": 3,
+    "root": 2,
+    "mult": 3,
+    "de_ha": 0.035549,
+    "de_ev": 0.967,
+    "de_cm": 7802.2
+   },
+   {
+    "state": 4,
+    "root": 3,
+    "mult": 3,
+    "de_ha": 0.068941,
+    "de_ev": 1.876,
+    "de_cm": 15130.8
+   }
+  ]
+ },
+ "primary_fixed_orbital": {
+  "score_ci": {
+   "label": "score/manual 5-pair (fixed-orbital CAS-CI)",
+   "input": "inputs/LaF_win_score_ci.inp",
+   "output": "outputs/score/LaF_win_score_ci.out",
+   "note": "Fixed parent natural orbitals; active MOs 31-35; score-selected set {4-5,6-7,8-9,10-11,12-13} equals manual reference; 4 active electrons from parent occupations",
+   "terminated_normally": true,
+   "run_time": "0 days 0 hours 0 minutes 21 seconds 863 msec",
+   "active_electrons": 4,
+   "active_orbitals": 5,
+   "active_range": [
+    31,
+    35
+   ],
+   "ci_dims": [
+    {
+     "mult": 3,
+     "configurations": 35,
+     "csfs": 45
+    },
+    {
+     "mult": 1,
+     "configurations": 45,
+     "csfs": 50
+    }
+   ],
+   "cas_lowest_root_mult": 1,
+   "cas_lowest_root_ha": -8585.135410179,
+   "qdpt_lowest_ha": -8585.13542814,
+   "final_energy_ha": -8585.135428141552,
+   "qdpt_soc_stabilization_cm": -3.94235,
+   "n_qdpt_states": 13,
+   "qdpt_levels_cm": [
+    0.0,
+    2714.01,
+    2720.07,
+    3021.25,
+    3186.84,
+    3493.11,
+    3494.21,
+    7768.95,
+    7772.6,
+    7773.89,
+    15043.54,
+    15043.61,
+    15045.7
+   ],
+   "qdpt_levels_ev": [
+    0.0,
+    0.3365,
+    0.3372,
+    0.3746,
+    0.3951,
+    0.4331,
+    0.4332,
+    0.9632,
+    0.9637,
+    0.9638,
+    1.8652,
+    1.8652,
+    1.8654
+   ],
+   "sa_transitions": [
+    {
+     "state": 1,
+     "root": 0,
+     "mult": 3,
+     "de_ha": 0.01375,
+     "de_ev": 0.374,
+     "de_cm": 3017.7
+    },
+    {
+     "state": 2,
+     "root": 1,
+     "mult": 3,
+     "de_ha": 0.014529,
+     "de_ev": 0.395,
+     "de_cm": 3188.7
+    },
+    {
+     "state": 3,
+     "root": 2,
+     "mult": 3,
+     "de_ha": 0.03537,
+     "de_ev": 0.962,
+     "de_cm": 7762.8
+    },
+    {
+     "state": 4,
+     "root": 3,
+     "mult": 3,
+     "de_ha": 0.068525,
+     "de_ev": 1.865,
+     "de_cm": 15039.6
+    }
+   ]
+  },
+  "occ_ci": {
+   "label": "occupation-selected 5-pair (fixed-orbital CAS-CI)",
+   "input": "inputs/LaF_win_occ_ci.inp",
+   "output": "outputs/occ/LaF_win_occ_ci.out",
+   "note": "Fixed parent natural orbitals; active MOs 29-33; five largest natural-pair occupations; 8 active electrons",
+   "terminated_normally": true,
+   "run_time": "0 days 0 hours 0 minutes 21 seconds 515 msec",
+   "active_electrons": 8,
+   "active_orbitals": 5,
+   "active_range": [
+    29,
+    33
+   ],
+   "ci_dims": [
+    {
+     "mult": 3,
+     "configurations": 10,
+     "csfs": 10
+    },
+    {
+     "mult": 1,
+     "configurations": 15,
+     "csfs": 15
+    }
+   ],
+   "cas_lowest_root_mult": 1,
+   "cas_lowest_root_ha": -8585.122283016,
+   "qdpt_lowest_ha": -8585.12228327,
+   "final_energy_ha": -8585.122283272689,
+   "qdpt_soc_stabilization_cm": -0.05625,
+   "n_qdpt_states": 13,
+   "qdpt_levels_cm": [
+    0.0,
+    307.55,
+    307.58,
+    307.58,
+    103836.33,
+    103836.38,
+    103938.91,
+    104053.95,
+    104156.47,
+    104156.52,
+    112886.78,
+    112886.78,
+    112886.79
+   ],
+   "qdpt_levels_ev": [
+    0.0,
+    0.0381,
+    0.0381,
+    0.0381,
+    12.8741,
+    12.8741,
+    12.8868,
+    12.901,
+    12.9138,
+    12.9138,
+    13.9962,
+    13.9962,
+    13.9962
+   ],
+   "sa_transitions": [
+    {
+     "state": 1,
+     "root": 0,
+     "mult": 3,
+     "de_ha": 0.001401,
+     "de_ev": 0.038,
+     "de_cm": 307.6
+    },
+    {
+     "state": 2,
+     "root": 1,
+     "mult": 3,
+     "de_ha": 0.47358,
+     "de_ev": 12.887,
+     "de_cm": 103938.8
+    },
+    {
+     "state": 3,
+     "root": 2,
+     "mult": 3,
+     "de_ha": 0.474104,
+     "de_ev": 12.901,
+     "de_cm": 104053.9
+    },
+    {
+     "state": 4,
+     "root": 3,
+     "mult": 3,
+     "de_ha": 0.51435,
+     "de_ev": 13.996,
+     "de_cm": 112886.7
+    }
+   ]
+  },
+  "score_vs_ref": {
+   "diffs": [
+    {
+     "state": 1,
+     "ref_ev": 0.3444,
+     "target_ev": 0.3365,
+     "delta_ev": -0.0079,
+     "delta_cm": -64.1
+    },
+    {
+     "state": 2,
+     "ref_ev": 0.3452,
+     "target_ev": 0.3372,
+     "delta_ev": -0.008,
+     "delta_cm": -64.1
+    },
+    {
+     "state": 3,
+     "ref_ev": 0.3825,
+     "target_ev": 0.3746,
+     "delta_ev": -0.0079,
+     "delta_cm": -63.5
+    },
+    {
+     "state": 4,
+     "ref_ev": 0.4031,
+     "target_ev": 0.3951,
+     "delta_ev": -0.008,
+     "delta_cm": -64.4
+    },
+    {
+     "state": 5,
+     "ref_ev": 0.441,
+     "target_ev": 0.4331,
+     "delta_ev": -0.0079,
+     "delta_cm": -63.8
+    },
+    {
+     "state": 6,
+     "ref_ev": 0.4411,
+     "target_ev": 0.4332,
+     "delta_ev": -0.0079,
+     "delta_cm": -63.8
+    },
+    {
+     "state": 7,
+     "ref_ev": 0.9681,
+     "target_ev": 0.9632,
+     "delta_ev": -0.0049,
+     "delta_cm": -39.3
+    },
+    {
+     "state": 8,
+     "ref_ev": 0.9685,
+     "target_ev": 0.9637,
+     "delta_ev": -0.0048,
+     "delta_cm": -39.3
+    },
+    {
+     "state": 9,
+     "ref_ev": 0.9687,
+     "target_ev": 0.9638,
+     "delta_ev": -0.0049,
+     "delta_cm": -39.2
+    },
+    {
+     "state": 10,
+     "ref_ev": 1.8765,
+     "target_ev": 1.8652,
+     "delta_ev": -0.0113,
+     "delta_cm": -91.1
+    },
+    {
+     "state": 11,
+     "ref_ev": 1.8765,
+     "target_ev": 1.8652,
+     "delta_ev": -0.0113,
+     "delta_cm": -91.1
+    },
+    {
+     "state": 12,
+     "ref_ev": 1.8767,
+     "target_ev": 1.8654,
+     "delta_ev": -0.0113,
+     "delta_cm": -91.1
+    }
+   ],
+   "max_abs_ev": 0.0113,
+   "mean_abs_ev": 0.008,
+   "first_doublet_ref_mean_ev": 0.3448,
+   "first_doublet_target_mean_ev": 0.3368,
+   "first_doublet_split_ref_cm": 6.05,
+   "first_doublet_split_target_cm": 6.06
+  },
+  "occ_vs_ref": {
+   "diffs": [
+    {
+     "state": 1,
+     "ref_ev": 0.3444,
+     "target_ev": 0.0381,
+     "delta_ev": -0.3063,
+     "delta_cm": -2470.5
+    },
+    {
+     "state": 2,
+     "ref_ev": 0.3452,
+     "target_ev": 0.0381,
+     "delta_ev": -0.3071,
+     "delta_cm": -2476.6
+    },
+    {
+     "state": 3,
+     "ref_ev": 0.3825,
+     "target_ev": 0.0381,
+     "delta_ev": -0.3444,
+     "delta_cm": -2777.1
+    },
+    {
+     "state": 4,
+     "ref_ev": 0.4031,
+     "target_ev": 12.8741,
+     "delta_ev": 12.471,
+     "delta_cm": 100585.1
+    },
+    {
+     "state": 5,
+     "ref_ev": 0.441,
+     "target_ev": 12.8741,
+     "delta_ev": 12.4331,
+     "delta_cm": 100279.5
+    },
+    {
+     "state": 6,
+     "ref_ev": 0.4411,
+     "target_ev": 12.8868,
+     "delta_ev": 12.4457,
+     "delta_cm": 100380.9
+    },
+    {
+     "state": 7,
+     "ref_ev": 0.9681,
+     "target_ev": 12.901,
+     "delta_ev": 11.9329,
+     "delta_cm": 96245.7
+    },
+    {
+     "state": 8,
+     "ref_ev": 0.9685,
+     "target_ev": 12.9138,
+     "delta_ev": 11.9453,
+     "delta_cm": 96344.6
+    },
+    {
+     "state": 9,
+     "ref_ev": 0.9687,
+     "target_ev": 12.9138,
+     "delta_ev": 11.9451,
+     "delta_cm": 96343.4
+    },
+    {
+     "state": 10,
+     "ref_ev": 1.8765,
+     "target_ev": 13.9962,
+     "delta_ev": 12.1197,
+     "delta_cm": 97752.1
+    },
+    {
+     "state": 11,
+     "ref_ev": 1.8765,
+     "target_ev": 13.9962,
+     "delta_ev": 12.1197,
+     "delta_cm": 97752.1
+    },
+    {
+     "state": 12,
+     "ref_ev": 1.8767,
+     "target_ev": 13.9962,
+     "delta_ev": 12.1195,
+     "delta_cm": 97750.0
+    }
+   ],
+   "max_abs_ev": 12.471,
+   "mean_abs_ev": 9.2075,
+   "first_doublet_ref_mean_ev": 0.3448,
+   "first_doublet_target_mean_ev": 0.0381,
+   "first_doublet_split_ref_cm": 6.05,
+   "first_doublet_split_target_cm": 0.03
+  }
+ },
+ "secondary_relaxed_casscf": {
+  "score_casscf": {
+   "label": "score/manual 5-pair (orbital-relaxed CASSCF)",
+   "input": "inputs/LaF_win_score_casscf.inp",
+   "output": "outputs/score/LaF_win_score_casscf.out",
+   "note": "CASSCF orbital optimization from the same initial orbitals; active-space composition warning (active/inactive rotation) requires caution",
+   "terminated_normally": true,
+   "run_time": "0 days 0 hours 2 minutes 59 seconds 940 msec",
+   "active_electrons": 4,
+   "active_orbitals": 5,
+   "active_range": [
+    31,
+    35
+   ],
+   "ci_dims": [
+    {
+     "mult": 3,
+     "configurations": 35,
+     "csfs": 45
+    },
+    {
+     "mult": 1,
+     "configurations": 45,
+     "csfs": 50
+    }
+   ],
+   "cas_lowest_root_mult": 1,
+   "cas_lowest_root_ha": -8585.140019491,
+   "qdpt_lowest_ha": -8585.1400322,
+   "final_energy_ha": -8585.140032200847,
+   "qdpt_soc_stabilization_cm": -2.78944,
+   "n_qdpt_states": 13,
+   "qdpt_levels_cm": [
+    0.0,
+    2631.25,
+    2635.41,
+    3004.57,
+    3008.35,
+    3381.41,
+    3381.5,
+    8061.69,
+    8062.53,
+    8063.82,
+    15327.9,
+    15327.98,
+    15329.77
+   ],
+   "qdpt_levels_ev": [
+    0.0,
+    0.3262,
+    0.3267,
+    0.3725,
+    0.373,
+    0.4192,
+    0.4193,
+    0.9995,
+    0.9996,
+    0.9998,
+    1.9004,
+    1.9004,
+    1.9006
+   ],
+   "sa_transitions": [
+    {
+     "state": 1,
+     "root": 0,
+     "mult": 3,
+     "de_ha": 0.013682,
+     "de_ev": 0.372,
+     "de_cm": 3002.9
+    },
+    {
+     "state": 2,
+     "root": 1,
+     "mult": 3,
+     "de_ha": 0.013707,
+     "de_ev": 0.373,
+     "de_cm": 3008.4
+    },
+    {
+     "state": 3,
+     "root": 2,
+     "mult": 3,
+     "de_ha": 0.03671,
+     "de_ev": 0.999,
+     "de_cm": 8056.9
+    },
+    {
+     "state": 4,
+     "root": 3,
+     "mult": 3,
+     "de_ha": 0.069826,
+     "de_ev": 1.9,
+     "de_cm": 15325.1
+    }
+   ]
+  },
+  "occ_casscf": {
+   "label": "occupation-selected 5-pair (orbital-relaxed CASSCF)",
+   "input": "inputs/LaF_win_occ_casscf.inp",
+   "output": "outputs/occ/LaF_win_occ_casscf.out",
+   "note": "CASSCF orbital optimization from the same initial orbitals",
+   "terminated_normally": true,
+   "run_time": "0 days 0 hours 2 minutes 20 seconds 604 msec",
+   "active_electrons": 8,
+   "active_orbitals": 5,
+   "active_range": [
+    29,
+    33
+   ],
+   "ci_dims": [
+    {
+     "mult": 3,
+     "configurations": 10,
+     "csfs": 10
+    },
+    {
+     "mult": 1,
+     "configurations": 15,
+     "csfs": 15
+    }
+   ],
+   "cas_lowest_root_mult": 3,
+   "cas_lowest_root_ha": -8585.105176694,
+   "qdpt_lowest_ha": -8585.10517702,
+   "final_energy_ha": -8585.105177016294,
+   "qdpt_soc_stabilization_cm": -0.07067,
+   "n_qdpt_states": 13,
+   "qdpt_levels_cm": [
+    0.0,
+    0.04,
+    0.04,
+    521.88,
+    71184.85,
+    71189.17,
+    71189.17,
+    74189.08,
+    74189.12,
+    74393.26,
+    74394.43,
+    74588.72,
+    74598.02
+   ],
+   "qdpt_levels_ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0647,
+    8.8258,
+    8.8263,
+    8.8263,
+    9.1983,
+    9.1983,
+    9.2236,
+    9.2237,
+    9.2478,
+    9.249
+   ],
+   "sa_transitions": [
+    {
+     "state": 1,
+     "root": 0,
+     "mult": 1,
+     "de_ha": 0.002378,
+     "de_ev": 0.065,
+     "de_cm": 521.9
+    },
+    {
+     "state": 2,
+     "root": 1,
+     "mult": 3,
+     "de_ha": 0.324384,
+     "de_ev": 8.827,
+     "de_cm": 71194.0
+    },
+    {
+     "state": 3,
+     "root": 2,
+     "mult": 3,
+     "de_ha": 0.338938,
+     "de_ev": 9.223,
+     "de_cm": 74388.2
+    },
+    {
+     "state": 4,
+     "root": 3,
+     "mult": 3,
+     "de_ha": 0.338943,
+     "de_ev": 9.223,
+     "de_cm": 74389.4
+    }
+   ]
+  },
+  "score_vs_ref": {
+   "diffs": [
+    {
+     "state": 1,
+     "ref_ev": 0.3444,
+     "target_ev": 0.3262,
+     "delta_ev": -0.0182,
+     "delta_cm": -146.8
+    },
+    {
+     "state": 2,
+     "ref_ev": 0.3452,
+     "target_ev": 0.3267,
+     "delta_ev": -0.0185,
+     "delta_cm": -148.7
+    },
+    {
+     "state": 3,
+     "ref_ev": 0.3825,
+     "target_ev": 0.3725,
+     "delta_ev": -0.01,
+     "delta_cm": -80.1
+    },
+    {
+     "state": 4,
+     "ref_ev": 0.4031,
+     "target_ev": 0.373,
+     "delta_ev": -0.0301,
+     "delta_cm": -242.8
+    },
+    {
+     "state": 5,
+     "ref_ev": 0.441,
+     "target_ev": 0.4192,
+     "delta_ev": -0.0218,
+     "delta_cm": -175.5
+    },
+    {
+     "state": 6,
+     "ref_ev": 0.4411,
+     "target_ev": 0.4193,
+     "delta_ev": -0.0218,
+     "delta_cm": -176.5
+    },
+    {
+     "state": 7,
+     "ref_ev": 0.9681,
+     "target_ev": 0.9995,
+     "delta_ev": 0.0314,
+     "delta_cm": 253.5
+    },
+    {
+     "state": 8,
+     "ref_ev": 0.9685,
+     "target_ev": 0.9996,
+     "delta_ev": 0.0311,
+     "delta_cm": 250.7
+    },
+    {
+     "state": 9,
+     "ref_ev": 0.9687,
+     "target_ev": 0.9998,
+     "delta_ev": 0.0311,
+     "delta_cm": 250.7
+    },
+    {
+     "state": 10,
+     "ref_ev": 1.8765,
+     "target_ev": 1.9004,
+     "delta_ev": 0.0239,
+     "delta_cm": 193.2
+    },
+    {
+     "state": 11,
+     "ref_ev": 1.8765,
+     "target_ev": 1.9004,
+     "delta_ev": 0.0239,
+     "delta_cm": 193.2
+    },
+    {
+     "state": 12,
+     "ref_ev": 1.8767,
+     "target_ev": 1.9006,
+     "delta_ev": 0.0239,
+     "delta_cm": 193.0
+    }
+   ],
+   "max_abs_ev": 0.0314,
+   "mean_abs_ev": 0.0238,
+   "first_doublet_ref_mean_ev": 0.3448,
+   "first_doublet_target_mean_ev": 0.3265,
+   "first_doublet_split_ref_cm": 6.05,
+   "first_doublet_split_target_cm": 4.16
+  },
+  "occ_vs_ref": {
+   "diffs": [
+    {
+     "state": 1,
+     "ref_ev": 0.3444,
+     "target_ev": 0.0,
+     "delta_ev": -0.3444,
+     "delta_cm": -2778.1
+    },
+    {
+     "state": 2,
+     "ref_ev": 0.3452,
+     "target_ev": 0.0,
+     "delta_ev": -0.3452,
+     "delta_cm": -2784.1
+    },
+    {
+     "state": 3,
+     "ref_ev": 0.3825,
+     "target_ev": 0.0647,
+     "delta_ev": -0.3178,
+     "delta_cm": -2562.8
+    },
+    {
+     "state": 4,
+     "ref_ev": 0.4031,
+     "target_ev": 8.8258,
+     "delta_ev": 8.4227,
+     "delta_cm": 67933.7
+    },
+    {
+     "state": 5,
+     "ref_ev": 0.441,
+     "target_ev": 8.8263,
+     "delta_ev": 8.3853,
+     "delta_cm": 67632.3
+    },
+    {
+     "state": 6,
+     "ref_ev": 0.4411,
+     "target_ev": 8.8263,
+     "delta_ev": 8.3852,
+     "delta_cm": 67631.2
+    },
+    {
+     "state": 7,
+     "ref_ev": 0.9681,
+     "target_ev": 9.1983,
+     "delta_ev": 8.2302,
+     "delta_cm": 66380.9
+    },
+    {
+     "state": 8,
+     "ref_ev": 0.9685,
+     "target_ev": 9.1983,
+     "delta_ev": 8.2298,
+     "delta_cm": 66377.3
+    },
+    {
+     "state": 9,
+     "ref_ev": 0.9687,
+     "target_ev": 9.2236,
+     "delta_ev": 8.2549,
+     "delta_cm": 66580.1
+    },
+    {
+     "state": 10,
+     "ref_ev": 1.8765,
+     "target_ev": 9.2237,
+     "delta_ev": 7.3472,
+     "delta_cm": 59259.8
+    },
+    {
+     "state": 11,
+     "ref_ev": 1.8765,
+     "target_ev": 9.2478,
+     "delta_ev": 7.3713,
+     "delta_cm": 59454.0
+    },
+    {
+     "state": 12,
+     "ref_ev": 1.8767,
+     "target_ev": 9.249,
+     "delta_ev": 7.3723,
+     "delta_cm": 59461.2
+    }
+   ],
+   "max_abs_ev": 8.4227,
+   "mean_abs_ev": 6.0839,
+   "first_doublet_ref_mean_ev": 0.3448,
+   "first_doublet_target_mean_ev": 0.0,
+   "first_doublet_split_ref_cm": 6.05,
+   "first_doublet_split_target_cm": 0.0
+  }
+ }
+}

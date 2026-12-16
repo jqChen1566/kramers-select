@@ -1,0 +1,118 @@
+{
+ "method": "AVAS",
+ "system": "N2",
+ "minao": "ano-rcc",
+ "threshold": 0.05,
+ "targets": [
+  "N 2s",
+  "N 2p"
+ ],
+ "ncore": 2,
+ "avas_nact": 8,
+ "avas_nelec": 10,
+ "selected_size": 6,
+ "selected": [
+  {
+   "rank": 0,
+   "avas_column": 0,
+   "target_weight": 1.0768107426056146,
+   "dominant": "N p",
+   "population": 0.9081982275830524
+  },
+  {
+   "rank": 1,
+   "avas_column": 4,
+   "target_weight": 1.0704772439870522,
+   "dominant": "N s",
+   "population": 0.7776002259622519
+  },
+  {
+   "rank": 2,
+   "avas_column": 5,
+   "target_weight": 1.015885452923934,
+   "dominant": "N p",
+   "population": 0.6819107962347319
+  },
+  {
+   "rank": 3,
+   "avas_column": 7,
+   "target_weight": 1.0000588129483545,
+   "dominant": "N p",
+   "population": 1.0000588129483545
+  },
+  {
+   "rank": 4,
+   "avas_column": 6,
+   "target_weight": 1.0000588129483523,
+   "dominant": "N p",
+   "population": 1.0000588129483523
+  },
+  {
+   "rank": 5,
+   "avas_column": 2,
+   "target_weight": 0.9772885243645186,
+   "dominant": "N p",
+   "population": 0.9772885243645186
+  }
+ ],
+ "pool_mapping": [
+  {
+   "avas_rank": 0,
+   "pool_index": 0,
+   "overlap": 0.7083837036590245
+  },
+  {
+   "avas_rank": 1,
+   "pool_index": 1,
+   "overlap": 1.0000000000000002
+  },
+  {
+   "avas_rank": 2,
+   "pool_index": 7,
+   "overlap": 0.29030483694198106
+  },
+  {
+   "avas_rank": 3,
+   "pool_index": 6,
+   "overlap": 0.9116010216030713
+  },
+  {
+   "avas_rank": 4,
+   "pool_index": 5,
+   "overlap": 0.9116010216040171
+  },
+  {
+   "avas_rank": 5,
+   "pool_index": 4,
+   "overlap": 0.9838208211366024
+  }
+ ],
+ "selected_pool_indices": [
+  0,
+  1,
+  4,
+  5,
+  6,
+  7
+ ],
+ "selected_shell_counts": {
+  "N p": 5,
+  "N s": 1
+ },
+ "reference_size_select": 6,
+ "reference_size_full": 10,
+ "reference_shells": {
+  "valence": 6
+ },
+ "shell_coverage": {
+  "valence": 0
+ },
+ "shell_coverage_total": [
+  0,
+  6
+ ],
+ "covers_all_reference_shells": false,
+ "overlap_reference_select": 4,
+ "overlap_reference_full": 6,
+ "covers_reference_select": false
+}

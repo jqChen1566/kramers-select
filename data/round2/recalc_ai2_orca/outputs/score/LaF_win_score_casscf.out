@@ -1,0 +1,3599 @@
+
+                                 *****************
+                                 * O   R   C   A *
+                                 *****************
+
+                                            #,                                       
+                                            ###                                      
+                                            ####                                     
+                                            #####                                    
+                                            ######                                   
+                                           ########,                                 
+                                     ,,################,,,,,                         
+                               ,,#################################,,                 
+                          ,,##########################################,,             
+                       ,#########################################, ''#####,          
+                    ,#############################################,,   '####,        
+                  ,##################################################,,,,####,       
+                ,###########''''           ''''###############################       
+              ,#####''   ,,,,##########,,,,          '''####'''          '####       
+            ,##' ,,,,###########################,,,                        '##       
+           ' ,,###''''                  '''############,,,                           
+         ,,##''                                '''############,,,,        ,,,,,,###''
+      ,#''                                            '''#######################'''  
+     '                                                          ''''####''''         
+             ,#######,   #######,   ,#######,      ##                                
+            ,#'     '#,  ##    ##  ,#'     '#,    #''#        ,####,    ,#,          
+            ##       ##  ##   ,#'  ##            #'  '#       #'       ,# #          
+            ##       ##  #######   ##           ,######,      #####,      #          
+            '#,     ,#'  ##    ##  '#,     ,#' ,#      #,     #,   #      #          
+             '#######'   ##     ##  '#######'  #'      '#     '####' #    #          
+
+
+
+                #########################################################
+                #                        -***-                          #
+                #          Department of theory and spectroscopy        #
+                #                                                       #
+                #                      Frank Neese                      #
+                #                                                       #
+                #     Directorship, Architecture, Infrastructure        #
+                #                    SHARK, DRIVERS                     #
+                #        Core code/Algorithms in most modules           #
+                #                                                       #
+                #        Max Planck Institute fuer Kohlenforschung      #
+                #                Kaiser Wilhelm Platz 1                 #
+                #                 D-45470 Muelheim/Ruhr                 #
+                #                      Germany                          #
+                #                                                       #
+                #                  All rights reserved                  #
+                #                        -***-                          #
+                #########################################################
+
+
+                         Program Version 6.1.1  -  RELEASE   -
+                                (GIT: $487d211c$)
+                          ($2025-11-21 10:33:24 +0100$)
+                                                                         
+                                  - NO-DMRG VERSION -                    
+                                                                         
+
+
+ With contributions from (in alphabetic order):
+[Max-Planck-Institut fuer Kohlenforschung]                               
+  Daniel Aravena         : Magnetic Suceptibility                        
+  Michael Atanasov       : Ab Initio Ligand Field Theory (pilot matlab implementation)
+  Alexander A. Auer      : GIAO ZORA, VPT2 properties, NMR spectrum      
+  Ute Becker             : All parallelization in ORCA, NUMFREQ, NUMCALC 
+  Giovanni Bistoni       : ED, misc. LED, open-shell LED, HFLD           
+  Dmytro Bykov           : pre 5.0 version of the SCF Hessian            
+  Marcos Casanova-Páez   : Triplet and SCS-CIS(D). UHF-(DLPNO)-IP/EA/STEOM-CCSD. UHF-CVS-IP/STEOM-CCSD   
+  Vijay G. Chilkuri      : MRCI spin determinant printing, contributions to CSF-ICE 
+  Pauline Colinet        : FMM embedding                                 
+  Dipayan Datta          : RHF DLPNO-CCSD density                        
+  Achintya Kumar Dutta   : EOM-CC, STEOM-CC                              
+  Nicolas Foglia         : Exact transition moments, OPA infrastructure, MCD improvements    
+  Dmitry Ganyushin       : Spin-Orbit,Spin-Spin,Magnetic field MRCI      
+  Miquel Garcia-Rates    : C-PCM and meta-GGA Hessian, CCSD/C-PCM, Gaussian charge scheme 
+  Tiago L. C. Gouveia    : GS-ROHF, GS-ROCIS                             
+  Yang Guo               : DLPNO-NEVPT2, F12-NEVPT2, CIM, IAO-localization        
+  Andreas Hansen         : Spin unrestricted coupled pair/coupled cluster methods 
+  Ingolf Harden          : AUTO-CI MPn and infrastructure                
+  Benjamin Helmich-Paris : MC-RPA, TRAH-(SCF,CASSCF), AVAS, COSX integrals, SCF dyn. polar., MC-PDFT, srDFT 
+  Lee Huntington         : MR-EOM, pCC                                   
+  Robert Izsak           : Overlap fitted RIJCOSX, COSX-SCS-MP3, EOM     
+  Riya Kayal             : Wick's Theorem for AUTO-CI, AUTO-CI UHF-CCSDT 
+  Emily Kempfer          : AUTO-CI RHF CISDT and CCSDT, approximate NEVPT4
+  Christian Kollmar      : KDIIS, OOCD, Brueckner-CCSD(T), CCSD density, CASPT2, CASPT2-K, improved NEVPT2 
+  Axel Koslowski         : Symmetry handling                             
+  Simone Kossmann        : meta-GGA functionals, TD-DFT gradient, OOMP2, (MP2 Hessian; deprecated post 5.0) 
+  Lucas Lang             : DCDCAS, Hyperfine gauge corrections, ICE-SOC+SSC
+  Marvin Lechner         : AUTO-CI (C++ implementation), FIC-MRCC        
+  Spencer Leger          : CASSCF response                               
+  Dagmar Lenk            : GEPOL surface, SMD, ORCA-2-JSON               
+  Dimitrios Liakos       : Extrapolation schemes; Compound Job, Property file
+  Dimitrios Manganas     : Further ROCIS development; embedding schemes. LFT, Crystal Embedding 
+  Dimitrios Pantazis     : SARC Basis sets                               
+  Anastasios Papadopoulos: AUTO-CI, single reference methods and gradients 
+  Taras Petrenko         : pre 6.0 DFT Hessian and TD-DFT gradient,  ECA, NRVS 
+  Petra Pikulova         : Analytic Raman intensities                    
+  Peter Pinski           : DLPNO-MP2, DLPNO-MP2 Gradient                 
+  Shashank Vittal Rao    : ES-AILFT, MagRelax                            
+  Christoph Reimann      : Effective Core Potentials                     
+  Marius Retegan         : Local ZFS, SOC                                
+  Christoph Riplinger    : Optimizer, TS searches, QM/MM, DLPNO-CCSD(T), (RO)-DLPNO pert. Triples 
+  Michael Roemelt        : Original ROCIS implementation, recursive CI coupling coefficients
+  Masaaki Saitow         : Open-shell DLPNO-CCSD energy and density      
+  Barbara Sandhoefer     : DKH picture change effects                    
+  Yorick L. A. Schmerwitz: GMF and freeze-and-release deltaSCF, NEB S-IDPP initial path                    
+  Kantharuban Sivalingam : CASSCF convergence/infrastructure, NEVPT2, NEVPT3, NEVPT4(SD), FIC-MRCI and CEPA variants
+  Bernardo de Souza      : ESD, SOC TD-DFT                               
+  Georgi L. Stoychev     : AutoAux, RI-MP2 NMR, DLPNO-MP2 response, X2C  
+  Van Anh Tran           : RI-MP2 g-tensors                              
+  Willem Van den Heuvel  : Paramagnetic NMR                              
+  Zikuan Wang            : NOTCH, Electric field optimization            
+  Frank Wennmohs         : Technical directorship and infrastructure     
+  Hang Xu                : AUTO-CI-Response properties                   
+                                                                         
+[FACCTs GmbH]                                                            
+  Markus Bursch, Nicolas Foglia, Miquel Garcia-Rates, Ingolf Harden, Hagen Neugebauer, Anastasios Papadopoulos, 
+  Christoph Riplinger, Bernardo de Souza, Georgi L. Stoychev                                                    
+                                                                 
+  APM, various basis sets, CI-OPT, improved COSX, DLPNO-Multilevel,           
+  DOCKER, DRACO, updates on ESD, Fragmentator, GOAT, IRC, LR-CPCM, L-BFGS, MBIS, meta-GGA TD-DFT gradient, ML-optimized integration grids, 
+  MM, NACMEs, nearIR, NEB, NEB-TS, NL-DFT gradient (VV10), 2- and 3-layer-ONIOM, interface openCOSMO-RS, QMMM,   
+  Crystal-QMMM, RESP, rigid body optimization, SF, symmetry and pop. for TD-DFT, various functionals, SOLVATOR                                   
+                                                                         
+[Other institutions]                                                     
+  V. Asgeirsson          : NEB                                           
+  Christoph Bannwarth    : sTDA-DFT, sTD-DFT, PBEh-3c, B97-3c, D3        
+  Giovanni Bistoni       : ETS/NOCV, ADLD/ADEX, COVALED                  
+  Martin Brehm           : Molecular dynamics                            
+  Ronald Cardenas        : ETS/NOCV                                      
+  Martina Colucci        : COVALED                                       
+  Sebastian Ehlert       : rSCAN, r2SCAN, r2SCAN-3c, D4, dhf basis sets  
+  Marvin Friede          : D4 for Fr, Ra, Ac-Lr                          
+  Lars Goerigk           : TD-DFT with DH, B97 family of functionals     
+  Stefan Grimme          : VdW corrections, initial TS optimization, DFT functionals, gCP, sTDA/sTD-DF 
+  Waldemar Hujo          : DFT-NL                                        
+  H. Jonsson             : NEB                                           
+  Holger Kruse           : gCP                                           
+  Marcel Mueller         : wB97X-3c, vDZP basis set                      
+  Hagen Neugebauer       : wr2SCAN, Native XTB                           
+  Gianluca Regni         : ADLD/ADEX                                     
+  Tobias Risthaus        : pre 6.0 range-separated hybrid DFT and stability analysis
+  Lukas Wittmann         : regularized MP2, r2SCAN double-hybrids, wr2SCAN        
+                                                                         
+We gratefully acknowledge several colleagues who have allowed us to      
+interface, adapt or use parts of their codes:                            
+  Ed Valeev, F. Pavosevic, A. Kumar             : LibInt (2-el integral package), F12 methods 
+  Garnet Chan, S. Sharma, J. Yang, R. Olivares  : DMRG                   
+  Ulf Ekstrom                                   : XCFun DFT Library      
+  Mihaly Kallay                                 : mrcc  (arbitrary order and MRCC methods)
+  Frank Weinhold                                : gennbo (NPA and NBO analysis)           
+  Simon Mueller                                 : openCOSMO-RS                            
+  Christopher J. Cramer and Donald G. Truhlar   : smd solvation model                     
+  S Lehtola, MJT Oliveira, MAL Marques          : LibXC Library                           
+  Liviu Ungur et al                             : ANISO software                          
+
+
+ Your calculation uses the libint2 library for the computation of 2-el integrals
+ For citations please refer to: http://libint.valeyev.net
+
+ Your ORCA version has been built with support for libXC version: 7.0.0
+ For citations please refer to: https://libxc.gitlab.io
+
+ This ORCA versions uses:
+   CBLAS   interface :  Fast vector & matrix operations
+   LAPACKE interface :  Fast linear algebra routines
+   SCALAPACK package :  Parallel linear algebra routines
+   Shared memory     :  Shared parallel matrices
+   BLAS/LAPACK       :  OpenBLAS 0.3.29  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Sandybridge SINGLE_THREADED
+        Core in use  :  Sandybridge
+   Copyright (c) 2011-2014, The OpenBLAS Project
+
+
+  ***********************************
+  * Starting time: Wed Dec 16 11:04:29 2026
+  * Host name:     n37
+  * Process ID:    6448
+  * Working dir.:  <HOME>/recalc_ai2_orca/score
+  ***********************************
+
+NOTE: MaxCore=4000 MB was set to SCF,MP2,MDCI,CIPSI,MRCI,RASCI and CIS
+      => If you want to overwrite this, your respective input block should be placed after the MaxCore statement
+================================================================================
+
+----- Orbital basis set information -----
+The basis set includes element-specific modifications.
+
+Your calculation utilizes the basis: SARC-DKH-TZVP 
+   Rb-Xe:  J. D. Rolfes, F. Neese and D. A. Pantazis, J. Comput. Chem. 41, 1842 (2020).
+   La-Lu:  D. A. Pantazis and F. Neese, J. Chem. Theory Comput. 5, 2229 (2009).
+   Hf-Hg:  D. A. Pantazis, X. Y. Chen, C. R. Landis and F. Neese, J. Chem. Theory Comput. 4, 908 (2008).
+   Tl-Rn:  D. A. Pantazis and F. Neese, Theor. Chem. Acc. 131, 1292 (2012).
+   Ac-Lr:  D. A. Pantazis and F. Neese, J. Chem. Theory Comput. 7, 677 (2011).
+
+Your calculation utilizes the basis: def2-TZVP
+   F. Weigend and R. Ahlrichs, Phys. Chem. Chem. Phys. 7, 3297 (2005).
+
+================================================================================
+                                        WARNINGS
+                       Please study these warnings very carefully!
+================================================================================
+
+
+WARNING: Relativistic property calculations require picture change transformations!
+  ===> : Setting %rel PictureChange = 2
+
+WARNING: CASSCF multiplicity blocks not in descending order!
+       : This is important for any CASSCF property run ...
+ ===>  : Re-ordering the multiplicity blocks, nroots, irreps and alike!
+
+================================================================================
+                                       INPUT FILE
+================================================================================
+NAME = LaF_win_score_casscf.inp
+|  1> ! DKH TightSCF KeepDens MOREAD NoIter
+|  2> %moinp "LaF_cas810_ref.gbw"
+|  3> %pal nprocs 8 end
+|  4> %maxcore 4000
+|  5> %basis
+|  6>   NewGTO La "SARC-DKH-TZVP" end
+|  7>   NewGTO F "def2-TZVP" end
+|  8> end
+|  9> * xyz 0 1
+| 10> La 0.0 0.0 0.0
+| 11> F  0.0 0.0 2.02
+| 12> *
+| 13> %casscf
+| 14>   nel 4
+| 15>   norb 5
+| 16>   mult 1,3
+| 17>   nroots 1,4
+| 18>   MaxIter 75
+| 19>   PrintWF det
+| 20>   rel
+| 21>     dosoc true
+| 22>     PrintLevel 3
+| 23>   end
+| 24> end
+| 25> 
+| 26>                          ****END OF INPUT****
+================================================================================
+
+                       ****************************
+                       * Single Point Calculation *
+                       ****************************
+
+---------------------------------
+CARTESIAN COORDINATES (ANGSTROEM)
+---------------------------------
+  La     0.000000    0.000000    0.000000
+  F      0.000000    0.000000    2.020000
+
+----------------------------
+CARTESIAN COORDINATES (A.U.)
+----------------------------
+  NO LB      ZA    FRAG     MASS         X           Y           Z
+   0 La   57.0000    0   138.905    0.000000    0.000000    0.000000
+   1 F     9.0000    0    18.998    0.000000    0.000000    3.817247
+
+--------------------------------
+INTERNAL COORDINATES (ANGSTROEM)
+--------------------------------
+ La     0   0   0     0.000000000000     0.00000000     0.00000000
+ F      1   0   0     2.020000000000     0.00000000     0.00000000
+
+---------------------------
+INTERNAL COORDINATES (A.U.)
+---------------------------
+ La     0   0   0     0.000000000000     0.00000000     0.00000000
+ F      1   0   0     3.817246790521     0.00000000     0.00000000
+
+---------------------
+BASIS SET INFORMATION
+---------------------
+There are 2 groups of distinct atoms
+
+ Group   1 Type La  : 23s16p12d6f contracted to 18s12p9d3f pattern {611111111111111111/511111111111/411111111/411}
+ Group   2 Type F   : 11s6p2d1f contracted to 5s3p2d1f pattern {62111/411/11/1}
+
+Atom   0La   basis set group =>   1
+Atom   1F    basis set group =>   2
+
+
+           ************************************************************
+           *        Program running with 8 parallel MPI-processes     *
+           *              working on a common directory               *
+           ************************************************************
+------------------------------------------------------------------------------
+                             ORCA STARTUP CALCULATIONS
+------------------------------------------------------------------------------
+------------------------------------------------------------------------------
+                   ___                                                        
+                  /   \      - P O W E R E D   B Y -                         
+                 /     \                                                     
+                 |  |  |   _    _      __       _____    __    __             
+                 |  |  |  | |  | |    /  \     |  _  \  |  |  /  |          
+                  \  \/   | |  | |   /    \    | | | |  |  | /  /          
+                 / \  \   | |__| |  /  /\  \   | |_| |  |  |/  /          
+                |  |  |   |  __  | /  /__\  \  |    /   |      \           
+                |  |  |   | |  | | |   __   |  |    \   |  |\   \          
+                \     /   | |  | | |  |  |  |  | |\  \  |  | \   \       
+                 \___/    |_|  |_| |__|  |__|  |_| \__\ |__|  \__/        
+                                                                              
+                      - O R C A' S   B I G   F R I E N D -                    
+                                      &                                       
+                       - I N T E G R A L  F E E D E R -                       
+                                                                              
+ v1 FN, 2020, v2 2021, v3 2022-2024                                           
+------------------------------------------------------------------------------
+
+
+----------------------
+SHARK INTEGRAL PACKAGE
+----------------------
+
+Number of atoms                             ...      2
+Number of basis functions                   ...    151
+Number of shells                            ...     53
+Maximum angular momentum                    ...      3
+Integral batch strategy                     ... SHARK/LIBINT Hybrid
+RI-J (if used) integral strategy            ... SPLIT-RIJ (Revised 2003 algorithm where possible)
+Printlevel                                  ...      1
+Contraction scheme used                     ... SEGMENTED contraction
+Prescreening option                         ... SCHWARTZ
+   Thresh                                   ... 2.500e-11
+   Tcut                                     ... 2.500e-12
+   Tpresel                                  ... 2.500e-12 
+Coulomb Range Separation                    ... NOT USED
+Exchange Range Separation                   ... NOT USED
+Multipole approximations                    ... NOT USED
+Finite Nucleus Model                        ... NOT USED
+CABS basis                                  ... NOT available
+Auxiliary Coulomb fitting basis             ... NOT available
+Auxiliary J/K fitting basis                 ... NOT available
+Auxiliary Correlation fitting basis         ... NOT available
+Auxiliary 'external' fitting basis          ... NOT available
+
+Checking pre-screening integrals            ... done (  0.0 sec) Dimension = 53
+   => SHARK Basis and OBASIS are compatible. Storing Pre-screening
+Shell pair information
+Shell pair cut-off parameter TPreSel        ...   2.5e-12
+Total number of shell pairs                 ...      1431
+Shell pairs after pre-screening             ...      1365
+Total number of primitive shell pairs       ...      3062
+Primitive shell pairs kept                  ...      2634
+          la=0 lb=0:    253 shell pairs
+          la=1 lb=0:    326 shell pairs
+          la=1 lb=1:    119 shell pairs
+          la=2 lb=0:    237 shell pairs
+          la=2 lb=1:    161 shell pairs
+          la=2 lb=2:     64 shell pairs
+          la=3 lb=0:     91 shell pairs
+          la=3 lb=1:     60 shell pairs
+          la=3 lb=2:     44 shell pairs
+          la=3 lb=3:     10 shell pairs
+
+Checking whether 4 symmetric matrices of dimension 151 fit in memory
+:Max Core in MB      =   4000.00
+ MB in use           =      3.62
+ MB left             =   3996.38
+ MB needed           =      0.35
+ Data fit in memory  = YES
+Calculating Nuclear repulsion               ... done (  0.0 sec) ENN=    134.390053395000 Eh
+
+Diagonalization of the overlap matrix:
+Smallest eigenvalue                        ... 6.418e-04
+Time for diagonalization                   ...    0.005 sec
+Threshold for overlap eigenvalues          ... 1.000e-07
+Number of eigenvalues below threshold      ... 0
+Time for construction of square roots      ...    0.002 sec
+Total time needed                          ...    0.007 sec
+
+-------------------
+DFT GRID GENERATION
+-------------------
+
+General Integration Accuracy     IntAcc      ... 4.388
+Radial Grid Type                 RadialGrid  ... OptM3 with GC (2021)
+Angular Grid (max. ang.)         AngularGrid ... 4 (Lebedev-302)
+Angular grid pruning method      GridPruning ... 4 (adaptive)
+Weight generation scheme         WeightScheme... mBecke (2022)
+Basis function cutoff            BFCut       ... 1.0000e-11
+Integration weight cutoff        WCut        ... 1.0000e-14
+Partially contracted basis set               ... off
+Rotationally invariant grid construction     ... off
+Angular grids for H and He will be reduced by one unit
+Diffuse basis detected: some atoms will have their outermost
+                        angular grid increased by 1.
+Core-polarized basis detected: some atoms will have their core
+                               angular grid increased.
+Steep s-basis detected: some atoms will have their radial
+                        grid points doubled.
+
+Total number of grid points                  ...    37268
+Total number of batches                      ...      583
+Average number of points per batch           ...       63
+Average number of grid points per atom       ...    18634
+Grids setup in   1.6 sec
+Initializing property integral containers    ... done (  0.0 sec)
+
+SHARK setup successfully completed in   1.8 seconds
+
+Maximum memory used throughout the entire STARTUP-calculation: 14.5 MB
+
+
+           ************************************************************
+           *        Program running with 8 parallel MPI-processes     *
+           *              working on a common directory               *
+           ************************************************************
+------------------------------------------------------------------------------
+                          ORCA RELATIVISTIC HAMILTONIAN
+------------------------------------------------------------------------------
+
+Relativistic Method            ... DKH
+Order of DKH treatment         ...   2
+Treatment of potential         ... V(e,N)
+Eps parameter for DKH          ...   0.00000000010000
+Nucleus model                  ... Point Nucleus
+Speed of light used            ... 137.03598950000000
+
+
+            ************************************************
+            *        DOUGLAS-KROLL-HESS HAMILTONIAN        *
+            *   Programmed by FN according to literature   *
+            *        procedures. Special thanks to         *
+            *       B.A. Hess, M. Reiher and A. Wolf       *
+            *     University Erlangen-Nuernberg/Bonn       *
+            ************************************************
+
+Uncontracting the basis (first version)        ... done
+Number of contracted basis functions           ...  151
+Number of uncontracted basis functions         ...  219
+Initializing the DKH file                      ... done
+Calculating the relativistic integrals         ... done
+Storing DKH matrices                           ... done
+Computing the DKH transformation               ... done
+Storing the transformation variables           ... done
+Transforming V and pVp to p**2 space           ... done
+First transformation of V and pVp              ... done
+Second transformation of Veff                  ... done
+Adding kinetic energy                          ... done
+Back transformation of Veff to r-space         ... done
+Recovering DKH matrices                        ... done
+Recontracting the H-matrix (first version)     ... done
+Computing the DKH correction to the H-matrix   ... done
+Reading the original H-matrix                  ... done
+Adding DKH correction to the H-matrix          ... done
+Storing the new modified H-matrix              ... done
+
+Maximum memory used throughout the entire REL-calculation: 13.3 MB
+
+
+           ************************************************************
+           *        Program running with 8 parallel MPI-processes     *
+           *              working on a common directory               *
+           ************************************************************
+-------------------------------------------------------------------------------
+                                 ORCA GUESS
+                   Start orbitals & Density for SCF / CASSCF
+-------------------------------------------------------------------------------
+
+------------
+SCF SETTINGS
+------------
+Hamiltonian:
+ Ab initio Hamiltonian  Method          .... Hartree-Fock(GTOs)
+
+Relativistic Settings:
+ Scalar relativistic method             .... Douglas-Kroll-Hess
+ Order of DKH procedure    Order        ....    2
+ Mode of DKH-treatment                  .... V=V(e,N)
+ Speed of light used       Velit        ....       137.035989
+ Cutoff-constant           Eps          ....            1e-10 
+
+
+General Settings:
+ Integral files         IntName         .... LaF_win_score_casscf
+ Hartree-Fock type      HFTyp           .... CASSCF
+ Total Charge           Charge          ....    0
+ Multiplicity           Mult            ....    1
+ Number of Electrons    NEL             ....   66
+ Basis Dimension        Dim             ....  151
+ Nuclear Repulsion      ENuc            ....    134.3900533950 Eh
+
+---------------------
+INITIAL GUESS: MOREAD
+---------------------
+Guess MOs are being read from file: LaF_cas810_ref.gbw
+Input Geometry matches current geometry (good)
+Input basis set matches current basis set (good)
+Occupation numbers from the input are taken because of NoIter
+MOs were renormalized
+Gram-Schmidt orthogonalization of all MOs with pivot on actives
+                      ------------------
+                      INITIAL GUESS DONE (   0.0 sec)
+                      ------------------
+             **** ENERGY FILE WAS UPDATED (LaF_win_score_casscf.en.tmp) ****
+Finished Guess after   0.1 sec
+Maximum memory used throughout the entire GUESS-calculation: 8.0 MB
+
+
+           ************************************************************
+           *        Program running with 8 parallel MPI-processes     *
+           *              working on a common directory               *
+           ************************************************************
+-------------------------------------------------------------------------------
+                              ORCA-CASSCF
+-------------------------------------------------------------------------------
+
+Building the CAS space              ... done (35 configurations for Mult=3)
+Building the CAS space              ... done (45 configurations for Mult=1)
+Memory for address arrays  		      ... done
+Make address arrays			      ... done
+Memory for buffers 			      ... done
+Setting up spin-function prototypes	      ... (MAXOPEN=4) 2 4 6 done
+Trivial cases - DOMO's			      ... done (  0.0 MB)
+Number of open shells			    ...  2
+domo->virtual excitations			... done (  0.0 MB)
+domo->somo excitations				... done (  0.0 MB)
+somo->virtual excitations			... done (  0.0 MB)
+somo->somo excitations				... done (  0.0 MB)
+Number of open shells			    ...  4
+domo->virtual excitations			... done (  0.0 MB)
+domo->somo excitations				... done (  0.0 MB)
+somo->virtual excitations			... done (  0.0 MB)
+somo->somo excitations				... done (  0.0 MB)
+Coupling container construction done
+Memory for address arrays  		      ... done
+Make address arrays			      ... done
+Memory for buffers 			      ... done
+Setting up spin-function prototypes	      ... (MAXOPEN=4) 0 2 4 6 done
+Trivial cases - DOMO's			      ... done (  0.0 MB)
+Number of open shells			    ...  0
+domo->virtual excitations			... done (  0.0 MB)
+domo->somo excitations				... done (  0.0 MB)
+somo->virtual excitations			... done (  0.0 MB)
+somo->somo excitations				... done (  0.0 MB)
+Number of open shells			    ...  2
+domo->virtual excitations			... done (  0.0 MB)
+domo->somo excitations				... done (  0.0 MB)
+somo->virtual excitations			... done (  0.0 MB)
+somo->somo excitations				... done (  0.0 MB)
+Number of open shells			    ...  4
+domo->virtual excitations			... done (  0.0 MB)
+domo->somo excitations				... done (  0.0 MB)
+somo->virtual excitations			... done (  0.0 MB)
+somo->somo excitations				... done (  0.0 MB)
+Coupling container construction done
+
+SYSTEM-SPECIFIC SETTINGS:
+Number of active electrons          ...    4
+Number of active orbitals           ...    5
+Total number of electrons           ...   66
+Total number of orbitals            ...  151
+
+Determined orbital ranges:
+   Internal       0 -   30 (  31 orbitals)
+   Active        31 -   35 (   5 orbitals)
+   External      36 -  150 ( 115 orbitals)
+Number of rotation parameters      ...   4295
+
+CI-STEP:
+CI strategy                         ... General CI
+Number of multiplicity blocks       ...    2
+BLOCK  0 WEIGHT=   0.5000
+  Multiplicity                      ...    3
+  #(Configurations)                 ...   35
+  #(CSFs)                           ...   45
+  #(Roots)                          ...    4
+    ROOT=0 WEIGHT=    0.125000
+    ROOT=1 WEIGHT=    0.125000
+    ROOT=2 WEIGHT=    0.125000
+    ROOT=3 WEIGHT=    0.125000
+
+BLOCK  1 WEIGHT=   0.5000
+  Multiplicity                      ...    1
+  #(Configurations)                 ...   45
+  #(CSFs)                           ...   50
+  #(Roots)                          ...    1
+    ROOT=0 WEIGHT=    0.500000
+
+  PrintLevel                        ...    1
+  N(GuessMat)                       ...      2048
+  MaxDim(CI)                        ...        10
+  MaxIter(CI)                       ...        64
+  Energy Tolerance CI               ...  2.50e-09
+  Residual Tolerance CI             ...  2.50e-09
+  Shift(CI)                         ...  1.00e-04
+
+INTEGRAL-TRANSFORMATION-STEP:
+  Algorithm                         ... EXACT
+
+ORBITAL-IMPROVEMENT-STEP:
+  Algorithm                         ... SuperCI(PT)
+  Default Parametrization           ... CAYLEY
+  Act-Act rotations                 ... depends on algorithm used
+
+  Note: SuperCI(PT) will ignore FreezeIE, FreezeAct and FreezeGrad. In general Default settings are encouraged.
+        In conjunction with ShiftUp, ShiftDn or GradScaling the performance of SuperCI(PT) is less optimal.  
+
+  MaxRot                            ... 2.00e-01 
+  Max. no of vectors (DIIS)         ... 15
+  DThresh (cut-off) metric          ... 1.00e-06
+  Switch step at gradient           ...  3.00e-02 
+  Switch step at iteration          ...        50   
+  Switch step to                    ... SuperCI(PT)    
+
+SCF-SETTINGS:
+  Incremental                       ... on
+  RIJCOSX approximation             ... off
+  RI-JK approximation               ... off
+  AO integral handling              ... DIRECT
+  Integral Neglect Thresh           ...  2.50e-11
+  Primitive cutoff TCut             ...  2.50e-12
+  Energy convergence tolerance      ...  2.50e-08
+  Orbital gradient convergence      ...  2.50e-04
+  Max. number of iterations         ...        75  
+
+
+FINAL ORBITALS:
+  Active   Orbitals                 ... natural 
+  Internal Orbitals                 ... canonical 
+  External Orbitals                 ... canonical 
+
+------------------
+CAS-SCF ITERATIONS
+------------------
+
+
+MACRO-ITERATION   1: 
+   --- Inactive Energy E0 = -8581.74369101 Eh
+CI-ITERATION   0: 
+ -8585.121660568   0.000000000006 (    0.00)
+ -8585.120881336   0.000000000008
+ -8585.100040076   0.000000000007
+ -8585.066884717   0.000000000009
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.135410179   0.000000000004 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+
+                 <<<<<<<<<<<<<<<<<<INITIAL CI STATE CHECK>>>>>>>>>>>>>>>>>>
+
+BLOCK  0 MULT= 3 NROOTS= 4 
+ROOT   0:  E=   -8585.1216605679 Eh
+      0.98264 [     1]: 21010
+      0.01735 [     3]: 20110
+ROOT   1:  E=   -8585.1208813357 Eh  0.021 eV    171.0 cm**-1
+      0.99999 [     0]: 21100
+ROOT   2:  E=   -8585.1000400761 Eh  0.588 eV   4745.1 cm**-1
+      0.98906 [     2]: 21001
+      0.01094 [     4]: 20101
+ROOT   3:  E=   -8585.0668847167 Eh  1.491 eV  12021.9 cm**-1
+      0.98264 [     3]: 20110
+      0.01735 [     1]: 21010
+
+BLOCK  1 MULT= 1 NROOTS= 1 
+ROOT   0:  E=   -8585.1354101789 Eh
+      0.87850 [     0]: 22000
+      0.06057 [     9]: 20002
+      0.03369 [     4]: 20200
+      0.02668 [     7]: 20020
+
+                 <<<<<<<<<<<<<<<<<<INITIAL CI STATE CHECK>>>>>>>>>>>>>>>>>>
+
+   E(CAS)= -8585.118888427 Eh DE=    0.000000e+00
+   --- Energy gap subspaces: Ext-Act = 1.042   Act-Int = -0.000
+   N(occ)=  1.99999 1.25241 0.28534 0.27668 0.18558
+   ||g|| =     1.765827e-01 Max(G)=   -9.325018e-02 Rot=104,31
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      6.276871054 Max(X)(31,26) =     -6.276641703 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION   2: 
+   --- Inactive Energy E0 = -8581.78147075 Eh
+CI-ITERATION   0: 
+ -8585.124119867   0.000000000010 (    0.00)
+ -8585.123341611   0.000000000009
+ -8585.101914263   0.000000000007
+ -8585.070223334   0.000000000005
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.137160081   0.000000000006 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121029925 Eh DE=   -2.141498e-03
+   --- Energy gap subspaces: Ext-Act = 1.062   Act-Int = -0.016
+   N(occ)=  1.99986 1.25010 0.28671 0.27785 0.18548
+   ||g|| =     7.064642e-02 Max(G)=   -3.044365e-02 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      1.969096402 Max(X)(31,28) =     -1.968835075 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION   3: 
+   --- Inactive Energy E0 = -8581.77269913 Eh
+CI-ITERATION   0: 
+ -8585.124355084   0.000000000020 (    0.00)
+ -8585.123615688   0.000000000005
+ -8585.102245246   0.000000000007
+ -8585.070127421   0.000000000011
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.137567639   0.000000000016 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121326750 Eh DE=   -2.968247e-04
+   --- Energy gap subspaces: Ext-Act = 1.054   Act-Int = -0.038
+   N(occ)=  1.99966 1.25039 0.28648 0.27797 0.18551
+   ||g|| =     1.863394e-02 Max(G)=    8.405775e-03 Rot=37,30
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      1.333417554 Max(X)(31,28) =     -1.333289757 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION   4: 
+   --- Inactive Energy E0 = -8581.70054078 Eh
+CI-ITERATION   0: 
+ -8585.124695667   0.000000000010 (    0.00)
+ -8585.124026967   0.000000000020
+ -8585.102452586   0.000000000012
+ -8585.070286323   0.000000000017
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138013436   0.000000000005 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121689411 Eh DE=   -3.626613e-04
+   --- Energy gap subspaces: Ext-Act = 1.058   Act-Int = -0.112
+   N(occ)=  1.99915 1.25048 0.28664 0.27870 0.18502
+   ||g|| =     2.381445e-02 Max(G)=   -1.128905e-02 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.904421041 Max(X)(31,28) =     -0.904320032 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION   5: 
+   --- Inactive Energy E0 = -8581.59558783 Eh
+CI-ITERATION   0: 
+ -8585.124951702   0.000000000012 (    0.00)
+ -8585.124330564   0.000000000016
+ -8585.102708652   0.000000000005
+ -8585.070291861   0.000000000010
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138426023   0.000000000007 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121998359 Eh DE=   -3.089480e-04
+   --- Energy gap subspaces: Ext-Act = 1.056   Act-Int = -0.168
+   N(occ)=  1.99878 1.25082 0.28660 0.27899 0.18481
+   ||g|| =     7.578030e-03 Max(G)=   -3.351378e-03 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.737304755 Max(X)(31,28) =      0.737203942 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION   6: 
+   --- Inactive Energy E0 = -8581.67622912 Eh
+CI-ITERATION   0: 
+ -8585.124743219   0.000000000034 (    0.00)
+ -8585.124083737   0.000000000014
+ -8585.102555076   0.000000000013
+ -8585.070281393   0.000000000004
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138138010   0.000000000008 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121776933 Eh DE=    2.214260e-04
+   --- Energy gap subspaces: Ext-Act = 1.056   Act-Int = -0.125
+   N(occ)=  1.99907 1.25046 0.28668 0.27881 0.18499
+   ||g|| =     6.790513e-03 Max(G)=   -3.036840e-03 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.859989561 Max(X)(31,28) =     -0.859902744 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION   7: 
+   --- Inactive Energy E0 = -8581.68192632 Eh
+CI-ITERATION   0: 
+ -8585.124721274   0.000000000010 (    0.00)
+ -8585.124056159   0.000000000033
+ -8585.102551500   0.000000000010
+ -8585.070278009   0.000000000007
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138117161   0.000000000015 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121759448 Eh DE=    1.748488e-05
+   --- Energy gap subspaces: Ext-Act = 1.056   Act-Int = -0.122
+   N(occ)=  1.99909 1.25040 0.28671 0.27880 0.18500
+   ||g|| =     6.734026e-03 Max(G)=   -3.014602e-03 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.870693749 Max(X)(31,28) =      0.870606841 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION   8: 
+   --- Inactive Energy E0 = -8581.65485462 Eh
+CI-ITERATION   0: 
+ -8585.124807968   0.000000000009 (    0.00)
+ -8585.124159733   0.000000000016
+ -8585.102592727   0.000000000015
+ -8585.070287938   0.000000000008
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138217320   0.000000000005 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121839706 Eh DE=   -8.025765e-05
+   --- Energy gap subspaces: Ext-Act = 1.056   Act-Int = -0.137
+   N(occ)=  1.99898 1.25057 0.28665 0.27886 0.18493
+   ||g|| =     6.862324e-03 Max(G)=   -3.017544e-03 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.822824233 Max(X)(31,28) =      0.822735608 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION   9: 
+   --- Inactive Energy E0 = -8581.59849627 Eh
+CI-ITERATION   0: 
+ -8585.124956033   0.000000000011 (    0.00)
+ -8585.124350778   0.000000000012
+ -8585.102669804   0.000000000006
+ -8585.070286768   0.000000000013
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138418971   0.000000000006 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121992408 Eh DE=   -1.527028e-04
+   --- Energy gap subspaces: Ext-Act = 1.056   Act-Int = -0.166
+   N(occ)=  1.99879 1.25098 0.28648 0.27897 0.18479
+   ||g|| =     6.712808e-03 Max(G)=   -2.884342e-03 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.741344688 Max(X)(31,28) =      0.741250444 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  10: 
+   --- Inactive Energy E0 = -8581.65250680 Eh
+CI-ITERATION   0: 
+ -8585.124814277   0.000000000008 (    0.00)
+ -8585.124148269   0.000000000004
+ -8585.102619103   0.000000000008
+ -8585.070253981   0.000000000003
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138232611   0.000000000008 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121845759 Eh DE=    1.466491e-04
+   --- Energy gap subspaces: Ext-Act = 1.056   Act-Int = -0.139
+   N(occ)=  1.99898 1.25058 0.28668 0.27882 0.18495
+   ||g|| =     6.564646e-03 Max(G)=   -2.512232e-03 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.819133728 Max(X)(31,28) =      0.819042783 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  11: 
+   --- Inactive Energy E0 = -8581.64148121 Eh
+CI-ITERATION   0: 
+ -8585.124843593   0.000000000031 (    0.00)
+ -8585.124194768   0.000000000019
+ -8585.102628772   0.000000000006
+ -8585.070257343   0.000000000017
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138273013   0.000000000008 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121877066 Eh DE=   -3.130649e-05
+   --- Energy gap subspaces: Ext-Act = 1.056   Act-Int = -0.144
+   N(occ)=  1.99893 1.25069 0.28662 0.27885 0.18491
+   ||g|| =     6.615374e-03 Max(G)=   -2.453539e-03 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.801847647 Max(X)(31,28) =      0.801756180 
+Warning: badly conditioned DIIS matrix, 1 vectors out of 11 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 10 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 9 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 8 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 7 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 6 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 5 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 4 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 3 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 2 destroyed
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  12: 
+   --- Inactive Energy E0 = -8581.44632611 Eh
+CI-ITERATION   0: 
+ -8585.125245829   0.000000000014 (    0.00)
+ -8585.124664972   0.000000000008
+ -8585.102995290   0.000000000005
+ -8585.070290867   0.000000000006
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138872460   0.000000000010 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.122335850 Eh DE=   -4.587838e-04
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.230
+   N(occ)=  1.99838 1.25123 0.28656 0.27920 0.18463
+   ||g|| =     5.184603e-03 Max(G)=    2.309571e-03 Rot=31,26
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.577856430 Max(X)(31,28) =      0.577720626 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  13: 
+   --- Inactive Energy E0 = -8581.52671670 Eh
+CI-ITERATION   0: 
+ -8585.125081106   0.000000000011 (    0.00)
+ -8585.124470495   0.000000000007
+ -8585.102855600   0.000000000006
+ -8585.070289930   0.000000000008
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138645590   0.000000000012 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.122159936 Eh DE=    1.759135e-04
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.197
+   N(occ)=  1.99859 1.25094 0.28663 0.27911 0.18473
+   ||g|| =     6.955566e-03 Max(G)=    2.593226e-03 Rot=37,30
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.658377617 Max(X)(31,28) =      0.658253206 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  14: 
+   --- Inactive Energy E0 = -8581.67661947 Eh
+CI-ITERATION   0: 
+ -8585.124669393   0.000000000004 (    0.00)
+ -8585.123960573   0.000000000005
+ -8585.102609481   0.000000000017
+ -8585.070269019   0.000000000008
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138164283   0.000000000023 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121770699 Eh DE=    3.892367e-04
+   --- Energy gap subspaces: Ext-Act = 1.056   Act-Int = -0.125
+   N(occ)=  1.99907 1.25010 0.28697 0.27888 0.18497
+   ||g|| =     6.128735e-03 Max(G)=   -2.439190e-03 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.860322932 Max(X)(31,28) =     -0.860204304 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  15: 
+   --- Inactive Energy E0 = -8581.69389859 Eh
+CI-ITERATION   0: 
+ -8585.124608925   0.000000000004 (    0.00)
+ -8585.123881025   0.000000000006
+ -8585.102587054   0.000000000009
+ -8585.070260536   0.000000000005
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138098501   0.000000000011 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121716443 Eh DE=    5.425657e-05
+   --- Energy gap subspaces: Ext-Act = 1.056   Act-Int = -0.114
+   N(occ)=  1.99915 1.24995 0.28704 0.27883 0.18503
+   ||g|| =     5.602178e-03 Max(G)=   -2.146678e-03 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.894662057 Max(X)(31,28) =     -0.894545546 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  16: 
+   --- Inactive Energy E0 = -8581.70299298 Eh
+CI-ITERATION   0: 
+ -8585.124569933   0.000000000024 (    0.00)
+ -8585.123832552   0.000000000013
+ -8585.102574357   0.000000000010
+ -8585.070256290   0.000000000009
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138064151   0.000000000009 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121686217 Eh DE=    3.022571e-05
+   --- Energy gap subspaces: Ext-Act = 1.056   Act-Int = -0.108
+   N(occ)=  1.99919 1.24987 0.28708 0.27881 0.18505
+   ||g|| =     5.259821e-03 Max(G)=   -1.911523e-03 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.914831780 Max(X)(31,28) =     -0.914714855 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  17: 
+   --- Inactive Energy E0 = -8581.54899185 Eh
+CI-ITERATION   0: 
+ -8585.124930598   0.000000000012 (    0.00)
+ -8585.124311837   0.000000000009
+ -8585.102807538   0.000000000010
+ -8585.070300896   0.000000000022
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138619650   0.000000000008 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.122103684 Eh DE=   -4.174665e-04
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.188
+   N(occ)=  1.99865 1.25076 0.28676 0.27923 0.18461
+   ||g|| =     5.658926e-03 Max(G)=    2.261439e-03 Rot=31,26
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.681808926 Max(X)(31,28) =      0.681636239 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  18: 
+   --- Inactive Energy E0 = -8581.37751751 Eh
+CI-ITERATION   0: 
+ -8585.125258158   0.000000000014 (    0.00)
+ -8585.124757967   0.000000000018
+ -8585.103000190   0.000000000007
+ -8585.070380959   0.000000000012
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.139089011   0.000000000010 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.122469165 Eh DE=   -3.654810e-04
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.255
+   N(occ)=  1.99823 1.25159 0.28639 0.27952 0.18427
+   ||g|| =     5.602478e-03 Max(G)=    2.244861e-03 Rot=31,26
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.516325448 Max(X)(31,28) =      0.516093634 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  19: 
+   --- Inactive Energy E0 = -8581.13721913 Eh
+CI-ITERATION   0: 
+ -8585.125674073   0.000000000004 (    0.00)
+ -8585.125342593   0.000000000011
+ -8585.103203199   0.000000000039
+ -8585.070384552   0.000000000007
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.139622839   0.000000000008 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.122886972 Eh DE=   -4.178071e-04
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.334
+   N(occ)=  1.99782 1.25300 0.28558 0.27966 0.18395
+   ||g|| =     6.943349e-03 Max(G)=   -1.970818e-03 Rot=33,24
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.328105752 Max(X)(31,28) =      0.327836494 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  20: 
+   --- Inactive Energy E0 = -8580.96309555 Eh
+CI-ITERATION   0: 
+ -8585.126040038   0.000000000007 (    0.00)
+ -8585.125897641   0.000000000020
+ -8585.103433910   0.000000000010
+ -8585.070348999   0.000000000008
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.139844471   0.000000000012 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123137309 Eh DE=   -2.503370e-04
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.385
+   N(occ)=  1.99761 1.25410 0.28465 0.27964 0.18401
+   ||g|| =     3.471075e-03 Max(G)=    1.081367e-03 Rot=31,26
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.188475907 Max(X)(31,28) =     -0.188340319 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  21: 
+   --- Inactive Energy E0 = -8581.58130683 Eh
+CI-ITERATION   0: 
+ -8585.122306697   0.000000000006 (    0.00)
+ -8585.110292873   0.000000000005
+ -8585.091867272   0.000000000010
+ -8585.052903276   0.000000000005
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.136718574   0.000000000012 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.115530552 Eh DE=    7.606757e-03
+   --- Energy gap subspaces: Ext-Act = 1.048   Act-Int = -0.169
+   N(occ)=  1.99797 1.27648 0.26599 0.26902 0.19054
+   ||g|| =     7.272732e-02 Max(G)=    3.544391e-02 Rot=33,24
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.759553520 Max(X)(31,28) =      0.746911107 
+   --- SFit(Active Orbitals)
+   --- Failed to constrain active orbitals due to rotations:
+       Rot( 31, 26) with OVL=0.999870
+   --- SFit: squared overlap of the active orbitals QMAT=C*CT
+                  0          1          2          3          4    
+      0       0.000000  -0.000000  -0.000000   0.000000  -0.000007
+      1      -0.000000   0.999680  -0.003970   0.000019   0.000000
+      2      -0.000000  -0.003970   0.928421   0.000367   0.000000
+      3       0.000000   0.000019   0.000367   0.997099  -0.000000
+      4      -0.000007   0.000000   0.000000  -0.000000   0.993672
+
+   --- Warning: Active Space composition changed by more than 50% in this iteration. 
+                Maybe it will fix itself: Final composition should be checked
+
+MACRO-ITERATION  22: 
+   --- Inactive Energy E0 = -8581.40912906 Eh
+CI-ITERATION   0: 
+ -8585.124715011   0.000000000013 (    0.00)
+ -8585.120967315   0.000000000016
+ -8585.096546210   0.000000000030
+ -8585.062874032   0.000000000013
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.137805193   0.000000000013 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.119540418 Eh DE=   -4.009866e-03
+   --- Energy gap subspaces: Ext-Act = 1.051   Act-Int = -0.262
+   N(occ)=  1.99838 1.26853 0.27429 0.27379 0.18501
+   ||g|| =     3.875237e-02 Max(G)=    1.726443e-02 Rot=33,24
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.822320037 Max(X)(31,28) =      0.817497584 
+   --- SFit(Active Orbitals)
+   --- Failed to constrain active orbitals due to rotations:
+       Rot( 31, 26) with OVL=0.997232
+   --- SFit: squared overlap of the active orbitals QMAT=C*CT
+                  0          1          2          3          4    
+      0       0.005393  -0.000000  -0.000000  -0.000000  -0.000005
+      1      -0.000000   0.999934  -0.001214   0.000008   0.000000
+      2      -0.000000  -0.001214   0.965004   0.000207   0.000000
+      3      -0.000000   0.000008   0.000207   0.998306  -0.000000
+      4      -0.000005   0.000000   0.000000  -0.000000   0.997373
+
+   --- Warning: Active Space composition changed by more than 50% in this iteration. 
+                Maybe it will fix itself: Final composition should be checked
+
+MACRO-ITERATION  23: 
+   --- Inactive Energy E0 = -8581.51129801 Eh
+CI-ITERATION   0: 
+ -8585.125504041   0.000000000012 (    0.00)
+ -8585.124826514   0.000000000018
+ -8585.099692033   0.000000000009
+ -8585.067621597   0.000000000006
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138585774   0.000000000013 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121498410 Eh DE=   -1.957992e-03
+   --- Energy gap subspaces: Ext-Act = 1.053   Act-Int = -0.201
+   N(occ)=  1.99806 1.26238 0.27863 0.27680 0.18414
+   ||g|| =     2.551723e-02 Max(G)=    8.889819e-03 Rot=33,24
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.650537016 Max(X)(31,28) =      0.648845341 
+   --- SFit(Active Orbitals)
+   --- Failed to constrain active orbitals due to rotations:
+       Rot( 31, 26) with OVL=0.999895
+   --- SFit: squared overlap of the active orbitals QMAT=C*CT
+                  0          1          2          3          4    
+      0       0.000095   0.000000   0.000000   0.000000  -0.000008
+      1       0.000000   0.999933  -0.000703   0.000006   0.000000
+      2       0.000000  -0.000703   0.986242   0.000099   0.000000
+      3       0.000000   0.000006   0.000099   0.999527  -0.000000
+      4      -0.000008   0.000000   0.000000  -0.000000   0.998634
+
+   --- Warning: Active Space composition changed by more than 50% in this iteration. 
+                Maybe it will fix itself: Final composition should be checked
+
+MACRO-ITERATION  24: 
+   --- Inactive Energy E0 = -8581.46950163 Eh
+CI-ITERATION   0: 
+ -8585.125241655   0.000000000004 (    0.00)
+ -8585.125181264   0.000000000008
+ -8585.100953689   0.000000000006
+ -8585.069013744   0.000000000013
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.138168065   0.000000000005 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.121632827 Eh DE=   -1.344167e-04
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.237
+   N(occ)=  1.99890 1.25840 0.28078 0.27674 0.18519
+   ||g|| =     1.969082e-02 Max(G)=    5.483607e-03 Rot=89,26
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.889818335 Max(X)(31,28) =      0.889282661 
+   --- SFit(Active Orbitals)
+   --- Failed to constrain active orbitals due to rotations:
+       Rot( 31, 26) with OVL=0.793960
+   --- SFit: squared overlap of the active orbitals QMAT=C*CT
+                  0          1          2          3          4    
+      0       0.369518  -0.000000  -0.000000   0.000000  -0.000010
+      1      -0.000000   0.999983  -0.000235   0.000001  -0.000000
+      2      -0.000000  -0.000235   0.994099   0.000029   0.000000
+      3       0.000000   0.000001   0.000029   0.999643  -0.000000
+      4      -0.000010  -0.000000   0.000000  -0.000000   0.999293
+
+   --- Warning: Active Space composition changed by more than 50% in this iteration. 
+                Maybe it will fix itself: Final composition should be checked
+
+MACRO-ITERATION  25: 
+   --- Inactive Energy E0 = -8580.83630954 Eh
+CI-ITERATION   0: 
+ -8585.126202132   0.000000000008 (    0.00)
+ -8585.126113177   0.000000000009
+ -8585.103392994   0.000000000008
+ -8585.070214837   0.000000000003
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140019179   0.000000000011 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123249982 Eh DE=   -1.617155e-03
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.424
+   N(occ)=  1.99754 1.25489 0.28411 0.27920 0.18426
+   ||g|| =     1.001270e-02 Max(G)=    3.707351e-03 Rot=66,26
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.042294399 Max(X)(31,28) =     -0.041846738 
+Warning: badly conditioned DIIS matrix, 1 vectors out of 15 destroyed
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  26: 
+   --- Inactive Energy E0 = -8580.81000283 Eh
+CI-ITERATION   0: 
+ -8585.126257733   0.000000000013 (    0.00)
+ -8585.126199814   0.000000000018
+ -8585.103276854   0.000000000008
+ -8585.070116216   0.000000000004
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140035038   0.000000000013 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123248846 Eh DE=    1.135933e-06
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.436
+   N(occ)=  1.99755 1.25558 0.28358 0.27905 0.18424
+   ||g|| =     7.910333e-03 Max(G)=    2.708369e-03 Rot=66,26
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.071110952 Max(X)(31,28) =      0.071050080 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  27: 
+   --- Inactive Energy E0 = -8580.84521826 Eh
+CI-ITERATION   0: 
+ -8585.126122954   0.000000000014 (    0.00)
+ -8585.125959783   0.000000000006
+ -8585.103422042   0.000000000018
+ -8585.070249790   0.000000000012
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140037257   0.000000000010 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123237950 Eh DE=    1.089626e-05
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.421
+   N(occ)=  1.99758 1.25430 0.28466 0.27920 0.18427
+   ||g|| =     9.741036e-03 Max(G)=    3.227273e-03 Rot=70,31
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.056761562 Max(X)(31,28) =     -0.056363311 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  28: 
+   --- Inactive Energy E0 = -8580.85568453 Eh
+CI-ITERATION   0: 
+ -8585.126117730   0.000000000005 (    0.00)
+ -8585.125952280   0.000000000008
+ -8585.103450144   0.000000000013
+ -8585.070254107   0.000000000004
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140018128   0.000000000007 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123230846 Eh DE=    7.103410e-06
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.417
+   N(occ)=  1.99758 1.25422 0.28469 0.27922 0.18428
+   ||g|| =     9.212858e-03 Max(G)=    3.064114e-03 Rot=70,31
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.073188560 Max(X)(31,28) =     -0.072877967 
+Warning: badly conditioned DIIS matrix, 1 vectors out of 15 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 14 destroyed
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  29: 
+   --- Inactive Energy E0 = -8580.82301506 Eh
+CI-ITERATION   0: 
+ -8585.126167790   0.000000000003 (    0.00)
+ -8585.126057629   0.000000000017
+ -8585.103436023   0.000000000008
+ -8585.070207309   0.000000000003
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140046338   0.000000000006 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123256763 Eh DE=   -2.591639e-05
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.429
+   N(occ)=  1.99756 1.25471 0.28429 0.27918 0.18426
+   ||g|| =     8.733188e-03 Max(G)=    2.967779e-03 Rot=48,31
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.011031308 Max(X)(31,28) =     -0.009624371 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  30: 
+   --- Inactive Energy E0 = -8580.82503607 Eh
+CI-ITERATION   0: 
+ -8585.126166089   0.000000000020 (    0.00)
+ -8585.126053109   0.000000000020
+ -8585.103436268   0.000000000010
+ -8585.070210419   0.000000000008
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140045427   0.000000000009 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123255949 Eh DE=    8.136703e-07
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.428
+   N(occ)=  1.99756 1.25468 0.28431 0.27918 0.18426
+   ||g|| =     8.763812e-03 Max(G)=    2.958927e-03 Rot=48,31
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.015975738 Max(X)(31,28) =     -0.015017724 
+Warning: badly conditioned DIIS matrix, 1 vectors out of 15 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 14 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 13 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 12 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 11 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 10 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 9 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 8 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 7 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 6 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 5 destroyed
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  31: 
+   --- Inactive Energy E0 = -8580.81977116 Eh
+CI-ITERATION   0: 
+ -8585.126330943   0.000000000022 (    0.00)
+ -8585.126267268   0.000000000008
+ -8585.103313448   0.000000000009
+ -8585.070172747   0.000000000007
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140031265   0.000000000007 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123276183 Eh DE=   -2.023399e-05
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.429
+   N(occ)=  1.99750 1.25561 0.28352 0.27924 0.18413
+   ||g|| =     2.875995e-03 Max(G)=    8.497606e-04 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.002604104 Max(X)(31,28) =      0.001818740 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  32: 
+   --- Inactive Energy E0 = -8580.82054059 Eh
+CI-ITERATION   0: 
+ -8585.126357563   0.000000000009 (    0.00)
+ -8585.126300625   0.000000000006
+ -8585.103254331   0.000000000028
+ -8585.070164760   0.000000000010
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140036973   0.000000000005 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123278146 Eh DE=   -1.963419e-06
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.429
+   N(occ)=  1.99748 1.25589 0.28332 0.27931 0.18401
+   ||g|| =     1.697810e-03 Max(G)=   -6.530479e-04 Rot=36,26
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.001242177 Max(X)(31,26) =      0.000797887 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  33: 
+   --- Inactive Energy E0 = -8580.82066315 Eh
+CI-ITERATION   0: 
+ -8585.126351062   0.000000000025 (    0.00)
+ -8585.126302875   0.000000000007
+ -8585.103271889   0.000000000011
+ -8585.070180347   0.000000000012
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140030228   0.000000000015 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123278386 Eh DE=   -2.392226e-07
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.429
+   N(occ)=  1.99747 1.25590 0.28329 0.27937 0.18397
+   ||g|| =     1.575306e-03 Max(G)=    6.474285e-04 Rot=38,29
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.001164980 Max(X)(31,26) =      0.000901849 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  34: 
+   --- Inactive Energy E0 = -8580.82063891 Eh
+CI-ITERATION   0: 
+ -8585.126345825   0.000000000006 (    0.00)
+ -8585.126307223   0.000000000005
+ -8585.103271996   0.000000000023
+ -8585.070185899   0.000000000007
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140029622   0.000000000007 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123278679 Eh DE=   -2.933157e-07
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.429
+   N(occ)=  1.99747 1.25597 0.28322 0.27942 0.18392
+   ||g|| =     2.993535e-04 Max(G)=   -5.301892e-05 Rot=118,21
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.001146484 Max(X)(31,26) =      0.001036812 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  35: 
+   --- Inactive Energy E0 = -8580.82063807 Eh
+CI-ITERATION   0: 
+ -8585.126347107   0.000000000004 (    0.00)
+ -8585.126306274   0.000000000011
+ -8585.103268675   0.000000000008
+ -8585.070186415   0.000000000011
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140030141   0.000000000020 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123278630 Eh DE=    4.950562e-08
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.429
+   N(occ)=  1.99747 1.25596 0.28324 0.27941 0.18392
+   ||g|| =     5.719807e-04 Max(G)=   -1.005655e-04 Rot=118,21
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.001092784 Max(X)(31,26) =      0.000947381 
+Warning: badly conditioned DIIS matrix, 1 vectors out of 9 destroyed
+Warning: badly conditioned DIIS matrix, 1 vectors out of 8 destroyed
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  36: 
+   --- Inactive Energy E0 = -8580.82074709 Eh
+CI-ITERATION   0: 
+ -8585.126337445   0.000000000003 (    0.00)
+ -8585.126300254   0.000000000007
+ -8585.103288039   0.000000000004
+ -8585.070172681   0.000000000019
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140032509   0.000000000009 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123278557 Eh DE=    7.276503e-08
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.429
+   N(occ)=  1.99747 1.25596 0.28323 0.27942 0.18392
+   ||g|| =     2.158388e-03 Max(G)=    4.021618e-04 Rot=36,26
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.000822325 Max(X)(31,26) =      0.000594553 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  37: 
+   --- Inactive Energy E0 = -8580.82055872 Eh
+CI-ITERATION   0: 
+ -8585.126340131   0.000000000008 (    0.00)
+ -8585.126308120   0.000000000006
+ -8585.103292804   0.000000000017
+ -8585.070205631   0.000000000012
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140020598   0.000000000009 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123278635 Eh DE=   -7.785638e-08
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.429
+   N(occ)=  1.99747 1.25594 0.28323 0.27947 0.18390
+   ||g|| =     2.099959e-03 Max(G)=   -3.322167e-04 Rot=118,21
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.000540913 Max(X)(31,26) =      0.000311411 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  38: 
+   --- Inactive Energy E0 = -8580.82067295 Eh
+CI-ITERATION   0: 
+ -8585.126336387   0.000000000008 (    0.00)
+ -8585.126311516   0.000000000007
+ -8585.103308447   0.000000000024
+ -8585.070188859   0.000000000010
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140021206   0.000000000007 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123278754 Eh DE=   -1.193894e-07
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.429
+   N(occ)=  1.99746 1.25604 0.28313 0.27948 0.18388
+   ||g|| =     7.714872e-04 Max(G)=    1.179036e-04 Rot=133,10
+   --- Orbital Update [SuperCI(PT)]
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+   --- SX_PT (Skipped TA=0 IT=0): ||X|| =      0.000192086 Max(X)(37,33) =     -0.000075377 
+   --- SFit(Active Orbitals)
+
+MACRO-ITERATION  39: 
+   --- Inactive Energy E0 = -8580.82067413 Eh
+CI-ITERATION   0: 
+ -8585.126337120   0.000000000011 (    0.00)
+ -8585.126312076   0.000000000003
+ -8585.103309701   0.000000000010
+ -8585.070193309   0.000000000007
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140019491   0.000000000009 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123278771 Eh DE=   -1.707303e-08
+   --- Energy gap subspaces: Ext-Act = 1.055   Act-Int = -0.429
+   N(occ)=  1.99746 1.25606 0.28312 0.27948 0.18388
+   ||g|| =     3.355948e-04 Max(G)=   -6.341190e-05 Rot=121,23
+                     ---- THE CAS-SCF ENERGY   HAS CONVERGED ----
+                            --- FINALIZING ORBITALS ---
+                    ---- DOING ONE FINAL ITERATION FOR PRINTING ----
+   --- Canonicalize Internal Space
+   --- Canonicalize External Space
+
+MACRO-ITERATION  40: 
+   --- Inactive Energy E0 = -8580.82067413 Eh
+   --- All densities will be recomputed
+CI-ITERATION   0: 
+ -8585.126337120   0.000000000005 (    0.00)
+ -8585.126312076   0.000000000008
+ -8585.103309701   0.000000000010
+ -8585.070193309   0.000000000007
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+CI-ITERATION   0: 
+ -8585.140019491   0.000000000015 (    0.00)
+   CI-PROBLEM SOLVED
+   DENSITIES MADE
+   E(CAS)= -8585.123278771 Eh DE=   -3.929017e-10
+   --- Energy gap subspaces: Ext-Act = -0.026   Act-Int = -0.443
+   N(occ)=  1.99746 1.25612 0.28306 0.27948 0.18388
+   ||g|| =     3.355936e-04 Max(G)=    6.341586e-05 Rot=121,23
+   --- Storing electron density for each root 
+   --- Checking final active space composition 
+   --- Failed to constrain active orbitals due to rotations:
+       Rot( 31, 26) with OVL=0.996740
+   --- SFit: squared overlap of the active orbitals QMAT=C*CT
+                  0          1          2          3          4    
+      0       0.006483  -0.000000   0.000000   0.000000   0.000001
+      1      -0.000000   0.999867  -0.000343   0.000000   0.000000
+      2       0.000000  -0.000343   0.991774   0.000010  -0.000000
+      3       0.000000   0.000000   0.000010   0.999238   0.000000
+      4       0.000001   0.000000  -0.000000   0.000000   0.998990
+
+   --- Warning: Active space composition changed by more than 50% compared to guess. 
+                This might have occured for a number of reasons e.g 
+                   * NR/AugHess found negative eigenvalues and left the local basin
+                   * active space includes barely correlated orbitals with occupations close to 0.0 or 2.0
+                   * active space misses important orbitals
+                   * invalid or linear dependent RI basis sets 
+
+                Check the final orbitals and restart after re-rotating the orbitals.
+                Alternatively, retry with modified convergence settings: 
+                   * Check the design of the calculation
+                   * Start with a better/different guess
+                   * SuperCI_PT (default): Use smaller MaxRot. Current value = 0.200 
+                                          (Levelshift/FreezeIE/FreezeAct/GradScaling do not apply to SuperCI_PT!)
+
+                   * Try a different orbstep/switchstep. 
+
+                   * NR/SOSCF: Delay switchstep with a smaller value of switchconv. Current value= 0.030 
+                   * SuperCI/DIIS/NR: Use larger levelshifts (e.g. 2). Default = a minimum of 0.600
+                   * SuperCI/DIIS/NR: Tighten freezeIE. Default = 0.950
+                   * SuperCI/DIIS/NR: Reduce the stepsize with gradscaling. Default= 1.0 (no scaling)
+
+
+
+--------------
+CASSCF RESULTS
+--------------
+
+Final CASSCF energy       : -8585.123278771 Eh -233613.0811 eV
+
+----------------
+ORBITAL ENERGIES
+----------------
+
+  NO   OCC          E(Eh)            E(eV) 
+   0   2.0000   -1436.196010    -39080.8803 
+   1   2.0000    -232.713130     -6332.4462 
+   2   2.0000    -208.639425     -5677.3674 
+   3   2.0000    -208.639393     -5677.3665 
+   4   2.0000    -208.639330     -5677.3648 
+   5   2.0000     -51.494782     -1401.2443 
+   6   2.0000     -43.579274     -1185.8523 
+   7   2.0000     -43.579105     -1185.8477 
+   8   2.0000     -43.578309     -1185.8261 
+   9   2.0000     -32.083001      -873.0228 
+  10   2.0000     -32.082985      -873.0224 
+  11   2.0000     -32.082162      -873.0000 
+  12   2.0000     -32.081935      -872.9938 
+  13   2.0000     -32.081852      -872.9916 
+  14   2.0000     -26.260176      -714.5757 
+  15   2.0000     -11.118637      -302.5535 
+  16   2.0000      -8.425848      -229.2790 
+  17   2.0000      -8.425832      -229.2785 
+  18   2.0000      -8.425295      -229.2639 
+  19   2.0000      -4.384656      -119.3126 
+  20   2.0000      -4.383895      -119.2919 
+  21   2.0000      -4.383835      -119.2902 
+  22   2.0000      -4.383387      -119.2780 
+  23   2.0000      -4.382969      -119.2667 
+  24   2.0000      -1.814808       -49.3834 
+  25   2.0000      -1.531175       -41.6654 
+  26   2.0000      -1.039679       -28.2911 
+  27   2.0000      -1.037722       -28.2379 
+  28   2.0000      -0.612991       -16.6803 
+  29   2.0000      -0.605445       -16.4750 
+  30   2.0000      -0.592667       -16.1273 
+  31   1.9975      -1.035502       -28.1774 
+  32   1.2561      -0.109667        -2.9842 
+  33   0.2831       0.027146         0.7387 
+  34   0.2795       0.029419         0.8005 
+  35   0.1839       0.039978         1.0878 
+  36   0.0000       0.014364         0.3909 
+  37   0.0000       0.020837         0.5670 
+  38   0.0000       0.036594         0.9958 
+  39   0.0000       0.037322         1.0156 
+  40   0.0000       0.038624         1.0510 
+  41   0.0000       0.038818         1.0563 
+  42   0.0000       0.040502         1.1021 
+  43   0.0000       0.040672         1.1067 
+  44   0.0000       0.047527         1.2933 
+  45   0.0000       0.063344         1.7237 
+  46   0.0000       0.069988         1.9045 
+  47   0.0000       0.093101         2.5334 
+  48   0.0000       0.096483         2.6254 
+  49   0.0000       0.130102         3.5403 
+  50   0.0000       0.149063         4.0562 
+  51   0.0000       0.149335         4.0636 
+  52   0.0000       0.158817         4.3216 
+  53   0.0000       0.159002         4.3267 
+  54   0.0000       0.161060         4.3827 
+  55   0.0000       0.161361         4.3909 
+  56   0.0000       0.161760         4.4017 
+  57   0.0000       0.161776         4.4021 
+  58   0.0000       0.174416         4.7461 
+  59   0.0000       0.176610         4.8058 
+  60   0.0000       0.182273         4.9599 
+  61   0.0000       0.190038         5.1712 
+  62   0.0000       0.262090         7.1318 
+  63   0.0000       0.275943         7.5088 
+  64   0.0000       0.280854         7.6424 
+  65   0.0000       0.326667         8.8891 
+  66   0.0000       0.397821        10.8253 
+  67   0.0000       0.397929        10.8282 
+  68   0.0000       0.399530        10.8718 
+  69   0.0000       0.399565        10.8727 
+  70   0.0000       0.431615        11.7448 
+  71   0.0000       0.435240        11.8435 
+  72   0.0000       0.488089        13.2816 
+  73   0.0000       0.490879        13.3575 
+  74   0.0000       0.492133        13.3916 
+  75   0.0000       0.494043        13.4436 
+  76   0.0000       0.499114        13.5816 
+  77   0.0000       0.525554        14.3011 
+  78   0.0000       0.600463        16.3394 
+  79   0.0000       0.601259        16.3611 
+  80   0.0000       0.601287        16.3619 
+  81   0.0000       0.601359        16.3638 
+  82   0.0000       0.609914        16.5966 
+  83   0.0000       0.610200        16.6044 
+  84   0.0000       0.614666        16.7259 
+  85   0.0000       0.901122        24.5208 
+  86   0.0000       0.947884        25.7932 
+  87   0.0000       0.952586        25.9212 
+  88   0.0000       0.954567        25.9751 
+  89   0.0000       1.044801        28.4305 
+  90   0.0000       1.051273        28.6066 
+  91   0.0000       1.131414        30.7873 
+  92   0.0000       1.399898        38.0932 
+  93   0.0000       1.768082        48.1120 
+  94   0.0000       1.772170        48.2232 
+  95   0.0000       1.783311        48.5264 
+  96   0.0000       1.783322        48.5267 
+  97   0.0000       1.906801        51.8867 
+  98   0.0000       2.310934        62.8837 
+  99   0.0000       2.310935        62.8838 
+ 100   0.0000       2.447424        66.5978 
+ 101   0.0000       2.448654        66.6313 
+ 102   0.0000       2.716196        73.9114 
+ 103   0.0000       3.405295        92.6628 
+ 104   0.0000       3.806148       103.5705 
+ 105   0.0000       3.806748       103.5869 
+ 106   0.0000       3.835513       104.3696 
+ 107   0.0000       4.509074       122.6981 
+ 108   0.0000       4.511089       122.7530 
+ 109   0.0000       4.512984       122.8046 
+ 110   0.0000       4.647341       126.4606 
+ 111   0.0000       7.405118       201.5035 
+ 112   0.0000       7.410697       201.6553 
+ 113   0.0000       7.410708       201.6556 
+ 114   0.0000       7.420356       201.9182 
+ 115   0.0000       7.420774       201.9295 
+ 116   0.0000       7.423645       202.0076 
+ 117   0.0000       7.423645       202.0077 
+ 118   0.0000       8.073917       219.7025 
+ 119   0.0000       8.073919       219.7025 
+ 120   0.0000       8.082361       219.9322 
+ 121   0.0000       8.083793       219.9712 
+ 122   0.0000       8.180806       222.6111 
+ 123   0.0000       8.912872       242.5316 
+ 124   0.0000       8.912873       242.5316 
+ 125   0.0000       8.997358       244.8306 
+ 126   0.0000       8.997719       244.8404 
+ 127   0.0000       9.269165       252.2268 
+ 128   0.0000      13.626721       370.8019 
+ 129   0.0000      23.630555       643.0201 
+ 130   0.0000      23.631542       643.0469 
+ 131   0.0000      23.694175       644.7513 
+ 132   0.0000      42.988406      1169.7740 
+ 133   0.0000      42.988415      1169.7742 
+ 134   0.0000      42.995423      1169.9649 
+ 135   0.0000      42.995723      1169.9731 
+ 136   0.0000      43.036228      1171.0753 
+ 137   0.0000      57.917580      1576.0175 
+ 138   0.0000      58.855705      1601.5452 
+ 139   0.0000     123.605714      3363.4825 
+ 140   0.0000     123.605969      3363.4894 
+ 141   0.0000     123.647403      3364.6169 
+ 142   0.0000     235.279223      6402.2731 
+ 143   0.0000     576.933768     15699.1660 
+ 144   0.0000     576.933897     15699.1695 
+ 145   0.0000     576.962916     15699.9591 
+ 146   0.0000     796.748359     21680.6251 
+ 147   0.0000    2278.475482     62000.4699 
+ 148   0.0000    5642.745722    153546.9173 
+ 149   0.0000   12355.254638    336203.5710 
+ 150   0.0000   30445.486071    828463.7943 
+
+
+---------------------------------------------
+CAS-SCF STATES FOR BLOCK  0 MULT= 3 NROOTS= 4
+---------------------------------------------
+
+ROOT   0:  E=   -8585.1263371203 Eh
+      0.98750 [     1]: 21010
+      0.01111 [     3]: 20110
+ROOT   1:  E=   -8585.1263120761 Eh  0.001 eV      5.5 cm**-1
+      0.99832 [     0]: 21100
+ROOT   2:  E=   -8585.1033097015 Eh  0.627 eV   5053.9 cm**-1
+      0.98574 [     2]: 21001
+      0.01278 [     4]: 20101
+ROOT   3:  E=   -8585.0701933092 Eh  1.528 eV  12322.1 cm**-1
+      0.98863 [     3]: 20110
+      0.01102 [     1]: 21010
+
+----------------------------------------
+  Spin-Determinant CI Printing   
+----------------------------------------  
+ROOT   0:  E=   -8585.1263371203 Eh
+
+   [2u0u0]      0.993731533
+   [20uu0]      0.105380431
+
+ROOT   1:  E=   -8585.1263120761 Eh  0.001 eV      5.5 cm**-1
+
+   [2uu00]     -0.999159579
+
+ROOT   2:  E=   -8585.1033097015 Eh  0.627 eV   5053.9 cm**-1
+
+   [2u00u]     -0.992843971
+   [20u0u]      0.113034465
+
+ROOT   3:  E=   -8585.0701933092 Eh  1.528 eV  12322.1 cm**-1
+
+   [2u0u0]     -0.104993166
+   [20uu0]      0.994301058
+
+
+
+---------------------------------------------
+CAS-SCF STATES FOR BLOCK  1 MULT= 1 NROOTS= 1
+---------------------------------------------
+
+ROOT   0:  E=   -8585.1400194912 Eh
+      0.88114 [     0]: 22000
+      0.05799 [     9]: 20002
+      0.03016 [     4]: 20200
+      0.02785 [     7]: 20020
+
+----------------------------------------
+  Spin-Determinant CI Printing   
+----------------------------------------  
+ROOT   0:  E=   -8585.1400194912 Eh
+
+   [22000]      0.938691556 
+   [20200]     -0.173659809 
+   [20020]     -0.166886804 
+   [20002]     -0.240815531 
+
+
+
+-----------------------------
+SA-CASSCF TRANSITION ENERGIES
+------------------------------
+
+LOWEST ROOT (ROOT 0 ,MULT 1) =  -8585.140019491 Eh -233613.537 eV
+
+STATE   ROOT MULT  DE/a.u.    DE/eV    DE/cm**-1
+   1:    0    3   0.013682     0.372   3002.9
+   2:    1    3   0.013707     0.373   3008.4
+   3:    2    3   0.036710     0.999   8056.9
+   4:    3    3   0.069826     1.900  15325.1
+
+
+--------------
+DENSITY MATRIX
+--------------
+
+                  0          1          2          3          4    
+      0       1.997465   0.000000  -0.000000  -0.000000   0.000000
+      1       0.000000   1.256118  -0.000000   0.000000   0.000000
+      2      -0.000000  -0.000000   0.283060  -0.000000  -0.000000
+      3      -0.000000   0.000000  -0.000000   0.279480   0.000000
+      4       0.000000   0.000000  -0.000000   0.000000   0.183877
+Trace of the electron density:  4.000000
+Extracting Spin-Density from 2-RDM (MULT=3) ... done
+Extracting Spin-Density from 2-RDM (MULT=1) ... done
+
+-------------------
+SPIN-DENSITY MATRIX
+-------------------
+
+                  0          1          2          3          4    
+      0       0.000129  -0.000000  -0.000000   0.000000  -0.000004
+      1      -0.000000   0.373172  -0.014011  -0.000005  -0.000000
+      2      -0.000000  -0.014011   0.251586   0.000001   0.000001
+      3       0.000000  -0.000005   0.000001   0.249889   0.000000
+      4      -0.000004  -0.000000   0.000001   0.000000   0.125224
+Trace of the spin density:  1.000000
+
+-----------------
+ENERGY COMPONENTS
+-----------------
+
+One electron energy          : -11977.992529983 Eh     -325937.7471 eV
+Two electron energy          :   3258.479197816 Eh       88667.7268 eV
+Nuclear repulsion energy     :    134.390053395 Eh        3656.9393 eV
+                               ----------------
+                                -8585.123278771
+
+Kinetic energy               :  10283.803085087 Eh      279836.5086 eV
+Potential energy             : -18868.926363859 Eh     -513449.5896 eV
+Virial ratio                 :     -1.834819882 
+                               ----------------
+                                -8585.123278771
+
+Core energy                  :  -8580.820674126 Eh  -233496.0013 eV
+
+
+----------------------------
+LOEWDIN ORBITAL-COMPOSITIONS
+----------------------------
+
+                      0         1         2         3         4         5   
+                 -1436.19601 -232.71313 -208.63942 -208.63939 -208.63933 -51.49478
+                   2.00000   2.00000   2.00000   2.00000   2.00000   2.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s             100.0     100.0       0.0       0.0       0.0     100.0
+ 0 La pz              0.0       0.0       0.0       0.0     100.0       0.0
+ 0 La px              0.0       0.0       0.0     100.0       0.0       0.0
+ 0 La py              0.0       0.0     100.0       0.0       0.0       0.0
+
+                      6         7         8         9        10        11   
+                 -43.57927 -43.57911 -43.57831 -32.08300 -32.08299 -32.08216
+                   2.00000   2.00000   2.00000   2.00000   2.00000   2.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La pz              0.0       0.0     100.0       0.0       0.0       0.0
+ 0 La px            100.0       0.0       0.0       0.0       0.0       0.0
+ 0 La py              0.0     100.0       0.0       0.0       0.0       0.0
+ 0 La dz2             0.0       0.0       0.0       0.2       0.0      99.8
+ 0 La dx2y2           0.0       0.0       0.0      99.8       0.0       0.2
+ 0 La dxy             0.0       0.0       0.0       0.0     100.0       0.0
+
+                     12        13        14        15        16        17   
+                 -32.08194 -32.08185 -26.26018 -11.11864  -8.42585  -8.42583
+                   2.00000   2.00000   2.00000   2.00000   2.00000   2.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               0.0       0.0       0.0     100.0       0.0       0.0
+ 0 La pz              0.0       0.0       0.0       0.0       0.0     100.0
+ 0 La px              0.0       0.0       0.0       0.0     100.0       0.0
+ 0 La dxz           100.0       0.0       0.0       0.0       0.0       0.0
+ 0 La dyz             0.0     100.0       0.0       0.0       0.0       0.0
+ 1 F  s               0.0       0.0     100.0       0.0       0.0       0.0
+
+                     18        19        20        21        22        23   
+                  -8.42529  -4.38466  -4.38390  -4.38384  -4.38339  -4.38297
+                   2.00000   2.00000   2.00000   2.00000   2.00000   2.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La py            100.0       0.0       0.0       0.0       0.0       0.0
+ 0 La dz2             0.0      88.8       0.0      11.2       0.0       0.0
+ 0 La dxz             0.0       0.0       0.0       0.0     100.0       0.0
+ 0 La dyz             0.0       0.0       0.0       0.0       0.0     100.0
+ 0 La dx2y2           0.0      11.2       0.0      88.8       0.0       0.0
+ 0 La dxy             0.0       0.0     100.0       0.0       0.0       0.0
+
+                     24        25        26        27        28        29   
+                  -1.81481  -1.53117  -1.03968  -1.03772  -0.61299  -0.60544
+                   2.00000   2.00000   2.00000   2.00000   2.00000   2.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s              95.3       3.8       0.0       0.3       0.0       0.0
+ 0 La pz              0.1       8.5       0.0      82.0       0.0       0.0
+ 0 La px              0.0       0.0       0.0       0.0       0.9       0.0
+ 0 La py              0.0       0.0      99.1       0.0       0.0       1.3
+ 0 La dz2             0.1       4.5       0.0       0.7       0.0       0.0
+ 0 La dxz             0.0       0.0       0.0       0.0       4.7       0.0
+ 0 La dyz             0.0       0.0       0.0       0.0       0.0       4.7
+ 0 La f0              0.1       3.3       0.0       0.3       0.0       0.0
+ 0 La f+1             0.0       0.0       0.0       0.0       3.3       0.0
+ 0 La f-1             0.0       0.0       0.0       0.0       0.0       3.3
+ 1 F  s               2.3      79.4       0.0       5.4       0.0       0.0
+ 1 F  pz              2.0       0.4       0.0      10.8       0.0       0.0
+ 1 F  px              0.0       0.0       0.0       0.0      91.1       0.0
+ 1 F  py              0.0       0.0       0.8       0.0       0.0      90.7
+ 1 F  dz2             0.1       0.0       0.0       0.4       0.0       0.0
+
+                     30        31        32        33        34        35   
+                  -0.59267  -1.03550  -0.10967   0.02715   0.02942   0.03998
+                   2.00000   1.99746   1.25612   0.28306   0.27948   0.18388
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               1.1       0.0      83.5       1.2       0.0       0.0
+ 0 La pz              8.9       0.0       5.5       0.3       0.0       0.0
+ 0 La px              0.0      99.5       0.0       0.0       0.0       0.0
+ 0 La py              0.0       0.0       0.0       0.0       0.0      71.6
+ 0 La dz2             8.3       0.0       9.3       0.0       0.0       0.0
+ 0 La dxz             0.0       0.1       0.0       0.0       0.0       0.0
+ 0 La dyz             0.0       0.0       0.0       0.0       0.0      28.0
+ 0 La dx2y2           0.0       0.0       1.3      98.0       0.0       0.0
+ 0 La dxy             0.0       0.0       0.0       0.0      99.5       0.0
+ 0 La f0              2.0       0.0       0.0       0.0       0.0       0.0
+ 0 La f+2             0.0       0.0       0.0       0.4       0.0       0.0
+ 0 La f-2             0.0       0.0       0.0       0.0       0.4       0.0
+ 1 F  s               0.4       0.0       0.2       0.0       0.0       0.0
+ 1 F  pz             79.3       0.0       0.1       0.0       0.0       0.0
+ 1 F  px              0.0       0.3       0.0       0.0       0.0       0.0
+ 1 F  py              0.0       0.0       0.0       0.0       0.0       0.3
+
+                     36        37        38        39        40        41   
+                   0.01436   0.02084   0.03659   0.03732   0.03862   0.03882
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               0.0       1.4       0.0       0.0       1.2       0.0
+ 0 La pz              0.0      74.8       0.0       0.0       2.0       0.0
+ 0 La px             92.5       0.0       5.6       0.0       0.0       0.0
+ 0 La py              0.0       0.0       0.0      28.1       0.0       0.0
+ 0 La dz2             0.0      23.4       0.0       0.0       7.3       0.0
+ 0 La dxz             7.4       0.0      93.9       0.0       0.0       0.0
+ 0 La dyz             0.0       0.0       0.0      71.2       0.0       0.0
+ 0 La dx2y2           0.0       0.1       0.0       0.0      89.4       0.0
+ 0 La dxy             0.0       0.0       0.0       0.0       0.0     100.0
+ 0 La f+1             0.0       0.0       0.4       0.0       0.0       0.0
+ 0 La f-1             0.0       0.0       0.0       0.4       0.0       0.0
+ 1 F  pz              0.0       0.2       0.0       0.0       0.0       0.0
+ 1 F  px              0.0       0.0       0.2       0.0       0.0       0.0
+ 1 F  py              0.0       0.0       0.0       0.2       0.0       0.0
+
+                     42        43        44        45        46        47   
+                   0.04050   0.04067   0.04753   0.06334   0.06999   0.09310
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               0.5       0.0      93.2       0.0       1.4       0.0
+ 0 La pz             17.0       0.0       2.4       0.0      59.1       0.0
+ 0 La px              0.0       0.0       0.0      66.9       0.0      32.8
+ 0 La py              0.0      65.4       0.0       0.0       0.0       0.0
+ 0 La dz2            72.6       0.0       2.9       0.0      38.2       0.0
+ 0 La dxz             0.0       0.0       0.0      32.2       0.0      54.5
+ 0 La dyz             0.0      34.5       0.0       0.0       0.0       0.0
+ 0 La dx2y2           9.5       0.0       1.0       0.0       0.1       0.0
+ 0 La f0              0.3       0.0       0.2       0.0       0.3       0.0
+ 0 La f+1             0.0       0.0       0.0       0.5       0.0       9.8
+ 1 F  s               0.1       0.0       0.3       0.0       0.0       0.0
+ 1 F  pz              0.0       0.0       0.0       0.0       0.7       0.0
+ 1 F  px              0.0       0.0       0.0       0.4       0.0       2.8
+ 1 F  dz2             0.0       0.0       0.0       0.0       0.1       0.0
+
+                     48        49        50        51        52        53   
+                   0.09648   0.13010   0.14906   0.14934   0.15882   0.15900
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               0.0       6.4       0.0       0.2       0.0       0.0
+ 0 La pz              0.0      26.9       0.0       0.0       0.0       0.0
+ 0 La py             32.2       0.0       0.0       0.0       0.3       0.0
+ 0 La dz2             0.0      31.5       0.0       0.1       0.0       0.0
+ 0 La dxz             0.0       0.0       0.0       0.0       0.0       2.3
+ 0 La dyz            55.3       0.0       0.0       0.0       7.4       0.0
+ 0 La dx2y2           0.0       0.1       0.0      96.0       0.0       0.0
+ 0 La dxy             0.0       0.0      96.2       0.0       0.0       0.0
+ 0 La f0              0.0      33.3       0.0       0.1       0.0       0.0
+ 0 La f+1             0.0       0.0       0.0       0.0       0.0       0.2
+ 0 La f-1             9.6       0.0       0.0       0.0       0.1       0.0
+ 0 La f+2             0.0       0.4       0.0       3.6       0.0       0.0
+ 0 La f-2             0.0       0.0       3.7       0.0       0.0       0.0
+ 0 La f+3             0.0       0.0       0.0       0.0       0.0      97.4
+ 0 La f-3             0.0       0.0       0.0       0.0      92.2       0.0
+ 1 F  s               0.0       0.9       0.0       0.0       0.0       0.0
+ 1 F  pz              0.0       0.4       0.0       0.0       0.0       0.0
+ 1 F  py              2.8       0.0       0.0       0.0       0.0       0.0
+
+                     54        55        56        57        58        59   
+                   0.16106   0.16136   0.16176   0.16178   0.17442   0.17661
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La pz              0.0       0.0       0.0       0.2       0.0       0.0
+ 0 La px              0.5       0.0       0.0       0.0       1.9       0.0
+ 0 La py              0.0       3.4       0.0       0.0       0.0       3.3
+ 0 La dz2             0.0       0.0       0.0       0.3       0.0       0.0
+ 0 La dxz            95.5       0.0       0.0       0.0       5.5       0.0
+ 0 La dyz             0.0      87.7       0.0       0.0       0.0       4.0
+ 0 La dx2y2           0.0       0.0       0.0       3.9       0.0       0.0
+ 0 La dxy             0.0       0.0       3.9       0.0       0.0       0.0
+ 0 La f+1             0.9       0.0       0.0       0.0      90.4       0.0
+ 0 La f-1             0.0       0.6       0.0       0.0       0.0      90.8
+ 0 La f+2             0.0       0.0       0.0      95.5       0.0       0.0
+ 0 La f-2             0.0       0.0      96.0       0.0       0.0       0.0
+ 0 La f+3             2.3       0.0       0.0       0.0       0.2       0.0
+ 0 La f-3             0.0       7.6       0.0       0.0       0.0       0.1
+ 1 F  px              0.5       0.0       0.0       0.0       2.0       0.0
+ 1 F  py              0.0       0.4       0.0       0.0       0.0       1.8
+ 1 F  dxz             0.3       0.0       0.0       0.0       0.0       0.0
+ 1 F  dyz             0.0       0.2       0.0       0.0       0.0       0.0
+
+                     60        61        62        63        64        65   
+                   0.18227   0.19004   0.26209   0.27594   0.28085   0.32667
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               1.0      11.3      68.9       0.0       0.0      11.1
+ 0 La pz             11.9      11.0      26.9       0.0       0.0      40.1
+ 0 La px              0.0       0.0       0.0       0.0      96.3       0.0
+ 0 La py              0.0       0.0       0.0      91.9       0.0       0.0
+ 0 La dz2            18.8      68.8       1.7       0.0       0.0       2.8
+ 0 La dxz             0.0       0.0       0.0       0.0       0.7       0.0
+ 0 La dyz             0.0       0.0       0.0       4.3       0.0       0.0
+ 0 La dx2y2           0.0       0.2       0.0       0.0       0.0       0.0
+ 0 La f0             65.8       5.6       0.4       0.0       0.0      38.4
+ 0 La f+1             0.0       0.0       0.0       0.0       2.1       0.0
+ 0 La f-1             0.0       0.0       0.0       2.7       0.0       0.0
+ 0 La f+2             0.3       0.0       0.0       0.0       0.0       0.1
+ 1 F  s               1.2       0.7       0.3       0.0       0.0       3.4
+ 1 F  pz              1.1       2.1       1.5       0.0       0.0       3.5
+ 1 F  px              0.0       0.0       0.0       0.0       0.7       0.0
+ 1 F  py              0.0       0.0       0.0       1.0       0.0       0.0
+ 1 F  dz2             0.0       0.2       0.1       0.0       0.0       0.5
+
+                     66        67        68        69        70        71   
+                   0.39782   0.39793   0.39953   0.39956   0.43161   0.43524
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La px              0.0       0.0       0.0       0.0       1.1       0.0
+ 0 La py              0.0       0.0       0.0       0.0       0.0       1.4
+ 0 La dxz             0.0       0.0       0.0       0.0       5.5       0.0
+ 0 La dyz             0.0       0.0       0.0       0.0       0.0       5.5
+ 0 La dx2y2           0.0       0.0       0.2       0.0       0.0       0.0
+ 0 La dxy             0.0       0.0       0.0       0.2       0.0       0.0
+ 0 La f+1             0.0       0.1       0.0       0.0      88.4       0.0
+ 0 La f-1             0.0       0.0       0.0       0.0       0.0      88.4
+ 0 La f+2             0.0       0.0      99.3       0.0       0.0       0.0
+ 0 La f-2             0.0       0.0       0.0      99.4       0.0       0.0
+ 0 La f+3             0.0      99.9       0.0       0.0       0.1       0.0
+ 0 La f-3            99.9       0.0       0.0       0.0       0.0       0.1
+ 1 F  px              0.0       0.0       0.0       0.0       3.4       0.0
+ 1 F  py              0.0       0.0       0.0       0.0       0.0       3.3
+ 1 F  dxz             0.0       0.0       0.0       0.0       1.3       0.0
+ 1 F  dyz             0.0       0.0       0.0       0.0       0.0       1.3
+ 1 F  dx2y2           0.0       0.0       0.3       0.0       0.0       0.0
+ 1 F  dxy             0.0       0.0       0.0       0.3       0.0       0.0
+
+                     72        73        74        75        76        77   
+                   0.48809   0.49088   0.49213   0.49404   0.49911   0.52555
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               2.2       0.0       1.5       0.0       0.0       6.3
+ 0 La pz              6.1       0.0       3.6       0.0       0.0       9.0
+ 0 La px              0.0       0.0       0.0       0.4       0.0       0.0
+ 0 La py              0.0       0.0       0.0       0.0       0.4       0.0
+ 0 La dz2            37.8       0.0      15.0       0.0       0.0      49.5
+ 0 La dxz             0.0       0.0       0.0      93.1       0.0       0.0
+ 0 La dyz             0.0       0.0       0.0       0.0      93.0       0.0
+ 0 La dx2y2          32.5       0.0      66.9       0.0       0.0       0.4
+ 0 La dxy             0.0      99.8       0.0       0.0       0.0       0.0
+ 0 La f0             17.4       0.0      10.6       0.0       0.0      25.5
+ 0 La f+1             0.0       0.0       0.0       5.6       0.0       0.0
+ 0 La f-1             0.0       0.0       0.0       0.0       5.7       0.0
+ 0 La f+2             0.1       0.0       0.1       0.0       0.0       0.0
+ 0 La f-2             0.0       0.2       0.0       0.0       0.0       0.0
+ 1 F  s               3.3       0.0       1.9       0.0       0.0       3.6
+ 1 F  pz              0.4       0.0       0.2       0.0       0.0       4.4
+ 1 F  px              0.0       0.0       0.0       0.9       0.0       0.0
+ 1 F  py              0.0       0.0       0.0       0.0       0.9       0.0
+ 1 F  dz2             0.3       0.0       0.1       0.0       0.0       1.4
+
+                     78        79        80        81        82        83   
+                   0.60046   0.60126   0.60129   0.60136   0.60991   0.61020
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               0.0       0.0       0.0       0.0       0.0       0.4
+ 0 La pz              0.1       0.0       0.0       0.0       0.0       0.9
+ 0 La px              0.0       0.0       0.0       0.0       0.2       0.0
+ 0 La dz2             0.3       0.0       0.0       0.0       0.0       2.7
+ 0 La dxz             0.0       0.0       0.0       0.0       1.9       0.0
+ 0 La dx2y2           0.2       0.0       0.0       0.0       0.0       0.0
+ 0 La dxy             0.0       0.2       0.0       0.0       0.0       0.0
+ 0 La f0              7.9       0.0       0.0       0.0       0.0      83.8
+ 0 La f+1             0.0       0.0       2.5       0.0      94.4       0.0
+ 0 La f-1             0.0       0.0       0.0       1.1       0.0       0.0
+ 0 La f+2            91.0       0.0       0.0       0.0       0.0       8.7
+ 0 La f-2             0.0      99.6       0.0       0.0       0.0       0.0
+ 0 La f+3             0.0       0.0      97.4       0.0       2.6       0.0
+ 0 La f-3             0.0       0.0       0.0      98.9       0.0       0.0
+ 1 F  s               0.2       0.0       0.0       0.0       0.0       1.8
+ 1 F  pz              0.1       0.0       0.0       0.0       0.0       0.9
+ 1 F  px              0.0       0.0       0.0       0.0       0.9       0.0
+ 1 F  dz2             0.1       0.0       0.0       0.0       0.0       0.8
+ 1 F  dx2y2           0.2       0.0       0.0       0.0       0.0       0.0
+ 1 F  dxy             0.0       0.2       0.0       0.0       0.0       0.0
+
+                     84        85        86        87        88        89   
+                   0.61467   0.90112   0.94788   0.95259   0.95457   1.04480
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               0.0      19.4      75.2       0.0       0.0       0.0
+ 0 La pz              0.0       2.2       8.9       0.0       0.0       0.0
+ 0 La px              0.0       0.0       0.0       1.5       0.0      98.8
+ 0 La py              0.3       0.0       0.0       0.0       1.5       0.0
+ 0 La dz2             0.0       0.3       0.2       0.0       0.0       0.0
+ 0 La dxz             0.0       0.0       0.0       1.7       0.0       0.0
+ 0 La dyz             1.8       0.0       0.0       0.0       1.7       0.0
+ 0 La f0              0.0       1.4       0.3       0.0       0.0       0.0
+ 0 La f+1             0.0       0.0       0.0       0.2       0.0       0.0
+ 0 La f-1            95.8       0.0       0.0       0.0       0.2       0.0
+ 0 La f-3             1.1       0.0       0.0       0.0       0.0       0.0
+ 1 F  s               0.0       6.9       2.2       0.0       0.0       0.0
+ 1 F  pz              0.0      65.1      12.9       0.0       0.0       0.0
+ 1 F  px              0.0       0.0       0.0      94.9       0.0       0.7
+ 1 F  py              0.9       0.0       0.0       0.0      94.8       0.0
+ 1 F  dz2             0.0       4.7       0.2       0.0       0.0       0.0
+ 1 F  dxz             0.0       0.0       0.0       1.7       0.0       0.5
+ 1 F  dyz             0.0       0.0       0.0       0.0       1.7       0.0
+
+                     90        91        92        93        94        95   
+                   1.05127   1.13141   1.39990   1.76808   1.77217   1.78331
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               0.0       3.8       3.6       0.0       0.0       0.0
+ 0 La pz              0.0      78.5       4.4       0.0       0.0       0.0
+ 0 La py             98.8       0.0       0.0       0.0       0.0       0.0
+ 0 La dz2             0.0       3.3       2.9       0.0       0.0       0.0
+ 0 La dxz             0.0       0.0       0.0      94.0       0.0       0.0
+ 0 La dyz             0.0       0.0       0.0       0.0      93.9       0.0
+ 0 La dxy             0.0       0.0       0.0       0.0       0.0      99.8
+ 0 La f0              0.0       1.1       0.9       0.0       0.0       0.0
+ 1 F  s               0.0       3.6      75.8       0.0       0.0       0.0
+ 1 F  pz              0.0       8.0       2.7       0.0       0.0       0.0
+ 1 F  px              0.0       0.0       0.0       0.5       0.0       0.0
+ 1 F  py              0.6       0.0       0.0       0.0       0.6       0.0
+ 1 F  dz2             0.0       1.7       9.6       0.0       0.0       0.0
+ 1 F  dxz             0.0       0.0       0.0       5.4       0.0       0.0
+ 1 F  dyz             0.5       0.0       0.0       0.0       5.4       0.0
+ 1 F  dxy             0.0       0.0       0.0       0.0       0.0       0.2
+
+                     96        97        98        99       100       101   
+                   1.78332   1.90680   2.31093   2.31094   2.44742   2.44865
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               0.0       0.9       0.0       0.0       0.0       0.0
+ 0 La pz              0.0       2.5       0.0       0.0       0.0       0.0
+ 0 La px              0.0       0.0       0.0       0.0       0.8       0.0
+ 0 La py              0.0       0.0       0.0       0.0       0.0       0.8
+ 0 La dz2             0.0      93.0       0.0       0.0       0.0       0.0
+ 0 La dxz             0.0       0.0       0.0       0.0       6.5       0.0
+ 0 La dyz             0.0       0.0       0.0       0.0       0.0       6.6
+ 0 La dx2y2          99.8       0.0       0.0       0.3       0.0       0.0
+ 0 La dxy             0.0       0.0       0.3       0.0       0.0       0.0
+ 0 La f0              0.0       0.1       0.0       0.0       0.0       0.0
+ 0 La f+1             0.0       0.0       0.0       0.0       1.0       0.0
+ 0 La f-1             0.0       0.0       0.0       0.0       0.0       1.0
+ 0 La f+2             0.0       0.0       0.0       0.5       0.0       0.0
+ 0 La f-2             0.0       0.0       0.5       0.0       0.0       0.0
+ 1 F  s               0.0       1.4       0.0       0.0       0.0       0.0
+ 1 F  pz              0.0       0.7       0.0       0.0       0.0       0.0
+ 1 F  px              0.0       0.0       0.0       0.0       1.3       0.0
+ 1 F  py              0.0       0.0       0.0       0.0       0.0       1.3
+ 1 F  dz2             0.0       1.2       0.0       0.0       0.0       0.0
+ 1 F  dxz             0.0       0.0       0.0       0.0      90.4       0.0
+ 1 F  dyz             0.0       0.0       0.0       0.0       0.0      90.3
+ 1 F  dx2y2           0.2       0.0       0.0      99.2       0.0       0.0
+ 1 F  dxy             0.0       0.0      99.2       0.0       0.0       0.0
+
+                    102       103       104       105       106       107   
+                   2.71620   3.40530   3.80615   3.80675   3.83551   4.50907
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               5.7      97.2       0.0       0.0       0.6       0.0
+ 0 La pz              5.5       0.2       0.0       0.0       2.8       0.0
+ 0 La px              0.0       0.0       0.2       0.0       0.0      99.9
+ 0 La py              0.0       0.0       0.0       0.2       0.0       0.0
+ 0 La dz2             2.8       0.1       0.0       0.0       0.4       0.0
+ 0 La dxz             0.0       0.0       0.2       0.0       0.0       0.0
+ 0 La dyz             0.0       0.0       0.0       0.2       0.0       0.0
+ 0 La f0              0.4       0.0       0.0       0.0       0.1       0.0
+ 1 F  s               5.2       0.3       0.0       0.0       0.7       0.0
+ 1 F  pz              3.1       0.5       0.0       0.0      95.4       0.0
+ 1 F  px              0.0       0.0      99.2       0.0       0.0       0.1
+ 1 F  py              0.0       0.0       0.0      99.2       0.0       0.0
+ 1 F  dz2            77.2       1.5       0.0       0.0       0.0       0.0
+ 1 F  dxz             0.0       0.0       0.4       0.0       0.0       0.0
+ 1 F  dyz             0.0       0.0       0.0       0.4       0.0       0.0
+ 1 F  f0              0.0       0.2       0.0       0.0       0.0       0.0
+
+                    108       109       110       111       112       113   
+                   4.51109   4.51298   4.64734   7.40512   7.41070   7.41071
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               0.1       0.0       0.3       0.2       0.0       0.0
+ 0 La pz             47.4       0.0      48.6       0.7       0.0       0.0
+ 0 La py              0.0      99.9       0.0       0.0       0.0       0.0
+ 0 La dz2             0.0       0.0       0.2       5.9       0.0       0.0
+ 0 La dx2y2           0.0       0.0       0.0       0.0       0.0       0.1
+ 0 La dxy             0.0       0.0       0.0       0.0       0.1       0.0
+ 1 F  s              49.8       0.0      47.9       0.1       0.0       0.0
+ 1 F  pz              0.3       0.0       2.6       0.0       0.0       0.0
+ 1 F  dz2             1.6       0.0       0.0       0.2       0.0       0.0
+ 1 F  f0              0.6       0.0       0.3      92.7       0.0       0.2
+ 1 F  f+2             0.0       0.0       0.0       0.2       0.0      99.7
+ 1 F  f-2             0.0       0.0       0.0       0.0      99.9       0.0
+
+                    114       115       116       117       118       119   
+                   7.42036   7.42077   7.42364   7.42365   8.07392   8.07392
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La dxz             0.1       0.0       0.0       0.0       0.0       0.0
+ 0 La dyz             0.0       0.1       0.0       0.0       0.0       0.0
+ 0 La dx2y2           0.0       0.0       0.0       0.0       0.0      99.9
+ 0 La dxy             0.0       0.0       0.0       0.0      99.9       0.0
+ 1 F  f+1            99.6       0.0       0.1       0.0       0.0       0.0
+ 1 F  f-1             0.0      99.6       0.0       0.2       0.0       0.0
+ 1 F  f+2             0.0       0.0       0.0       0.0       0.0       0.1
+ 1 F  f-2             0.0       0.0       0.0       0.0       0.1       0.0
+ 1 F  f+3             0.1       0.0      99.9       0.0       0.0       0.0
+ 1 F  f-3             0.0       0.2       0.0      99.8       0.0       0.0
+
+                    120       121       122       123       124       125   
+                   8.08236   8.08379   8.18081   8.91287   8.91287   8.99736
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               0.0       0.0       0.1       0.0       0.0       0.0
+ 0 La pz              0.0       0.0       0.2       0.0       0.0       0.0
+ 0 La dz2             0.0       0.0      91.6       0.0       0.0       0.0
+ 0 La dxz            99.7       0.0       0.0       0.0       0.0       0.4
+ 0 La dyz             0.0      99.7       0.0       0.0       0.0       0.0
+ 1 F  px              0.0       0.0       0.0       0.0       0.0       0.1
+ 1 F  dz2             0.0       0.0       2.7       0.0       0.0       0.0
+ 1 F  dxz             0.3       0.0       0.0       0.0       0.0      99.4
+ 1 F  dyz             0.0       0.3       0.0       0.0       0.0       0.0
+ 1 F  dx2y2           0.0       0.0       0.0       0.0     100.0       0.0
+ 1 F  dxy             0.0       0.0       0.0     100.0       0.0       0.0
+ 1 F  f0              0.0       0.0       5.2       0.0       0.0       0.0
+
+                    126       127       128       129       130       131   
+                   8.99772   9.26916  13.62672  23.63056  23.63154  23.69417
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               0.0       0.4      99.9       0.0       0.0       0.0
+ 0 La pz              0.0       0.6       0.0       0.0       0.0     100.0
+ 0 La px              0.0       0.0       0.0     100.0       0.0       0.0
+ 0 La py              0.0       0.0       0.0       0.0     100.0       0.0
+ 0 La dz2             0.0       2.5       0.0       0.0       0.0       0.0
+ 0 La dyz             0.4       0.0       0.0       0.0       0.0       0.0
+ 1 F  s               0.0       0.6       0.0       0.0       0.0       0.0
+ 1 F  pz              0.0       0.3       0.0       0.0       0.0       0.0
+ 1 F  py              0.1       0.0       0.0       0.0       0.0       0.0
+ 1 F  dz2             0.0      95.0       0.0       0.0       0.0       0.0
+ 1 F  dyz            99.4       0.0       0.0       0.0       0.0       0.0
+ 1 F  f0              0.0       0.5       0.0       0.0       0.0       0.0
+
+                    132       133       134       135       136       137   
+                  42.98841  42.98841  42.99542  42.99572  43.03623  57.91758
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La dz2             0.0       0.0       0.0       0.0     100.0       0.0
+ 0 La dxz             0.0       0.0     100.0       0.0       0.0       0.0
+ 0 La dyz             0.0       0.0       0.0     100.0       0.0       0.0
+ 0 La dx2y2         100.0       0.0       0.0       0.0       0.0       0.0
+ 0 La dxy             0.0     100.0       0.0       0.0       0.0       0.0
+ 1 F  s               0.0       0.0       0.0       0.0       0.0      99.9
+
+                    138       139       140       141       142       143   
+                  58.85571 123.60571 123.60597 123.64740 235.27922 576.93377
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s             100.0       0.0       0.0       0.0     100.0       0.0
+ 0 La pz              0.0       0.0       0.0     100.0       0.0       0.0
+ 0 La px              0.0     100.0       0.0       0.0       0.0     100.0
+ 0 La py              0.0       0.0     100.0       0.0       0.0       0.0
+
+                    144       145       146       147       148       149   
+                 576.93390 576.96292 796.74836 2278.47548 5642.74572 12355.25464
+                   0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               0.0       0.0     100.0     100.0     100.0     100.0
+ 0 La pz              0.0     100.0       0.0       0.0       0.0       0.0
+ 0 La py            100.0       0.0       0.0       0.0       0.0       0.0
+
+                    150   
+                 30445.48607
+                   0.00000
+                  --------
+ 0 La s             100.0
+
+----------------------------
+LOEWDIN REDUCED ACTIVE MOs  
+----------------------------
+
+                     30        31        32        33        34        35   
+                  -0.59267  -1.03550  -0.10967   0.02715   0.02942   0.03998
+                   2.00000   1.99746   1.25612   0.28306   0.27948   0.18388
+                  --------  --------  --------  --------  --------  --------
+ 0 La s               1.1       0.0      83.5       1.2       0.0       0.0
+ 0 La pz              8.9       0.0       5.5       0.3       0.0       0.0
+ 0 La px              0.0      99.5       0.0       0.0       0.0       0.0
+ 0 La py              0.0       0.0       0.0       0.0       0.0      71.6
+ 0 La dz2             8.3       0.0       9.3       0.0       0.0       0.0
+ 0 La dyz             0.0       0.0       0.0       0.0       0.0      28.0
+ 0 La dx2y2           0.0       0.0       1.3      98.0       0.0       0.0
+ 0 La dxy             0.0       0.0       0.0       0.0      99.5       0.0
+ 1 F  pz             79.3       0.0       0.1       0.0       0.0       0.0
+
+------------------------------------------------------------------------------
+                           ORCA POPULATION ANALYSIS
+------------------------------------------------------------------------------
+Input electron density              ... LaF_win_score_casscf.scfp
+Input spin density                  ... LaF_win_score_casscf.scfr
+BaseName (.gbw .S,...)              ... LaF_win_score_casscf
+
+                    ********************************
+                    * MULLIKEN POPULATION ANALYSIS *
+                    ********************************
+
+------------------------------------------
+MULLIKEN ATOMIC CHARGES AND SPIN DENSITIES
+------------------------------------------
+   0 La:    0.601855    0.999058
+   1 F :   -0.601855    0.000942
+Sum of atomic charges       :   -0.0000000
+Sum of atomic spin densities:    1.0000000
+
+---------------------------------------------------
+MULLIKEN REDUCED ORBITAL CHARGES AND SPIN DENSITIES
+---------------------------------------------------
+CHARGE
+  0 Las       :    11.077985  s :    11.077985
+      pz      :     8.063373  p :    24.203543
+      px      :     8.003135
+      py      :     8.137035
+      dz2     :     4.277368  d :    21.026645
+      dxz     :     4.063209
+      dyz     :     4.113604
+      dx2y2   :     4.294202
+      dxy     :     4.278261
+      f0      :     0.037707  f :     0.089972
+      f+1     :     0.025060
+      f-1     :     0.024240
+      f+2     :     0.001701
+      f-2     :     0.001185
+      f+3     :     0.000010
+      f-3     :     0.000069
+  1 F s       :     3.980011  s :     3.980011
+      pz      :     1.803381  p :     5.614421
+      px      :     1.904073
+      py      :     1.906967
+      dz2     :     0.003341  d :     0.007283
+      dxz     :     0.001945
+      dyz     :     0.001929
+      dx2y2   :     0.000035
+      dxy     :     0.000033
+      f0      :     0.000073  f :     0.000140
+      f+1     :     0.000032
+      f-1     :     0.000033
+      f+2     :     0.000001
+      f-2     :     0.000001
+      f+3     :     0.000000
+      f-3     :     0.000000
+
+SPIN
+  0 Las       :     0.316072  s :     0.316072
+      pz      :     0.019345  p :     0.108819
+      px      :     0.000129
+      py      :     0.089344
+      dz2     :     0.032632  d :     0.571783
+      dxz     :     0.000000
+      dyz     :     0.035545
+      dx2y2   :     0.254806
+      dxy     :     0.248800
+      f0      :     0.000039  f :     0.002384
+      f+1     :     0.000000
+      f-1     :    -0.000019
+      f+2     :     0.001265
+      f-2     :     0.001060
+      f+3     :     0.000000
+      f-3     :     0.000039
+  1 F s       :     0.000030  s :     0.000030
+      pz      :     0.000495  p :     0.000801
+      px      :     0.000000
+      py      :     0.000306
+      dz2     :     0.000041  d :     0.000108
+      dxz     :     0.000000
+      dyz     :     0.000007
+      dx2y2   :     0.000030
+      dxy     :     0.000030
+      f0      :     0.000001  f :     0.000003
+      f+1     :     0.000000
+      f-1     :     0.000000
+      f+2     :     0.000001
+      f-2     :     0.000001
+      f+3     :    -0.000000
+      f-3     :     0.000000
+
+
+                     *******************************
+                     * LOEWDIN POPULATION ANALYSIS *
+                     *******************************
+
+-----------------------------------------
+LOEWDIN ATOMIC CHARGES AND SPIN DENSITIES
+-----------------------------------------
+   0 La:    0.278958    0.998152
+   1 F :   -0.278958    0.001848
+
+--------------------------------------------------
+LOEWDIN REDUCED ORBITAL CHARGES AND SPIN DENSITIES
+--------------------------------------------------
+CHARGE
+  0 Las       :    11.059946  s :    11.059946
+      pz      :     8.060576  p :    24.206839
+      px      :     8.005951
+      py      :     8.140312
+      dz2     :     4.391227  d :    21.203513
+      dxz     :     4.095089
+      dyz     :     4.144860
+      dx2y2   :     4.294138
+      dxy     :     4.278199
+      f0      :     0.114796  f :     0.250744
+      f+1     :     0.066788
+      f-1     :     0.066174
+      f+2     :     0.001712
+      f-2     :     0.001195
+      f+3     :     0.000010
+      f-3     :     0.000069
+  1 F s       :     3.752840  s :     3.752840
+      pz      :     1.851491  p :     5.509788
+      px      :     1.827776
+      py      :     1.830520
+      dz2     :     0.012020  d :     0.015869
+      dxz     :     0.001797
+      dyz     :     0.001883
+      dx2y2   :     0.000086
+      dxy     :     0.000083
+      f0      :     0.000343  f :     0.000461
+      f+1     :     0.000053
+      f-1     :     0.000059
+      f+2     :     0.000003
+      f-2     :     0.000003
+      f+3     :     0.000000
+      f-3     :     0.000000
+
+SPIN
+  0 Las       :     0.311703  s :     0.311703
+      pz      :     0.020917  p :     0.110756
+      px      :     0.000128
+      py      :     0.089711
+      dz2     :     0.034712  d :     0.573255
+      dxz     :     0.000000
+      dyz     :     0.035049
+      dx2y2   :     0.254750
+      dxy     :     0.248744
+      f0      :     0.000048  f :     0.002438
+      f+1     :     0.000000
+      f-1     :     0.000007
+      f+2     :     0.001275
+      f-2     :     0.001068
+      f+3     :     0.000000
+      f-3     :     0.000039
+  1 F s       :     0.000760  s :     0.000760
+      pz      :     0.000307  p :     0.000654
+      px      :     0.000000
+      py      :     0.000347
+      dz2     :     0.000201  d :     0.000418
+      dxz     :     0.000000
+      dyz     :     0.000067
+      dx2y2   :     0.000075
+      dxy     :     0.000074
+      f0      :     0.000008  f :     0.000016
+      f+1     :     0.000000
+      f-1     :     0.000003
+      f+2     :     0.000003
+      f-2     :     0.000003
+      f+3     :     0.000000
+      f-3     :     0.000000
+
+
+                      *****************************
+                      * MAYER POPULATION ANALYSIS *
+                      *****************************
+
+  NA   - Mulliken gross atomic population
+  ZA   - Total nuclear charge
+  QA   - Mulliken gross atomic charge
+  VA   - Mayer's total valence
+  BVA  - Mayer's bonded valence
+  FA   - Mayer's free valence
+
+  ATOM       NA         ZA         QA         VA         BVA        FA
+  0 La    56.3981    57.0000     0.6019     2.8870     0.6494     2.2376
+  1 F      9.6019     9.0000    -0.6019     0.6515     0.6494     0.0021
+
+  Mayer bond orders larger than 0.100000
+B(  0-La,  1-F ) :   0.6494 
+
+
+-------------------------------------------------------------
+ Forming the transition densities       ... done in 0.0 sec
+-------------------------------------------------------------
+
+--------------
+CASSCF TIMINGS
+--------------
+
+Total time                       ...      162.4 sec
+Sum of individual times          ...      161.9 sec ( 99.6%)
+
+Calculation of AO operators
+   F(Core) operator              ...       37.0 sec ( 22.8%)
+   G(Act) operator               ...       36.9 sec ( 22.7%)
+Calculation of MO transformed quantities
+   J(MO) operators               ...       86.5 sec ( 53.3%)
+   AO->MO one electron integrals ...        0.1 sec (  0.1%)
+Configuration interaction steps
+   CI-setup phase                ...        0.0 sec (  0.0%)
+   CI-solution phase             ...        0.7 sec (  0.4%)
+   Generation of densities       ...        0.0 sec (  0.0%)
+Orbital improvement steps
+   Orbital gradient              ...        0.0 sec (  0.0%)
+   O(1) converger                ...        0.5 sec (  0.3%)
+CPCM steps
+   Total CPCM time               ...        0.0 sec (  0.0%)
+Properties                       ...        0.0 sec (  0.0%)
+   SOC integral calculation      ...        0.0 sec (  0.0%)
+   SSC RMEs (incl. integrals)    ...        0.0 sec (  0.0%)
+   SOC RMEs                      ...        0.0 sec (  0.0%)
+
+Maximum memory used throughout the entire CASSCF-calculation: 39.4 MB
+
+
+           ************************************************************
+           *        Program running with 8 parallel MPI-processes     *
+           *              working on a common directory               *
+           ************************************************************
+
+------------------------------------------------------------------------------
+                         ORCA PROPERTY INTEGRAL CALCULATIONS
+------------------------------------------------------------------------------
+
+GBWName                                   ... LaF_win_score_casscf.gbw
+Number of atoms                           ...      2
+Number of basis functions                 ...    151
+Max core memory                           ...   4000 MB
+
+Dipole integrals                          ... YES(DKH)
+Quadrupole integrals                      ...  NO
+Linear momentum integrals                 ...  NO
+Angular momentum integrals                ... YES(DKH)
+Higher moments length integrals           ...  NO
+Higher moments velocity integrals         ...  NO
+Kinetic energy integrals                  ...  NO
+GIAO right hand sides                     ...  NO
+GIAO dipole derivative integrals          ...  NO
+SOC integrals                             ... YES(DKH)
+EPR diamagnetic integrals (GIAO)          ...  NO
+EPR gauge integrals                       ...  NO
+Field gradient integrals                  ...  NO (   0 nuclei)
+Spin-dipole/Fermi contact integrals       ...  NO (   0 nuclei)
+Contact density integrals                 ...  NO (   0 nuclei)
+Nucleus-orbit integrals                   ...  NO (   0 nuclei)
+Geometric perturbations                   ...  NO (   2 nuclei)
+
+DKH transformation order                  ... Second
+Note: picture-change corrections are only included
+      for the integrals annotated with "YES(DKH)"!
+
+Choice of electric origin   ... Center of mass
+Position of electric origin ... (  0.0000,  0.0000,  0.4593) 
+Choice of magnetic origin   ... GIAO
+Position of magnetic origin ... (  0.0000,  0.0000,  0.0000) 
+
+Calculating integrals                     ... Electric Dipole (Length)     done (  0.1 sec)
+Calculating integrals                     ... Angular Momentum  (ElOri)       => Using fpFW w/o magnetic field in DKH property calulation
+   => First-order Trafo ... done
+   => Second-order Trafo ...done
+done (  0.1 sec)
+Calculating integrals                     ... Spin-Orbit Coupling
+  Spin-orbit operator                     ... Spin-Orbit Mean-Field (SOMF)
+      1-El-Flag                           ...  1 ON
+      Coulomb-Flag                        ...  4 ON (Exact integrals)
+      Exchange-Flag                       ...  3 ON (AMFI type)
+      DFT-Correlation Flag                ...  0 OFF
+      Max-Center                          ...  4   
+      Relativistic Picture Change         ... ON  (DKH)     
+  One-electron part (DKH)                 ... done (  0.4 sec)
+  Two-electron DoJ,X=1,1 MaxCenter=4      ... done ( 12.2 sec)
+  SOC integrals done ( 12.6 sec)
+
+Property integrals calculated in  12.7 sec
+
+Maximum memory used throughout the entire PROPINT-calculation: 40.0 MB
+
+
+           ************************************************************
+           *        Program running with 8 parallel MPI-processes     *
+           *              working on a common directory               *
+           ************************************************************
+-------------------------------------------------------------------------------
+                              ORCA-CASSCF
+-------------------------------------------------------------------------------
+
+Setting up the integral package     ... done
+
+PROPERTIES-SETTINGS:
+  Spin orbit coupling               ... true
+  QDPT diagonal energies            ... NEVPT2 energies 
+
+
+==========================================
+CASSCF UV, CD spectra and dipole moments
+==========================================
+
+==============================
+CASSCF RELATIVISTIC PROPERTIES
+==============================
+
+Checking configurations                         ... done
+Determining NSOMO,NDOMO and NVMO                ... done
+Building up the tree                            ... done
+Building N-1 electron tree                      ... done
+Building RI configuration space                 ... done
+Analyzing the RI configuration space            ... done
+Determining NDOMO,NSOMO,NVMO for RI space       ... done
+Removing invalid configurations from RI space   ... done
+Determination of address arrays                 ... Looking for max. no of open shells              ... done
+Setting up coupling coefficient container       ... Memory for address arrays  		      ... done
+Make address arrays			      ... done
+Memory for buffers 			      ... done
+Setting up spin-function prototypes	      ... 2 4 6 2 4 6 done
+Number of open shells			    ...  2
+domo->virtual excitations			  ... done
+domo->somo excitations 			  ... done
+somo->virtual excitations			  ... done
+somo->somo excitations 			  ... done
+Number of open shells			    ...  4
+done
+domo->somo excitations 			  ... done
+somo->virtual excitations			  ... done
+somo->somo excitations 			  ... done
+Coupling container construction done
+done
+Now recording sub-block dimensions              ... Multiplicity                          ...       3
+# of electrons                        ...       4
+# of orbitals                         ...       5
+# of roots requested                  ...       4
+Configuration space:
+# of configurations                   ...      35
+# of CSF's                            ...      45
+# of rejected configurations          ...       0
+Min. # of SOMOs                       ...       2
+Max. # of SOMOs                       ...       4
+Max. # of DOMOs                       ...       1
+Max. # of VMOs                        ...       2
+(N-1) Electron Configuration space:
+# of configurations                   ...      30
+CSF dimensions:
+      2 SOMOs give     1 CSFs
+      4 SOMOs give     3 CSFs
+
+Checking configurations                         ... done
+Determining NSOMO,NDOMO and NVMO                ... done
+Building up the tree                            ... done
+Building N-1 electron tree                      ... done
+Building RI configuration space                 ... done
+Analyzing the RI configuration space            ... done
+Determining NDOMO,NSOMO,NVMO for RI space       ... done
+Determination of address arrays                 ... Looking for max. no of open shells              ... done
+Setting up coupling coefficient container       ... Memory for address arrays  		      ... done
+Make address arrays			      ... done
+Memory for buffers 			      ... done
+Setting up spin-function prototypes	      ... 2 4 6 0 2 4 6 done
+Number of open shells			    ...  0
+domo->virtual excitations			  ... done
+domo->somo excitations 			  ... done
+somo->virtual excitations			  ... done
+somo->somo excitations 			  ... done
+Number of open shells			    ...  2
+domo->virtual excitations			  ... done
+domo->somo excitations 			  ... done
+somo->virtual excitations			  ... done
+somo->somo excitations 			  ... done
+Number of open shells			    ...  4
+done
+domo->somo excitations 			  ... done
+somo->virtual excitations			  ... done
+somo->somo excitations 			  ... done
+Coupling container construction done
+Memory for address arrays  		      ... done
+Make address arrays			      ... done
+Memory for buffers 			      ... done
+Setting up spin-function prototypes	      ... 0 2 4 6 0 2 4 6 done
+Number of open shells			    ...  0
+domo->virtual excitations			  ... done
+domo->somo excitations 			  ... done
+somo->virtual excitations			  ... done
+somo->somo excitations 			  ... done
+Number of open shells			    ...  2
+domo->virtual excitations			  ... done
+domo->somo excitations 			  ... done
+somo->virtual excitations			  ... done
+somo->somo excitations 			  ... done
+Number of open shells			    ...  4
+done
+domo->somo excitations 			  ... done
+somo->virtual excitations			  ... done
+somo->somo excitations 			  ... done
+Coupling container construction done
+done
+Now recording sub-block dimensions              ... Multiplicity                          ...       1
+# of electrons                        ...       4
+# of orbitals                         ...       5
+# of roots requested                  ...       1
+Configuration space:
+# of configurations                   ...      45
+# of CSF's                            ...      50
+# of rejected configurations          ...       0
+Min. # of SOMOs                       ...       0
+Max. # of SOMOs                       ...       4
+Max. # of DOMOs                       ...       2
+Max. # of VMOs                        ...       3
+(N-1) Electron Configuration space:
+# of configurations                   ...      30
+CSF dimensions:
+      0 SOMOs give     1 CSFs
+      2 SOMOs give     1 CSFs
+      4 SOMOs give     2 CSFs
+
+done
+Order    0    0    0    1 
+MS *2    2    0   -2    0 
+Mult     3    3    3    1 
+irrep    0    0    0    0 
+
+Calculating SOCInts
+
+----------------------------------
+QDPT WITH CASSCF DIAGONAL ENERGIES
+----------------------------------
+
+
+*************************************
+COMPUTING QDPT HAMILTONIAN
+*************************************
+
+*************************************
+Doing QDPT with ONLY SOC!
+*************************************
+
+------------------------------------
+NONZERO SOC MATRIX ELEMENTS (cm**-1)
+------------------------------------
+
+           Bra                       Ket       
+<Block Root  S    Ms  | HSOC |  Block Root  S    Ms>    =  Real-part     Imaginary part
+--------------------------------------------------------------------------------------
+   0    1  1.0  1.0              0     0  1.0  1.0            0.000            373.033
+   0    2  1.0  1.0              0     0  1.0  1.0            0.000              0.002
+   0    2  1.0  1.0              0     1  1.0  1.0            0.000              0.000
+   0    3  1.0  1.0              0     0  1.0  1.0            0.000             -0.086
+   0    3  1.0  1.0              0     1  1.0  1.0            0.000             20.835
+   0    3  1.0  1.0              0     2  1.0  1.0            0.000              0.002
+   0    0  1.0  0.0              0     2  1.0  1.0           65.212             -0.369
+   0    0  1.0  0.0              0     3  1.0  1.0            0.000             -0.001
+   0    1  1.0  0.0              0     2  1.0  1.0            0.312             85.139
+   0    1  1.0  0.0              0     3  1.0  1.0           -0.000             -0.000
+   0    2  1.0  0.0              0     0  1.0  1.0          -65.212              0.369
+   0    2  1.0  0.0              0     1  1.0  1.0           -0.312            -85.139
+   0    2  1.0  0.0              0     3  1.0  1.0           17.651              0.002
+   0    3  1.0  0.0              0     0  1.0  1.0           -0.000              0.001
+   0    3  1.0  0.0              0     1  1.0  1.0            0.000              0.000
+   0    3  1.0  0.0              0     2  1.0  1.0          -17.651             -0.002
+   0    0  1.0 -1.0              0     2  1.0  0.0           65.212             -0.369
+   0    0  1.0 -1.0              0     3  1.0  0.0            0.000             -0.001
+   0    1  1.0 -1.0              0     2  1.0  0.0            0.312             85.139
+   0    1  1.0 -1.0              0     3  1.0  0.0           -0.000             -0.000
+   0    1  1.0 -1.0              0     0  1.0 -1.0           -0.000           -373.033
+   0    2  1.0 -1.0              0     0  1.0  0.0          -65.212              0.369
+   0    2  1.0 -1.0              0     1  1.0  0.0           -0.312            -85.139
+   0    2  1.0 -1.0              0     3  1.0  0.0           17.651              0.002
+   0    2  1.0 -1.0              0     0  1.0 -1.0           -0.000             -0.002
+   0    2  1.0 -1.0              0     1  1.0 -1.0           -0.000             -0.000
+   0    3  1.0 -1.0              0     0  1.0  0.0           -0.000              0.001
+   0    3  1.0 -1.0              0     1  1.0  0.0            0.000              0.000
+   0    3  1.0 -1.0              0     2  1.0  0.0          -17.651             -0.002
+   0    3  1.0 -1.0              0     0  1.0 -1.0           -0.000              0.086
+   0    3  1.0 -1.0              0     1  1.0 -1.0           -0.000            -20.835
+   0    3  1.0 -1.0              0     2  1.0 -1.0           -0.000             -0.002
+   1    0  0.0  0.0              0     0  1.0  1.0           -0.000              0.000
+   1    0  0.0  0.0              0     1  1.0  1.0           -0.000             -0.000
+   1    0  0.0  0.0              0     2  1.0  1.0           -0.003            -40.998
+   1    0  0.0  0.0              0     3  1.0  1.0            0.001              0.000
+   1    0  0.0  0.0              0     0  1.0  0.0           -0.000            -41.033
+   1    0  0.0  0.0              0     1  1.0  0.0           -0.000             -0.181
+   1    0  0.0  0.0              0     3  1.0  0.0           -0.000           -167.303
+   1    0  0.0  0.0              0     0  1.0 -1.0           -0.000             -0.000
+   1    0  0.0  0.0              0     1  1.0 -1.0           -0.000              0.000
+   1    0  0.0  0.0              0     2  1.0 -1.0           -0.003             40.998
+   1    0  0.0  0.0              0     3  1.0 -1.0            0.001             -0.000
+
+Note: In the following the full <I|HBO+SOC|J> are printed in the CI Basis.     
+      I,J are compound indices for |Block/Mult, Ms, Root>, where the states    
+      are ordered first by MultBlock, then Ms and finally Root.                
+-----------------
+SOC MATRIX (A.U.)
+-----------------
+
+Real part:  
+                  0          1          2          3          4          5    
+      0    -8585.126337   0.000000   0.000000   0.000000   0.000000   0.000000
+      1       0.000000-8585.126312   0.000000   0.000000  -0.000000  -0.000000
+      2       0.000000   0.000000-8585.103310   0.000000   0.000297   0.000001
+      3       0.000000   0.000000   0.000000-8585.070193   0.000000  -0.000000
+      4       0.000000  -0.000000   0.000297   0.000000-8585.126337   0.000000
+      5       0.000000  -0.000000   0.000001  -0.000000   0.000000-8585.126312
+      6      -0.000297  -0.000001  -0.000000   0.000080   0.000000   0.000000
+      7      -0.000000   0.000000  -0.000080   0.000000   0.000000   0.000000
+      8       0.000000   0.000000   0.000000   0.000000   0.000000  -0.000000
+      9       0.000000   0.000000   0.000000   0.000000   0.000000  -0.000000
+     10       0.000000   0.000000   0.000000   0.000000  -0.000297  -0.000001
+     11       0.000000   0.000000   0.000000   0.000000  -0.000000   0.000000
+     12      -0.000000  -0.000000  -0.000000   0.000000  -0.000000  -0.000000
+                  6          7          8          9         10         11    
+      0      -0.000297  -0.000000   0.000000   0.000000   0.000000   0.000000
+      1      -0.000001   0.000000   0.000000   0.000000   0.000000   0.000000
+      2      -0.000000  -0.000080   0.000000   0.000000   0.000000   0.000000
+      3       0.000080   0.000000   0.000000   0.000000   0.000000   0.000000
+      4       0.000000   0.000000   0.000000   0.000000  -0.000297  -0.000000
+      5       0.000000   0.000000  -0.000000  -0.000000  -0.000001   0.000000
+      6    -8585.103310   0.000000   0.000297   0.000001  -0.000000  -0.000080
+      7       0.000000-8585.070193   0.000000  -0.000000   0.000080   0.000000
+      8       0.000297   0.000000-8585.126337  -0.000000  -0.000000  -0.000000
+      9       0.000001  -0.000000  -0.000000-8585.126312  -0.000000  -0.000000
+     10      -0.000000   0.000080  -0.000000  -0.000000-8585.103310  -0.000000
+     11      -0.000080   0.000000  -0.000000  -0.000000  -0.000000-8585.070193
+     12      -0.000000  -0.000000  -0.000000  -0.000000  -0.000000   0.000000
+                 12    
+      0      -0.000000
+      1      -0.000000
+      2      -0.000000
+      3       0.000000
+      4      -0.000000
+      5      -0.000000
+      6      -0.000000
+      7      -0.000000
+      8      -0.000000
+      9      -0.000000
+     10      -0.000000
+     11       0.000000
+     12    -8585.140019
+
+Image part: 
+                  0          1          2          3          4          5    
+      0      -0.000000  -0.001700  -0.000000   0.000000  -0.000000   0.000000
+      1       0.001700   0.000000  -0.000000  -0.000095  -0.000000  -0.000000
+      2       0.000000   0.000000   0.000000  -0.000000   0.000002  -0.000388
+      3      -0.000000   0.000095   0.000000  -0.000000   0.000000   0.000000
+      4       0.000000   0.000000  -0.000002  -0.000000  -0.000000  -0.000000
+      5      -0.000000   0.000000   0.000388  -0.000000   0.000000   0.000000
+      6       0.000002  -0.000388   0.000000   0.000000   0.000000   0.000000
+      7       0.000000   0.000000  -0.000000   0.000000  -0.000000   0.000000
+      8       0.000000   0.000000   0.000000   0.000000   0.000000   0.000000
+      9       0.000000   0.000000   0.000000   0.000000  -0.000000   0.000000
+     10       0.000000   0.000000   0.000000   0.000000   0.000002  -0.000388
+     11       0.000000   0.000000   0.000000   0.000000   0.000000   0.000000
+     12       0.000000  -0.000000  -0.000187   0.000000  -0.000187  -0.000001
+                  6          7          8          9         10         11    
+      0      -0.000002  -0.000000   0.000000   0.000000   0.000000   0.000000
+      1       0.000388  -0.000000   0.000000   0.000000   0.000000   0.000000
+      2      -0.000000   0.000000   0.000000   0.000000   0.000000   0.000000
+      3      -0.000000  -0.000000   0.000000   0.000000   0.000000   0.000000
+      4      -0.000000   0.000000  -0.000000   0.000000  -0.000002  -0.000000
+      5      -0.000000  -0.000000  -0.000000  -0.000000   0.000388  -0.000000
+      6       0.000000  -0.000000   0.000002  -0.000388  -0.000000   0.000000
+      7       0.000000  -0.000000   0.000000   0.000000  -0.000000  -0.000000
+      8      -0.000002  -0.000000   0.000000   0.001700   0.000000  -0.000000
+      9       0.000388  -0.000000  -0.001700  -0.000000   0.000000   0.000095
+     10       0.000000   0.000000  -0.000000  -0.000000  -0.000000   0.000000
+     11      -0.000000   0.000000   0.000000  -0.000095  -0.000000   0.000000
+     12      -0.000000  -0.000762  -0.000000   0.000000   0.000187  -0.000000
+                 12    
+      0      -0.000000
+      1       0.000000
+      2       0.000187
+      3      -0.000000
+      4       0.000187
+      5       0.000001
+      6       0.000000
+      7       0.000762
+      8       0.000000
+      9      -0.000000
+     10      -0.000187
+     11       0.000000
+     12       0.000000
+
+
+Lowest eigenvalue of the SOC matrix:   -8585.14003220 Eh
+Energy stabilization:    -2.78944 cm-1
+Eigenvalues:     cm-1         eV      Boltzmann populations at T =  300.000 K
+   0:            0.00        0.0000       1.00e+00
+   1:         2631.25        0.3262       3.31e-06
+   2:         2635.41        0.3267       3.24e-06
+   3:         3004.57        0.3725       5.52e-07
+   4:         3008.35        0.3730       5.42e-07
+   5:         3381.41        0.4192       9.06e-08
+   6:         3381.50        0.4193       9.05e-08
+   7:         8061.69        0.9995       1.62e-17
+   8:         8062.53        0.9996       1.61e-17
+   9:         8063.82        0.9998       1.60e-17
+  10:        15327.90        1.9004       1.19e-32
+  11:        15327.98        1.9004       1.19e-32
+  12:        15329.77        1.9006       1.18e-32
+
+The threshold for printing is 0.0100
+Eigenvectors:
+                         Weight      Real          Image    : Block Root    Spin   Ms
+ STATE   0:       0.0000
+                         0.999650    -0.999825     0.000000 :     1    0    0    0
+ STATE   1:    2631.2490
+                         0.251259    -0.002258     0.501252 :     0    0    1    1
+                         0.248357     0.498350     0.002239 :     0    1    1    1
+                         0.251259    -0.002292    -0.501252 :     0    0    1   -1
+                         0.248357     0.498349    -0.002273 :     0    1    1   -1
+ STATE   2:    2635.4114
+                         0.251830    -0.501822    -0.002264 :     0    0    1    1
+                         0.248169    -0.002248     0.498161 :     0    1    1    1
+                         0.251830    -0.501821     0.002285 :     0    0    1   -1
+                         0.248169    -0.002268    -0.498161 :     0    1    1   -1
+ STATE   3:    3004.5718
+                         0.999482     0.000000    -0.999741 :     0    0    1    0
+ STATE   4:    3008.3493
+                         0.999429     0.000000    -0.999714 :     0    1    1    0
+ STATE   5:    3381.4061
+                         0.248604    -0.001227    -0.498601 :     0    0    1    1
+                         0.251386     0.501382    -0.001240 :     0    1    1    1
+                         0.248604    -0.001414     0.498600 :     0    0    1   -1
+                         0.251386     0.501382     0.001428 :     0    1    1   -1
+ STATE   6:    3381.4954
+                         0.248170     0.498165    -0.001398 :     0    0    1    1
+                         0.251829     0.001409     0.501824 :     0    1    1    1
+                         0.248170     0.498165     0.001246 :     0    0    1   -1
+                         0.251829     0.001256    -0.501824 :     0    1    1   -1
+ STATE   7:    8061.6897
+                         0.499800     0.000813    -0.706965 :     0    2    1    1
+                         0.499801     0.000813     0.706965 :     0    2    1   -1
+ STATE   8:    8062.5271
+                         0.499716    -0.706905    -0.000997 :     0    2    1    1
+                         0.499716    -0.706906     0.000628 :     0    2    1   -1
+ STATE   9:    8063.8243
+                         0.999203    -0.000023     0.999601 :     0    2    1    0
+ STATE  10:   15327.9003
+                         0.500003    -0.707108    -0.001062 :     0    3    1    1
+                         0.499994    -0.707102    -0.001254 :     0    3    1   -1
+ STATE  11:   15327.9846
+                         0.499989     0.698489     0.110010 :     0    3    1    1
+                         0.499997    -0.698465    -0.110200 :     0    3    1   -1
+ STATE  12:   15329.7726
+                         0.999870    -0.000000     0.999935 :     0    3    1    0
+
+*************************************
+COMPUTING QDPT PROPERTIES
+*************************************
+
+# The ground state multiplicity is smaller than 3. No D-tensor.
+
+-----------------------------------------
+Computing the QDPT Transition Densities ...
+10% done
+20% done
+30% done
+40% done
+50% done
+60% done
+70% done
+80% done
+90% done
+100% done
+ done 
+-----------------------------------------
+Reading integrals                                                ... 
+Reading the Dipole integrals                                     ... done
+Reading the Angular momentum integrals                           ... done
+--------------------------------------------------------------------
+Using One-Photon Spectroscopy Tool
+--------------------------------------------------------------------
+
+
+Energy levels:  cm-1      eV      Boltzmann populations for T = 300.00  K 
+
+   0 :         0.000     0.0000         1.00e+00 
+   1 :      2631.249     0.3262         3.31e-06 
+   2 :      2635.411     0.3267         3.24e-06 
+   3 :      3004.572     0.3725         5.52e-07 
+   4 :      3008.349     0.3730         5.42e-07 
+   5 :      3381.406     0.4192         9.06e-08 
+   6 :      3381.495     0.4193         9.05e-08 
+   7 :      8061.690     0.9995         1.62e-17 
+   8 :      8062.527     0.9996         1.61e-17 
+   9 :      8063.824     0.9998         1.60e-17 
+  10 :     15327.900     1.9004         1.19e-32 
+  11 :     15327.985     1.9004         1.19e-32 
+  12 :     15329.773     1.9006         1.18e-32 
+
+--------------------------------------------------------------------------------------------------------
+      SOC CORRECTED ABSORPTION SPECTRUM VIA TRANSITION ELECTRIC DIPOLE MOMENTS    
+--------------------------------------------------------------------------------------------------------
+      Transition         Energy     Energy  Wavelength fosc(D2)      D2       |DX|      |DY|      |DZ|  
+                          (eV)      (cm-1)    (nm)  (*population)  (au**2)    (au)      (au)      (au)  
+--------------------------------------------------------------------------------------------------------
+  0-1.0A  ->  1-3.0A    0.326233    2631.2  3800.5   0.000000305   0.00004   0.00618   0.00000   0.00000
+  0-1.0A  ->  2-3.0A    0.326749    2635.4  3794.5   0.000000079   0.00001   0.00000   0.00315   0.00000
+  0-1.0A  ->  3-3.0A    0.372519    3004.6  3328.3   0.000000700   0.00008   0.00000   0.00000   0.00876
+  0-1.0A  ->  4-3.0A    0.372988    3008.3  3324.1   0.000000000   0.00000   0.00000   0.00000   0.00006
+  0-1.0A  ->  5-3.0A    0.419241    3381.4  2957.3   0.000000337   0.00003   0.00573   0.00001   0.00000
+  0-1.0A  ->  6-3.0A    0.419252    3381.5  2957.3   0.000000103   0.00001   0.00001   0.00317   0.00000
+  0-1.0A  ->  7-3.0A    0.999522    8061.7  1240.4   0.000000241   0.00001   0.00000   0.00000   0.00314
+  0-1.0A  ->  8-3.0A    0.999626    8062.5  1240.3   0.000000000   0.00000   0.00000   0.00000   0.00000
+  0-1.0A  ->  9-3.0A    0.999787    8063.8  1240.1   0.000003964   0.00016   0.01272   0.00000   0.00000
+  0-1.0A  -> 10-3.0A    1.900417   15327.9   652.4   0.000000000   0.00000   0.00000   0.00001   0.00000
+  0-1.0A  -> 11-3.0A    1.900428   15328.0   652.4   0.000000139   0.00000   0.00172   0.00000   0.00000
+  0-1.0A  -> 12-3.0A    1.900649   15329.8   652.3   0.000010499   0.00023   0.00000   0.00000   0.01502
+
+----------------------------------------------------------------------------------------------
+      SOC CORRECTED CD SPECTRUM VIA TRANSITION ELECTRIC DIPOLE MOMENTS    
+----------------------------------------------------------------------------------------------
+      Transition         Energy     Energy  Wavelength    R       |MX|      |MY|      |MZ|  
+                          (eV)      (cm-1)    (nm)    (1e40*cgs)  (au)      (au)      (au)  
+----------------------------------------------------------------------------------------------
+  0-1.0A  ->  1-3.0A    0.326233    2631.2  3800.5    0.00000   0.00000   0.00115   0.00000
+  0-1.0A  ->  2-3.0A    0.326749    2635.4  3794.5    0.00000   0.00132   0.00000   0.00000
+  0-1.0A  ->  3-3.0A    0.372519    3004.6  3328.3   -0.00035   0.00000   0.00000   0.00008
+  0-1.0A  ->  4-3.0A    0.372988    3008.3  3324.1    0.00036   0.00000   0.00000   0.01353
+  0-1.0A  ->  5-3.0A    0.419241    3381.4  2957.3   -0.00000   0.00000   0.00123   0.00000
+  0-1.0A  ->  6-3.0A    0.419252    3381.5  2957.3    0.00000   0.00133   0.00000   0.00000
+  0-1.0A  ->  7-3.0A    0.999522    8061.7  1240.4    0.00000   0.00000   0.00000   0.00000
+  0-1.0A  ->  8-3.0A    0.999626    8062.5  1240.3   -0.00000   0.00000   0.00000   0.00032
+  0-1.0A  ->  9-3.0A    0.999787    8063.8  1240.1   -0.00000   0.00000   0.00272   0.00000
+  0-1.0A  -> 10-3.0A    1.900417   15327.9   652.4   -0.00000   0.00000   0.00000   0.00000
+  0-1.0A  -> 11-3.0A    1.900428   15328.0   652.4    0.00000   0.00000   0.00040   0.00000
+  0-1.0A  -> 12-3.0A    1.900649   15329.8   652.3    0.00000   0.00000   0.00000   0.00000
+   --- Storing electron density after QD-SOC(CASSCF) for each eigenvector
+-----------------------------------------
+Computing the QDPT Densities            ...
+10% done
+20% done
+30% done
+40% done
+50% done
+60% done
+70% done
+80% done
+90% done
+100% done
+ done 
+-----------------------------------------
+
+--------------
+CASSCF TIMINGS
+--------------
+
+Total time                       ...        0.4 sec
+Sum of individual times          ...        0.4 sec ( 97.0%)
+
+Calculation of AO operators
+Calculation of MO transformed quantities
+Configuration interaction steps
+   CI-setup phase                ...        0.1 sec ( 31.0%)
+Orbital improvement steps
+Properties                       ...        0.2 sec ( 65.2%)
+   SOC integral calculation      ...        0.0 sec (  0.4%)
+   SSC RMEs (incl. integrals)    ...        0.0 sec (  0.0%)
+   SOC RMEs                      ...        0.0 sec (  0.4%)
+
+Maximum memory used throughout the entire CASSCF-calculation: 34.2 MB
+
+-------------------------   --------------------
+FINAL SINGLE POINT ENERGY     -8585.140032200847
+-------------------------   --------------------
+
+
+
+           ************************************************************
+           *        Program running with 8 parallel MPI-processes     *
+           *              working on a common directory               *
+           ************************************************************
+
+------------------------------------------------------------------------------
+                              ORCA PROPERTY CALCULATIONS
+------------------------------------------------------------------------------
+
+GBWName                                 ... LaF_win_score_casscf.gbw
+Number of atoms                         ...      2
+Number of basis functions               ...    151
+Max core memory                         ...   4000 MB
+
+Electric properties:
+Dipole moment                           ... YES(DKH)
+Quadrupole moment                       ...  NO
+Static polarizability (Dipole/Dipole)   ...  NO
+Static polarizability (Dipole/Quad.)    ...  NO
+Static polarizability (Quad./Quad.)     ...  NO
+Static polarizability (Velocity)        ...  NO
+Static hyperpolarizability              ...  NO
+
+Atomic electric properties:
+Dipole moment                           ...  NO
+Quadrupole moment                       ...  NO
+Static polarizability                   ...  NO
+
+Choice of electric origin               ... Center of mass
+Position of electric origin             ...     0.000000     0.000000     0.459268
+
+General magnetic properties:
+Magnetizability                         ...  NO
+
+EPR properties:
+g-Tensor (aka g-matrix)                 ...  NO
+Zero-Field splitting spin-orbit         ...  NO
+Zero-field splitting spin-spin          ...  NO
+Hyperfine couplings                     ...  NO (   0 nuclei)
+Quadrupole couplings                    ...  NO (   0 nuclei)
+Contact density                         ...  NO (   0 nuclei)
+
+NMR properties:
+Chemical shifts                         ...  NO (   0 nuclei)
+Spin-rotation constants                 ...  NO (   0 nuclei)
+Spin-spin couplings                     ...  NO (   0 nuclei,    0 pairs)
+
+Choice of magnetic origin               ... GIAO
+Position of magnetic origin             ...     0.000000     0.000000     0.000000
+
+Properties with geometric perturbations:
+SCF Hessian                             ...  NO
+IR spectrum                             ...  NO
+VCD spectrum                            ...  NO
+X-ray spectroscopy properties:
+SCF XES/XAS/RIXS spectra                ...  NO
+
+SCF SOC stabilization energy            ...  NO
+Diagonal Born-Oppenheimer correction    ...  NO
+DKH transformation order                ... Second
+Note: picture-change corrections are only included
+      for the properties annotated with "YES(DKH)"!
+
+
+-------------
+DIPOLE MOMENT
+-------------
+
+Method             : CASSCF/ALL STATES AVERAGE
+Type of density    : Electron Density
+Level              : Unrelaxed density
+State              :  -1
+Multiplicity       :  -1
+Irrep              :   0
+Energy             : -8585.1232787714725418 Eh
+Basis              : AO
+                                X                 Y                 Z
+Electronic contribution:     -0.000000134       0.000003111      -4.921771501
+Nuclear contribution   :      0.000000000       0.000000000       4.043520622
+                        -----------------------------------------
+Total Dipole Moment    :     -0.000000134       0.000003111      -0.878250879
+                        -----------------------------------------
+Magnitude (a.u.)       :      0.878250879
+Magnitude (Debye)      :      2.232336328
+
+
+
+--------------------
+Rotational spectrum 
+--------------------
+ 
+Rotational constants in cm-1:             0.000000             0.247206             0.247206 
+Rotational constants in MHz :             0.000000          7411.035920          7411.035920 
+
+Dipole components along the rotational axes: 
+x,y,z [a.u.] :    -0.878251     0.000003    -0.000000 
+x,y,z [Debye]:    -2.232336     0.000008    -0.000000 
+
+ 
+
+-------------
+DIPOLE MOMENT
+-------------
+
+Method             : CASSCF
+Type of density    : Electron Density
+Level              : Unrelaxed density
+State              :   0
+Multiplicity       :   3
+Irrep              :   0
+Energy             :     0.0000000000000000 Eh
+Basis              : AO
+                                X                 Y                 Z
+Electronic contribution:      0.000000094      -0.000004316      -5.329176244
+Nuclear contribution   :      0.000000000       0.000000000       4.043520622
+                        -----------------------------------------
+Total Dipole Moment    :      0.000000094      -0.000004316      -1.285655622
+                        -----------------------------------------
+Magnitude (a.u.)       :      1.285655622
+Magnitude (Debye)      :      3.267876888
+
+
+
+--------------------
+Rotational spectrum 
+--------------------
+ 
+Rotational constants in cm-1:             0.000000             0.247206             0.247206 
+Rotational constants in MHz :             0.000000          7411.035920          7411.035920 
+
+Dipole components along the rotational axes: 
+x,y,z [a.u.] :    -1.285656    -0.000004     0.000000 
+x,y,z [Debye]:    -3.267877    -0.000011     0.000000 
+
+ 
+
+-------------
+DIPOLE MOMENT
+-------------
+
+Method             : CASSCF
+Type of density    : Electron Density
+Level              : Unrelaxed density
+State              :   1
+Multiplicity       :   3
+Irrep              :   0
+Energy             :     0.0000000000000000 Eh
+Basis              : AO
+                                X                 Y                 Z
+Electronic contribution:      0.000001436       0.000001448      -5.313666981
+Nuclear contribution   :      0.000000000       0.000000000       4.043520622
+                        -----------------------------------------
+Total Dipole Moment    :      0.000001436       0.000001448      -1.270146359
+                        -----------------------------------------
+Magnitude (a.u.)       :      1.270146359
+Magnitude (Debye)      :      3.228455475
+
+
+
+--------------------
+Rotational spectrum 
+--------------------
+ 
+Rotational constants in cm-1:             0.000000             0.247206             0.247206 
+Rotational constants in MHz :             0.000000          7411.035920          7411.035920 
+
+Dipole components along the rotational axes: 
+x,y,z [a.u.] :    -1.270146     0.000001     0.000001 
+x,y,z [Debye]:    -3.228455     0.000004     0.000004 
+
+ 
+
+-------------
+DIPOLE MOMENT
+-------------
+
+Method             : CASSCF
+Type of density    : Electron Density
+Level              : Unrelaxed density
+State              :   2
+Multiplicity       :   3
+Irrep              :   0
+Energy             :     0.0000000000000000 Eh
+Basis              : AO
+                                X                 Y                 Z
+Electronic contribution:     -0.000000035       0.000000093      -4.150657483
+Nuclear contribution   :      0.000000000       0.000000000       4.043520622
+                        -----------------------------------------
+Total Dipole Moment    :     -0.000000035       0.000000093      -0.107136861
+                        -----------------------------------------
+Magnitude (a.u.)       :      0.107136861
+Magnitude (Debye)      :      0.272320258
+
+
+
+--------------------
+Rotational spectrum 
+--------------------
+ 
+Rotational constants in cm-1:             0.000000             0.247206             0.247206 
+Rotational constants in MHz :             0.000000          7411.035920          7411.035920 
+
+Dipole components along the rotational axes: 
+x,y,z [a.u.] :    -0.107137     0.000000    -0.000000 
+x,y,z [Debye]:    -0.272320     0.000000    -0.000000 
+
+ 
+
+-------------
+DIPOLE MOMENT
+-------------
+
+Method             : CASSCF
+Type of density    : Electron Density
+Level              : Unrelaxed density
+State              :   3
+Multiplicity       :   3
+Irrep              :   0
+Energy             :     0.0000000000000000 Eh
+Basis              : AO
+                                X                 Y                 Z
+Electronic contribution:     -0.000003311       0.000032432      -6.084446091
+Nuclear contribution   :      0.000000000       0.000000000       4.043520622
+                        -----------------------------------------
+Total Dipole Moment    :     -0.000003311       0.000032432      -2.040925469
+                        -----------------------------------------
+Magnitude (a.u.)       :      2.040925470
+Magnitude (Debye)      :      5.187620277
+
+
+
+--------------------
+Rotational spectrum 
+--------------------
+ 
+Rotational constants in cm-1:             0.000000             0.247206             0.247206 
+Rotational constants in MHz :             0.000000          7411.035920          7411.035920 
+
+Dipole components along the rotational axes: 
+x,y,z [a.u.] :    -2.040925     0.000032    -0.000003 
+x,y,z [Debye]:    -5.187620     0.000082    -0.000008 
+
+ 
+
+-------------
+DIPOLE MOMENT
+-------------
+
+Method             : CASSCF
+Type of density    : Electron Density
+Level              : Unrelaxed density
+State              :   0
+Multiplicity       :   1
+Irrep              :   0
+Energy             :     0.0000000000000000 Eh
+Basis              : AO
+                                X                 Y                 Z
+Electronic contribution:      0.000000186      -0.000001192      -4.624056302
+Nuclear contribution   :      0.000000000       0.000000000       4.043520622
+                        -----------------------------------------
+Total Dipole Moment    :      0.000000186      -0.000001192      -0.580535680
+                        -----------------------------------------
+Magnitude (a.u.)       :      0.580535680
+Magnitude (Debye)      :      1.475604431
+
+
+
+--------------------
+Rotational spectrum 
+--------------------
+ 
+Rotational constants in cm-1:             0.000000             0.247206             0.247206 
+Rotational constants in MHz :             0.000000          7411.035920          7411.035920 
+
+Dipole components along the rotational axes: 
+x,y,z [a.u.] :    -0.580536    -0.000001     0.000000 
+x,y,z [Debye]:    -1.475604    -0.000003     0.000000 
+
+ 
+
+Dipole moment calculation done in   0.0 sec 
+
+Maximum memory used throughout the entire PROP-calculation: 10.5 MB
+
+--------------------------------
+SUGGESTED CITATIONS FOR THIS RUN
+--------------------------------
+
+Below you find a list of papers that are relevant to this ORCA run
+We neither can nor want to force you to cite these papers, but we appreciate if you do
+You receive ORCA, which is the product of decades of hard work by many enthusiastic individuals, for free
+The only thing we kindly ask in return is that you cite our papers,
+We deeply appreciate it, if you show your appreciation for ORCA by not just citing the generic ORCA reference.
+
+Please note that relegating all ORCA citations to the supporting information does *not* help us.
+SI sections are not indexed - citations you put there will not count into any citation statistics
+But we need these citations in order to attract the funding resources that allow us to do what we are doing
+
+Therefore, if you are a happy ORCA user, please consider citing a few of the papers listed below in the main body of your paper
+
+In addition to the list printed below, the program has created the file LaF_win_score_casscf.bibtex that contains the list in bibtex format
+You can import this file easily into all common literature databanks and citation aid programs
+
+It goes without saying that in many instances, there are alternative algorithms to achieve similar
+results as the ones you have gotten from ORCA. It is, of course, also the case that in some instances
+ORCA just re-implements algorithms worked out by others. We are fully aware of that and we are also
+fully appreciative of our colleagues work. Hence this citation list should not be read as indicating
+that the listed papers, which are focused on our own work, are the only ones worth citing. It simply
+meant to make it easier for users to cite ORCA specific papers. It is not a substitute for doing your
+own literature research and citing the relevant literature in a scientifically appropriate manner.
+
+List of essential papers. We consider these as the minimum necessary citations
+
+  1. Neese, F.
+     Software update: the ORCA program system, version 6.0
+     WIRES Comput. Molec. Sci. 2025 15(1), e70019
+     doi.org/10.1002/wcms.70019
+
+List of papers to cite with high priority. The work reported in these papers was absolutely
+necessary for this run to complete.
+Our perspective: the developers of density functionals and basis sets usually get cited in chemistry papers
+Good! But without the algorithms to do something with them, the functionals or basis sets would not do anything.
+Hence, in our opinion, the algorithm design and method developments papers are equally worthy of getting cited
+
+  1. Ganyushin, D.; Neese, F.
+     First-principles calculations of zero-field splitting parameters
+     J. Chem. Phys. 2006 125(2), Art. No. 024103
+     doi.org/10.1063/1.2213976
+  2. Kollmar, C.; Sivalingam, K.; Helmich-Paris, B.; Angeli, C.; Neese, F.
+     A perturbation-based super-CI approach for the orbital optimization of a CASSCF wave function
+     J. Comput. Chem. 2019 40 , 1463-1470
+     doi.org/10.1002/jcc.25801
+  3. Lang, L.; Neese, F.
+     Spin-dependent properties in the framework of the dynamic correlation dressed complete active space method
+     J. Chem. Phys. 2019 150 , 
+     doi.org/10.1063/1.5085203
+  4. Neese, F.
+     The SHARK Integral Generation and Digestion System
+     J. Comp. Chem. 2022 44(3), 381
+     doi.org/10.1002/jcc.26942
+  5. Ugandi, M.; Roemelt, M.
+     A recursive formulation of one-electron coupling coefficients for spin-adapted configuration interaction calculations featuring many unpaired electrons
+     Int. J. Quantum Chem. 2023 123 , e27045
+     doi.org/10.1002/qua.27045
+
+List of suggested additional citations. These are papers that are important in the 'surrounding' of 
+of this run, or papers that preceded the highly important papers. If you like your results we are grateful for a citation.
+
+  1. Neese, F.
+     The ORCA program system
+     WIRES Comput. Molec. Sci. 2012 2(1), 73-78
+     doi.org/10.1002/wcms.81
+  2. Neese, F.
+     Software update: the ORCA program system, version 4.0
+     WIRES Comput. Molec. Sci. 2018 8(1), 1-6
+     doi.org/10.1002/wcms.1327
+  3. Neese, F.; Wennmohs, F.; Becker, U.; Riplinger, C.
+     The ORCA quantum chemistry program package
+     J. Chem. Phys. 2020 152(22), 224108
+     doi.org/10.1063/5.0004608
+  4. Neese, F.
+     Software update: The ORCA program system—Version 5.0
+     WIRES Comput. Molec. Sci. 2022 12(1), e1606
+     doi.org/10.1002/wcms.1606
+
+List of optional additional citations
+
+  1. Neese, F.
+     Approximate second-order SCF convergence for spin unrestricted wavefunctions
+     Chem. Phys. Lett. 2000 325(1-3), 93-98
+     doi.org/10.1016/s0009-2614(00)00662-x
+
+Timings for individual modules:
+
+Sum of individual times          ...      179.654 sec (=   2.994 min)
+Startup calculation              ...        2.032 sec (=   0.034 min)   1.1 %
+Relativistic integrals           ...        0.646 sec (=   0.011 min)   0.4 %
+SCF iterations                   ...        0.296 sec (=   0.005 min)   0.2 %
+CASSCF iterations                ...      163.245 sec (=   2.721 min)  90.9 %
+Property integrals               ...       13.066 sec (=   0.218 min)   7.3 %
+Property calculations            ...        0.370 sec (=   0.006 min)   0.2 %
+                             ****ORCA TERMINATED NORMALLY****
+TOTAL RUN TIME: 0 days 0 hours 2 minutes 59 seconds 940 msec

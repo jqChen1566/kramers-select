@@ -1,0 +1,148 @@
+{
+ "method": "AVAS",
+ "system": "EuF",
+ "minao": "ano-rcc",
+ "threshold": 0.05,
+ "targets": [
+  "Eu 4f",
+  "Eu 5d",
+  "Eu 6s",
+  "F 2p"
+ ],
+ "ncore": 32,
+ "avas_nact": 14,
+ "avas_nelec": 8,
+ "selected_size": 8,
+ "selected": [
+  {
+   "rank": 0,
+   "avas_column": 13,
+   "target_weight": 1.0000684798278052,
+   "dominant": "Eu f",
+   "population": 0.9883698518833189
+  },
+  {
+   "rank": 1,
+   "avas_column": 12,
+   "target_weight": 1.0000048830522457,
+   "dominant": "Eu d",
+   "population": 0.9997667134453351
+  },
+  {
+   "rank": 2,
+   "avas_column": 6,
+   "target_weight": 0.999995209150795,
+   "dominant": "Eu f",
+   "population": 0.9992448460993246
+  },
+  {
+   "rank": 3,
+   "avas_column": 1,
+   "target_weight": 0.9999419830023492,
+   "dominant": "Eu d",
+   "population": 0.9982978812545882
+  },
+  {
+   "rank": 4,
+   "avas_column": 7,
+   "target_weight": 0.999912444717608,
+   "dominant": "Eu f",
+   "population": 0.9999095341687919
+  },
+  {
+   "rank": 5,
+   "avas_column": 4,
+   "target_weight": 0.9998947008029337,
+   "dominant": "Eu f",
+   "population": 0.9974652192666656
+  },
+  {
+   "rank": 6,
+   "avas_column": 2,
+   "target_weight": 0.9998738021291238,
+   "dominant": "Eu f",
+   "population": 0.9982124150563368
+  },
+  {
+   "rank": 7,
+   "avas_column": 3,
+   "target_weight": 0.9997159083685786,
+   "dominant": "Eu f",
+   "population": 0.9979806856866034
+  }
+ ],
+ "pool_mapping": [
+  {
+   "avas_rank": 0,
+   "pool_index": 6,
+   "overlap": 0.6607951534351236
+  },
+  {
+   "avas_rank": 1,
+   "pool_index": 11,
+   "overlap": 0.9591994708419921
+  },
+  {
+   "avas_rank": 2,
+   "pool_index": 2,
+   "overlap": 0.9974521637651493
+  },
+  {
+   "avas_rank": 3,
+   "pool_index": 8,
+   "overlap": 0.9974954714415912
+  },
+  {
+   "avas_rank": 4,
+   "pool_index": 5,
+   "overlap": 0.8551314300725241
+  },
+  {
+   "avas_rank": 5,
+   "pool_index": 3,
+   "overlap": 0.9968528913848854
+  },
+  {
+   "avas_rank": 6,
+   "pool_index": 0,
+   "overlap": 0.9993622036170855
+  },
+  {
+   "avas_rank": 7,
+   "pool_index": 1,
+   "overlap": 0.854808265620858
+  }
+ ],
+ "selected_pool_indices": [
+  0,
+  1,
+  2,
+  3,
+  5,
+  6,
+  8,
+  11
+ ],
+ "selected_shell_counts": {
+  "Eu f": 6,
+  "Eu d": 2
+ },
+ "reference_size_select": 8,
+ "reference_size_full": 8,
+ "reference_shells": {
+  "Eu f": 7,
+  "Eu s": 1
+ },
+ "shell_coverage": {
+  "Eu f": 6,
+  "Eu s": 0
+ },
+ "shell_coverage_total": [
+  6,
+  8
+ ],
+ "covers_all_reference_shells": false,
+ "overlap_reference_select": 6,
+ "overlap_reference_full": 6,
+ "covers_reference_select": false
+}

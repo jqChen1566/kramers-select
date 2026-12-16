@@ -1,0 +1,111 @@
+{
+ "method": "AVAS",
+ "system": "NdF",
+ "minao": "ano-rcc",
+ "threshold": 0.05,
+ "targets": [
+  "Nd 4f",
+  "Nd 5d",
+  "Nd 6s",
+  "F 2p"
+ ],
+ "ncore": 18,
+ "avas_nact": 7,
+ "avas_nelec": 3,
+ "selected_size": 5,
+ "selected": [
+  {
+   "rank": 0,
+   "avas_column": 4,
+   "target_weight": 1.007526722247645,
+   "dominant": "Nd s",
+   "population": 1.0337113675826048
+  },
+  {
+   "rank": 1,
+   "avas_column": 3,
+   "target_weight": 0.9999613008601864,
+   "dominant": "Nd f",
+   "population": 0.9996819827932383
+  },
+  {
+   "rank": 2,
+   "avas_column": 6,
+   "target_weight": 0.9999468655801808,
+   "dominant": "Nd f",
+   "population": 0.9980053833497758
+  },
+  {
+   "rank": 3,
+   "avas_column": 5,
+   "target_weight": 0.999946865197742,
+   "dominant": "Nd f",
+   "population": 0.9980053466499375
+  },
+  {
+   "rank": 4,
+   "avas_column": 2,
+   "target_weight": 0.9998904430738614,
+   "dominant": "Nd f",
+   "population": 0.9995012024984957
+  }
+ ],
+ "pool_mapping": [
+  {
+   "avas_rank": 0,
+   "pool_index": 6,
+   "overlap": 0.07730643655610236
+  },
+  {
+   "avas_rank": 1,
+   "pool_index": 1,
+   "overlap": 0.9999399655527952
+  },
+  {
+   "avas_rank": 2,
+   "pool_index": 3,
+   "overlap": 0.9606634903196721
+  },
+  {
+   "avas_rank": 3,
+   "pool_index": 4,
+   "overlap": 0.9606635341363579
+  },
+  {
+   "avas_rank": 4,
+   "pool_index": 0,
+   "overlap": 0.9999999034144144
+  }
+ ],
+ "selected_pool_indices": [
+  0,
+  1,
+  3,
+  4,
+  6
+ ],
+ "selected_shell_counts": {
+  "Nd s": 1,
+  "Nd f": 4
+ },
+ "reference_size_select": 5,
+ "reference_size_full": 11,
+ "reference_shells": {
+  "Nd f": 3,
+  "Nd p": 1,
+  "Nd d": 1
+ },
+ "shell_coverage": {
+  "Nd f": 3,
+  "Nd p": 0,
+  "Nd d": 0
+ },
+ "shell_coverage_total": [
+  3,
+  5
+ ],
+ "covers_all_reference_shells": false,
+ "overlap_reference_select": 2,
+ "overlap_reference_full": 5,
+ "covers_reference_select": false
+}

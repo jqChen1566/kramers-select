@@ -1,0 +1,150 @@
+{
+ "runs": {
+  "LaF_CAS88_AOC_8p": {
+   "file": "<PROJECT_ROOT>/work/p01/laf_aoc_ref.out",
+   "macros": 11,
+   "transform_s": 160.26,
+   "sigma_s": 1.9020000000000004,
+   "density_s": 0.784,
+   "micro_s": 494.2943306,
+   "micro_count": 120,
+   "krmcscf_wall_s": 668.551,
+   "dirac_wall_s": 687.0,
+   "start_time": "Mon Dec  7 21:59:56 2026",
+   "end_time": "Mon Dec  7 22:11:23 2026",
+   "scf_and_startup_by_difference_s": 18.448999999999955
+  },
+  "LaF_GAS24_12macro_intermediate": {
+   "file": "<PROJECT_ROOT>/work/p43/gas24shm/LaF_gas24_x2c_LaF_auto.full",
+   "macros": 12,
+   "transform_s": 333.125,
+   "sigma_s": 145.283,
+   "density_s": 84.556,
+   "micro_s": 1303.03075413,
+   "micro_count": 80,
+   "krmcscf_wall_s": 1776.338,
+   "dirac_wall_s": 1789.0,
+   "start_time": "Sat Dec  5 13:12:35 2026",
+   "end_time": "Sat Dec  5 13:42:24 2026",
+   "scf_and_startup_by_difference_s": 12.662000000000035
+  },
+  "LaF_GAS24_26macro_converged": {
+   "file": "<PROJECT_ROOT>/work/p43/gas24shm/LaF_gas24_x2c_30_LaF_auto.full30",
+   "macros": 26,
+   "transform_s": 730.254,
+   "sigma_s": 610.5749999999999,
+   "density_s": 272.354,
+   "micro_s": 6344.299114279999,
+   "micro_count": 374,
+   "krmcscf_wall_s": 7371.0,
+   "dirac_wall_s": 7381.0,
+   "start_time": "Sat Dec  5 13:43:30 2026",
+   "end_time": "Sat Dec  5 15:46:31 2026",
+   "scf_and_startup_by_difference_s": 10.0
+  },
+  "EuF_GAS12": {
+   "file": "<PROJECT_ROOT>/work/m126/data/euf_12pair_gas1e_EuF.out",
+   "macros": 38,
+   "transform_s": 1853.938,
+   "sigma_s": 63.164,
+   "density_s": 43.775000000000006,
+   "micro_s": 6728.6840363,
+   "micro_count": 551,
+   "krmcscf_wall_s": 8749.0,
+   "dirac_wall_s": 8759.0,
+   "start_time": "Wed Dec  9 09:58:24 2026",
+   "end_time": "Wed Dec  9 12:24:23 2026",
+   "scf_and_startup_by_difference_s": 10.0
+  },
+  "NdF_ECP11_Omega1_2": {
+   "file": "<PROJECT_ROOT>/work/p01/ndf_r11.out",
+   "macros": 14,
+   "transform_s": 64.421,
+   "sigma_s": 3.8200000000000016,
+   "density_s": 2.896000000000001,
+   "micro_s": 402.15585709,
+   "micro_count": 183,
+   "krmcscf_wall_s": 485.173,
+   "dirac_wall_s": 487.0,
+   "start_time": "Tue Dec  1 21:55:41 2026",
+   "end_time": "Tue Dec  1 22:03:48 2026",
+   "scf_and_startup_by_difference_s": 1.8269999999999982
+  },
+  "NdF_ECP11_Omega9_2_old": {
+   "file": "<PROJECT_ROOT>/work/p01/ndf_om9.out",
+   "macros": 15,
+   "transform_s": 71.19200000000001,
+   "sigma_s": 5.294000000000002,
+   "density_s": 2.773,
+   "micro_s": 683.9650506700001,
+   "micro_count": 301,
+   "krmcscf_wall_s": 775.598,
+   "dirac_wall_s": 777.0,
+   "start_time": "Tue Dec  1 22:06:42 2026",
+   "end_time": "Tue Dec  1 22:19:39 2026",
+   "scf_and_startup_by_difference_s": 1.4020000000000437
+  }
+ },
+ "selection_benchmark": {
+  "LaF_10_candidates_5_selected": {
+   "n_records": 10,
+   "repeats": 2000,
+   "median_ms": 0.0251,
+   "mean_ms": 0.0261201,
+   "p95_ms": 0.029504999999999993,
+   "max_ms": 0.1517
+  },
+  "NdF_11_pairs_5_selected": {
+   "n_records": 11,
+   "repeats": 2000,
+   "median_ms": 0.0262,
+   "mean_ms": 0.027132649999999998,
+   "p95_ms": 0.0289,
+   "max_ms": 0.1821
+  }
+ },
+ "rdm_benchmark": [
+  {
+   "name": "LaF CAS(8,8) 4c",
+   "n_pairs": 8,
+   "n_spinors": 16,
+   "terms": 2420,
+   "n_det": 2420,
+   "duplicates": 0,
+   "t_parse_s": 0.028444299940019846,
+   "t_rdm1_s": 0.10587849991861731,
+   "t_rdm2_s": 11.989432600094005,
+   "t_pair_s": 0.008665199973620474,
+   "rdm2_mb": 0.524288,
+   "rss_delta_mb": 0.557056
+  },
+  {
+   "name": "NdF ECP 11 pairs, Omega=1/2",
+   "n_pairs": 11,
+   "n_spinors": 22,
+   "terms": 2816,
+   "n_det": 2816,
+   "duplicates": 0,
+   "t_parse_s": 0.029743000050075352,
+   "t_rdm1_s": 0.15313800005242229,
+   "t_rdm2_s": 21.054018100025132,
+   "t_pair_s": 0.01320549997035414,
+   "rdm2_mb": 1.874048,
+   "rss_delta_mb": 1.921024
+  },
+  {
+   "name": "LaF full 16-pair GAS pilot (not converged)",
+   "n_pairs": 23,
+   "n_spinors": 46,
+   "terms": 3111,
+   "n_det": 3111,
+   "duplicates": 0,
+   "t_parse_s": 0.022438200074248016,
+   "t_rdm1_s": 0.7006027000024915,
+   "t_rdm2_s": 385.4346324999351,
+   "t_pair_s": 0.029918399988673627,
+   "rdm2_mb": 35.819648,
+   "rss_delta_mb": 29.700096
+  }
+ ]
+}

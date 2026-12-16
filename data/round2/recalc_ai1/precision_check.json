@@ -1,0 +1,122 @@
+{
+ "checks": [],
+ "warnings": [],
+ "table_S31": {
+  "n_rows_parsed": 15,
+  "n_expected": 15,
+  "max_rounding_residual": 4.800000000002025e-05,
+  "mismatches": [],
+  "summary_from_comparison_json": {
+   "n2": {
+    "max_dn": 0.002558605942943701,
+    "max_ds": 0.025724075602663543,
+    "max_dI": 0.021730689900209394
+   },
+   "o2": {
+    "max_dn": 0.01976594193383696,
+    "max_ds": 0.07771990073292823,
+    "max_dI": 0.07315365626449488
+   }
+  }
+ },
+ "n2_frozen_benchmark": {
+  "e_pool_casci_Ha": -109.14930429230733,
+  "e_pool_casscf_Ha": -109.14930429288867,
+  "delta_spp6_vs_ref_mHa": -15.488021005012342,
+  "s_p_minus_spp6_mHa": 14.475500744040914,
+  "I_minus_spp6_mHa": 13.908495754932915,
+  "score_minus_spp6_mHa": 13.908495754932915,
+  "eta_abs_n_k6": 0.8014381151313054,
+  "frozen_k_star": {
+   "abs_n": 5,
+   "s_p": 5,
+   "s_pp": 6,
+   "I": 5,
+   "score": 5,
+   "random": 10
+  },
+  "n2_casci_energy_diff_pyscf_vs_dirac_Ha": 0.07195429025566114,
+  "o2_casci_energy_diff_pyscf_vs_dirac_Ha": 0.10377906587396524
+ },
+ "pool_energies_vs_sources": {
+  "LaF_12pair_CASCI_table_vs_M139": {
+   "table": -8591.074835,
+   "source": -8591.074834773,
+   "note": "source M139; rounded to 6 decimals in table"
+  },
+  "EuF_12pair_table_vs_m126": {
+   "table": -10943.221257,
+   "source": -10943.221257452276
+  },
+  "NdF_14pair_table_vs_M139": {
+   "table": -659.441233,
+   "source": -659.441232864
+  },
+  "NdF_14pair_Epool_main_vs_energies_csv": {
+   "main": -659.441069,
+   "source": -659.441068799668
+  },
+  "EuF_Epool_k12_main_vs_anchors": {
+   "main_table_S21": -10943.151655,
+   "source": -10943.151655343961
+  },
+  "EuF_Eref_k8_main_vs_anchors": {
+   "main_S12": -10943.046026,
+   "source": -10943.04602565094
+  },
+  "N2_DIRAC_final_total_Ha": -109.221258582563,
+  "O2_DIRAC_final_total_Ha": -149.855715586937,
+  "N2_PySCF_CASCI_Ha": -109.14930429230733,
+  "O2_PySCF_CASCI_Ha": -149.75193652106304,
+  "note": "N2/O2 total energies are not in Table S21; PySCF and DIRAC total energies differ by different Hamiltonian/basis conventions and should not be mixed without a note."
+ },
+ "pec_check": {
+  "Re_calc_range_A": [
+   2.1483,
+   2.1498
+  ],
+  "Re_published_range_A": [
+   2.023,
+   2.052
+  ],
+  "Re_differences_A": [
+   0.09629999999999983,
+   0.1267999999999998
+  ],
+  "we_calc_range_cm-1": [
+   503.6,
+   527.0
+  ],
+  "we_published_range_cm-1": [
+   534.0,
+   576.0
+  ],
+  "we_relative_difference_percent_range": [
+   1.310861423220977,
+   12.569444444444445
+  ],
+  "main_claim": "0.10--0.13 A longer and about 12% lower in omega_e than published values"
+ },
+ "timing_label_check": {
+  "bench_real_RDM_total_s": [
+   {
+    "name": "LaF CAS(8,8) 4c",
+    "parse_plus_rdm1_plus_rdm2_plus_pair_s": 12.132420599926263
+   },
+   {
+    "name": "NdF ECP 11 pairs, Omega=1/2",
+    "parse_plus_rdm1_plus_rdm2_plus_pair_s": 21.250104600097984
+   },
+   {
+    "name": "LaF full 16-pair GAS pilot (not converged)",
+    "parse_plus_rdm1_plus_rdm2_plus_pair_s": 386.1875918000005
+   }
+  ],
+  "selection_median_ms": {
+   "LaF_10_candidates": 0.0251,
+   "NdF_11_pairs": 0.0262
+  },
+  "main_cost_table_row": "Selection and coverage 12--21 s (2,420--2,816 determinants)",
+  "finding": "12--21 s is the 2-RDM construction benchmark (LaF 2420: 11.99 s, NdF 2816: 21.05 s); selection itself is about 0.025 ms in the Python benchmark."
+ }
+}

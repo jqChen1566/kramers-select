@@ -214,6 +214,13 @@ snapshots, and self-check records for the final manuscript figures (including
 the orbital-isosurface thumbnails of Fig. 5); each script runs without
 arguments from its own directory.
 
+The second-revision derived data are in `data/round2/`: same-wavefunction
+spinor-site and `I_sym`/`I_corr` decompositions, AVAS ANO-RCC-MB and
+candidate-set checks, matched-determinant and broken-symmetry scalar
+benchmarks, auxiliary robustness/timing tables, and LaF property-level QDPT
+inputs and results. See `data/README.md` for the layout and the corresponding
+manuscript and SI sections.
+
 ## 6. Scope and validation status
 
 `kramers-select` provides spinor-resolved active-space selection from exact
