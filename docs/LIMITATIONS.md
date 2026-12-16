@@ -48,7 +48,7 @@ limitations; this note covers the software and data side.
   `data/raw/MANIFEST_RAW.json`.
 - The HDF5 and NPZ raw files are excluded from the Git checkout by
   `.gitignore`; the complete raw data set, including those files, is in the
-  Zenodo record (<https://doi.org/10.5281/zenodo.25045383>).
+  Zenodo record (<https://doi.org/10.5281/zenodo.25292636>).
 - Derived data are CC BY 4.0; code is MIT.
 
 ## Analysis diagnostics

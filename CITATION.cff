@@ -9,10 +9,10 @@ abstract: >-
   intra-pair mutual information, and inter-pair mutual information. The package
   also provides the ORCA SOC-QDPT route, shell-coverage selection, frontier
   targets for linear molecules, and the DIRAC patch set used in the workflow.
-version: "0.1.5"
-date-released: "2026-12-10"
+version: "0.1.6"
+date-released: "2026-12-16"
 license: MIT
-doi: "10.5281/zenodo.25045383"
+doi: "10.5281/zenodo.25292636"
 repository-code: "https://github.com/jqChen1566/kramers-select"
 url: "https://github.com/jqChen1566/kramers-select"
 keywords:

@@ -255,6 +255,6 @@ code, please cite:
 
 > J. Chen, G. Song, J. Li, *Kramers-Pair-Resolved Active-Space
 > Selection from Exact Two-Particle Density Matrices* (manuscript in
-> preparation, 2026). Software version 0.1.5,
+> preparation, 2026). Software version 0.1.6,
 > https://github.com/jqChen1566/kramers-select,
-> https://doi.org/10.5281/zenodo.25045383.
+> https://doi.org/10.5281/zenodo.25292636.

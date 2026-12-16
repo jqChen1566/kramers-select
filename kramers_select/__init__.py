@@ -14,7 +14,7 @@ The package provides
   (sigma/pi HOMO and LUMO pairs).
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.6"
 
 from .criteria import (
     delta_mutual_information,
