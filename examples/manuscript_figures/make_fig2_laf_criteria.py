@@ -1,6 +1,6 @@
 """Figure S-LaF: LaF CAS(8,8) pair criteria in the natural spinor basis.
 
-(a) Pair entropy s_pp from the exact 2-RDM and the two-level H(n/2) model.
+(a) Pair entropy s_pair from the CI-exact 2-RDM and the two-level H(n/2) model.
 (b) Intra-pair mutual information I.
 
 Data: data/figure_data.json (laf.pairs).  Output: Fig2_LaF_criteria.pdf/.png
@@ -30,7 +30,7 @@ def main():
 
     ax = axes[0]
     width = 0.36
-    ax.bar(index - width / 2, exact, width, color=fs.C_EXACT, label="exact 2-RDM")
+    ax.bar(index - width / 2, exact, width, color=fs.C_EXACT, label="CI-exact 2-RDM")
     ax.bar(
         index + width / 2,
         two_level,
@@ -43,7 +43,7 @@ def main():
     ax.set_xticks(index)
     ax.set_xticklabels(pairs)
     ax.set_xlabel("Kramers pair")
-    ax.set_ylabel("Pair entropy s_pp (nats)")
+    ax.set_ylabel("Pair entropy s_pair (nats)")
     ax.set_ylim(0.0, 0.42)
     ax.set_yticks([0.0, 0.1, 0.2, 0.3, 0.4])
     ax.set_yticklabels(["0.0", "0.1", "0.2", "0.3", "0.4"])

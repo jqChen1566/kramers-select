@@ -1,6 +1,6 @@
 """Merged Figure 3: EuF pair criteria (a, b) and NdF identification (c, d).
 
-(a) EuF pair entropy s_pp (exact 2-RDM versus two-level H(n/2)).
+(a) EuF pair entropy s_pair (CI-exact 2-RDM versus two-level H(n/2)).
 (b) EuF mutual information I (near-mean-field versus strong correlation).
 (c) NdF natural Kramers-pair occupations for the ECP 8-pair, AE 8-pair and
     AE 7-pair windows.
@@ -27,7 +27,7 @@ def euf_panels(axes, data):
 
     ax = axes[0]
     width = 0.36
-    ax.bar(index - width / 2, exact, width, color=fs.C_EXACT, label="exact 2-RDM")
+    ax.bar(index - width / 2, exact, width, color=fs.C_EXACT, label="CI-exact 2-RDM")
     ax.bar(
         index + width / 2,
         two_level,
@@ -40,7 +40,7 @@ def euf_panels(axes, data):
     ax.set_xticks(index)
     ax.set_xticklabels(pairs)
     ax.set_xlabel("Kramers pair")
-    ax.set_ylabel("Pair entropy s_pp (nats)")
+    ax.set_ylabel("Pair entropy s_pair (nats)")
     ax.set_ylim(0.0, 1.82)
     ax.set_yticks([0.0, 0.5, 1.0, 1.5])
     ax.set_yticklabels(["0.0", "0.5", "1.0", "1.5"])
@@ -141,7 +141,7 @@ def ndf_panels(axes, data):
     ax.set_xlim(-0.7, 8.95)
     ax.set_ylim(0.0, 40.0)
     ax.set_yticks([0, 10, 20, 30, 40])
-    ax.set_ylabel("Relative energy (mHartree)")
+    ax.set_ylabel("Relative energy (mHa)")
     ax.text(2.0, 37.2, "ECP, 8 pairs", ha="center", va="center",
             fontsize=fs.MIN_FONT, color=fs.C_ECP)
     ax.text(7.0, 37.2, "AE", ha="center", va="center",

@@ -21,8 +21,8 @@ COLORS = {
     "score": fs.C_SCORE,
 }
 LABELS = {
-    "abs_n": "|n−1| (= s_p)",
-    "s_pp": "s_pp",
+    "abs_n": "|n−1| (= s_spinor)",
+    "s_pp": "s_pair",
     "I": "I",
     "score": "score",
 }
@@ -60,7 +60,7 @@ def main():
     ax.legend(loc="upper right", borderaxespad=0.4, handlelength=1.5,
               handletextpad=0.5, labelspacing=0.3)
     fs.box_axes(ax)
-    fs.panel_label(ax, "(a)", "NdF, fourteen-pair pool")
+    fs.panel_label(ax, "(a)", "NdF, fourteen-pair candidate set")
 
     n2_ref = [row for row in n2["frozen_results"]["s_pp"] if row["k"] == 6][0]["energy"]
     ax = axes[1]

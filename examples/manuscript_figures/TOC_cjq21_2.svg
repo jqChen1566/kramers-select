@@ -209,9 +209,9 @@
 <text x="498" y="330" font-family="Arial" font-size="65" font-weight="normal" font-style="italic" text-anchor="middle" fill="#102943">ρ</text>
 <path d="M488 288 L514 288" fill="none" stroke="#102943" stroke-width="4"/>
 <text x="527" y="246" font-family="Arial" font-size="52" font-weight="normal" font-style="italic" text-anchor="middle" fill="#102943">s</text>
-<text x="557" y="267" font-family="Arial" font-size="42" font-weight="normal" font-style="italic" text-anchor="middle" fill="#102943">pp</text>
-<text x="592" y="266" font-family="Arial" font-size="46" font-weight="normal" text-anchor="middle" fill="#102943">,</text>
-<text x="613" y="246" font-family="Arial" font-size="52" font-weight="normal" font-style="italic" text-anchor="middle" fill="#102943">I</text>
+<text x="574" y="267" font-family="Arial" font-size="42" font-weight="normal" font-style="italic" text-anchor="middle" fill="#102943">pair</text>
+<text x="620" y="266" font-family="Arial" font-size="46" font-weight="normal" text-anchor="middle" fill="#102943">,</text>
+<text x="641" y="246" font-family="Arial" font-size="52" font-weight="normal" font-style="italic" text-anchor="middle" fill="#102943">I</text>
 <g id="component-plus" transform="translate(208 199)">
 <g transform="scale(1 -1)">
 <path d="M-3 -80 C-60 -80 -69 52 -10 81 C-50 51 -49 -65 -2 -76Z" fill="#006085"/>

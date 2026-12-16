@@ -1,13 +1,13 @@
 """Merged Figure 5: inter-pair mutual-information networks (a, b) and the N2
 ten-pair heat map (c).
 
-(a) EuF window network, (b) NdF window network: circular layout grouped by
-dominant shell, node area proportional to s_pp, edge width proportional to
-I_inter (edges with I_inter >= 0.1 x panel maximum drawn); each Kramers pair
-is annotated with its real spinor-orbital |psi| = 0.05 a.u. isosurface
-thumbnail on the outer ring (icons from make_fig5_orbitals.py).
-(c) N2 ten-pair pool heat map, colour I_inter (nats); the 3sigma_g--3sigma_u
-edge is outlined.
+(a) EuF active-space network, (b) NdF active-space network: circular layout
+grouped by dominant shell, node area proportional to s_pair, edge width
+proportional to I_inter (edges with I_inter >= 0.1 x panel maximum drawn); each
+Kramers pair is annotated with its real spinor-orbital |psi| = 0.05 a.u.
+isosurface thumbnail on the outer ring (icons from make_fig5_orbitals.py).
+(c) N2 ten-pair candidate-set heat map, colour I_inter (nats); the
+3sigma_g--3sigma_u edge is outlined.
 
 Data: data/interpair.json.  Output: Fig5_interpair_N2_merged.pdf/.png
 """
@@ -181,7 +181,7 @@ def draw_heatmap(ax, matrix, labels):
     ax.tick_params(axis="y", pad=2.0)
     ax.set_xlabel("Kramers pair", labelpad=2.0)
     ax.set_ylabel("Kramers pair")
-    fs.panel_label(ax, "(c)", "N2 ten-pair pool")
+    fs.panel_label(ax, "(c)", "N2 ten-pair candidate set")
     return image
 
 

@@ -46,8 +46,8 @@ def main():
     row2 = [
         "Combined score\nand active-space choice",
         "j weights and SOC\nparticipation S_i",
-        "Pair criteria:\ns_pp, I, ΔI",
-        "Exact 1-RDM/2-RDM\n(active space)",
+        "Pair criteria:\ns_pair, I, ΔI",
+        "CI-exact 1-RDM/2-RDM\n(active space)",
     ]
 
     for col, text in enumerate(row1):

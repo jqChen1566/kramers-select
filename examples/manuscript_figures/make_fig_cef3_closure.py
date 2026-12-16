@@ -1,9 +1,9 @@
-"""Figure CeF3: eight- versus ten-pair window closure in the doublet-averaged
+"""Figure CeF3: eight- versus ten-pair window convergence in the time-reversal-averaged
 natural-spinor basis.
 
 (a) Partition of the 4f correlation entropy into the main-pair excess over
     ln 2 and the sum over small-occupation pairs.
-(b) Ligand F 2p sigma metrics s_pp and I for the eight- and ten-pair windows.
+(b) Ligand F 2p sigma metrics s_pair and I for the eight- and ten-pair active spaces.
 
 Data: data/cef3_closure.json.  Output: Fig_CeF3_closure.pdf/.png
 """
@@ -52,7 +52,7 @@ def main():
     ax = axes[1]
     x = np.arange(len(labels))
     width = 0.34
-    ax.bar(x - width / 2, s_values, width, color=fs.C_SPP, label="s_pp")
+    ax.bar(x - width / 2, s_values, width, color=fs.C_SPP, label="s_pair")
     ax.bar(x + width / 2, i_values, width, color=fs.C_I, label="I")
     for position, value in zip(x - width / 2, s_values):
         ax.text(position, value + 0.002, f"{value:.4f}", ha="center",
